@@ -1,6 +1,4 @@
 /* Shared fonts, design tokens, resets, layout, and common styles. */
-@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
-
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap');
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -3229,7 +3227,7 @@ html[data-mode="apps"]
 }
 
 .rehaul-hero {
-  --rehaul-display: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont,
+  --rehaul-display: "Figtree Variable", "JetBrains Mono Variable", "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   --rehaul-body: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
