@@ -1,500 +1,59 @@
-    <!-- ═══════════════════════════════════════════════════════════
-     NAVIGATION
-════════════════════════════════════════════════════════════ -->
-    <div class="nav-wrap">
-      <div class="nav">
-        <!-- Logo -->
-        <a href="index.html" class="nav-logo" aria-label="CredShields home">
-          <!-- ▓▓▓▓▓ ⛓ CHAIN MODE - white logo (dark bg) ▓▓▓▓▓ -->
-          <img
-            src="images/credshields_white_logo.svg"
-            alt="CredShields"
-            width="110"
-            height="110"
-            class="show-chain"
-          />
-          <!-- ░░░░░ 📱 APPS MODE - black logo (light bg) ░░░░░ -->
-          <img
-            src="images/credshields_black_logo.svg"
-            alt="CredShields"
-            width="110"
-            height="110"
-            class="show-apps"
-          />
-        </a>
+---
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const page = (slug: string) => `${base}${slug}`;
+---
 
-        <!-- Desktop Nav Links -->
-        <nav class="nav-links" aria-label="Primary navigation">
-          <a href="about" class="nav-link">About</a>
+<header style="max-width: 1248px; margin: 0px auto; padding: 0px 32px; box-sizing: border-box; height: 104px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid rgba(10, 26, 12, 0.12); position: relative; z-index: 5;">
+  <a href={base} aria-label="CredShields home" style="display: flex; align-items: center;"><img src="assets/491a351038058178c7720de1087a1af4.svg" alt="CredShields" style="height: 52px; width: auto; display: block;"></a>
+  <nav aria-label="Primary" class="cs-nav">
+    <div class="cs-nav__item"><a href={page("platform")} class="cs-nav__top">Platform<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu"><div class="cs-nav__panel"><a href={page("platform")}><b>CredShields One</b></a><a href={page("platform#cases")}><b>Case studies</b></a><a href={page("platform#guides")}><b>Guides</b></a><a href="security.html"><b>Security and trust</b></a></div></div></div>
+    <div class="cs-nav__item"><a href={page("services")} class="cs-nav__top">Services<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu cs-nav__menu--wide"><div class="cs-nav__panel cs-nav__panel--cols"><div class="cs-nav__col"><span class="cs-nav__h">Pentesting</span><a href={page("web-pentest")}>Web app pentesting</a><a href={page("mobile-pentest")}>Mobile app pentesting</a><a href={page("api-security")}>API security testing</a><a href={page("cloud-pentest")}>Cloud security review</a><a href={page("red-team")}>Red team engagement</a></div><div class="cs-nav__col"><span class="cs-nav__h">Pipeline and code</span><a href={page("devsecops")}>DevSecOps integration</a><a href={page("code-review-sast")}>Source code review and SAST</a><span class="cs-nav__h" style="margin-top: 10px;">Specialised</span><a href={page("ai-llm-security")}>AI and LLM AppSec</a><a href={page("compliance")}>Compliance readiness</a></div><div class="cs-nav__col"><span class="cs-nav__h">Industries</span><a href={page("fintech-security")}>Finance and fintech</a><a href={page("saas-security")}>SaaS and enterprise</a><a href={page("healthcare-security")}>Healthcare and life sciences</a><a href={page("industry-edtech")}>EdTech</a><a href={page("industry-ecommerce")}>Ecommerce and retail</a><a href={page("industry-govtech")}>Public sector and GovTech</a><a href={page("gaming-security")}>Gaming and digital assets</a></div><div class="cs-nav__foot"><a href={page("services")}>All services →</a><a href={page("services")}>All industries →</a><a href="https://solidityscan.com/" target="_blank" rel="noopener">Smart contract audits ↗</a></div></div></div></div>
+    <div class="cs-nav__item"><a href="#workflow" class="cs-nav__top">Process</a></div>
+    <div class="cs-nav__item"><a href="research.html" class="cs-nav__top">Research<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu"><div class="cs-nav__panel"><a href="research.html"><b>Hub</b></a><a href={page("owasp-2026")}><b>OWASP Smart Contract Top 10 2026</b></a><a href={page("owasp-2025")}><b>OWASP Smart Contract Top 10 2025</b></a><a href={page("cve-research")}><b>CVE research</b></a><a href={page("resources")}><b>Resources</b></a><a href={page("resource-library")}><b>Resource library</b></a><a href="https://solidityscan.com/web3hackhub" target="_blank" rel="noopener"><b>Web3HackHub ↗</b></a></div></div></div>
+    <div class="cs-nav__item"><a href="#company" class="cs-nav__top">Company<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu"><div class="cs-nav__panel"><a href={page("about")}><b>About CredShields</b></a><a href={page("careers")}><b>Careers</b></a><a href={page("brand-kit")}><b>Brand kit</b></a><a href="security.html"><b>Security and trust</b></a><a href="contact.html"><b>Contact</b></a></div></div></div>
+  </nav>
+  <div style="display: flex; gap: 16px; align-items: center;">
+    <a href="https://one.credshields.com/login" target="_blank" rel="noopener" class="cs-link" style="font-size: 15px;">Sign in ↗</a>
+    <a href="contact.html" class="cs-btn cs-btn--primary" style="min-height: 44px; padding: 0px 22px; font-size: 15px;">Book an assessment</a>
+  </div>
+</header>
 
-          <!-- Services dropdown - items tagged by mode -->
-          <div class="nav-link nav-dropdown">
-            <span>Services</span>
-            <svg
-              width="10"
-              height="10"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-            <div class="nav-dropdown-menu nav-dropdown-wide">
-              <a href="services" class="nav-dropdown-item">All services →</a>
-              <div class="nav-dropdown-section-title">MANUAL + AI PENTESTING</div>
-              <a href="web-pentest" class="nav-dropdown-item">Web App Pentesting</a>
-              <a href="mobile-pentest" class="nav-dropdown-item">Mobile App Pentesting</a>
-              <a href="api-security" class="nav-dropdown-item">API Security Testing</a>
-              <a href="cloud-pentest" class="nav-dropdown-item">Cloud Security Review</a>
-              <a href="red-team" class="nav-dropdown-item">Red Team Engagement</a>
-              <div class="nav-dropdown-section-title">CONTINUOUS &amp; TOOLING</div>
-              <a href="devsecops" class="nav-dropdown-item">DevSecOps Integration</a>
-              <a href="code-review-sast" class="nav-dropdown-item">Source Code Review &amp; SAST</a>
-              <div class="nav-dropdown-section-title">WEB3</div>
-              <a href="web3-security" class="nav-dropdown-item">Web3 Security</a>
-              <a href="https://solidityscan.com/" class="nav-dropdown-item" target="_blank" rel="noopener noreferrer">SolidityScan ↗</a>
-              <a href="owasp-2026" class="nav-dropdown-item">OWASP Smart Contract Top 10 2026</a>
-              <a href="owasp-2025" class="nav-dropdown-item">OWASP Smart Contract Top 10 2025</a>
-              <a href="web3-ecosystem" class="nav-dropdown-item">Web3 Ecosystem</a>
-              <a href="recently-audited" class="nav-dropdown-item">Recently audited</a>
-              <a href="https://solidityscan.com/web3hackhub" class="nav-dropdown-item" target="_blank" rel="noopener noreferrer">Web3HackHub ↗</a>
-              <div class="nav-dropdown-section-title">SPECIALIZED</div>
-              <a href="ai-llm-security" class="nav-dropdown-item">AI / LLM AppSec</a>
-              <a href="compliance" class="nav-dropdown-item">Compliance Readiness</a>
-              <a href="smart-contract-audits" class="nav-dropdown-item">Smart Contract Audits</a>
-            </div>
-          </div>
-
-
-          <!-- Industries dropdown -->
-          <div class="nav-link nav-dropdown">
-            <span>Industries</span>
-            <svg
-              width="10"
-              height="10"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-            <div class="nav-dropdown-menu">
-              <!-- ⛓ Chain-only industries -->
-              <a
-                href="web3-protocol-security.html"
-                class="nav-dropdown-item nav-chain-only"
-                >Web3 Protocols &amp; Exchanges</a
-              >
-              <a
-                href="stablecoins.html"
-                class="nav-dropdown-item nav-chain-only"
-                >Stablecoins</a
-              >
-              <a
-                href="realworldassets.html"
-                class="nav-dropdown-item nav-chain-only"
-                >Real World Assets</a
-              >
-              <a
-                href="crosschainbridge.html"
-                class="nav-dropdown-item nav-chain-only"
-                >Cross-Chain Bridge</a
-              >
-              <a href="payments.html" class="nav-dropdown-item nav-chain-only"
-                >Payments &amp; DeFi</a
-              >
-              <!-- 📱 Apps-only industries (from apps_site) -->
-              <a
-                href="fintech-security"
-                class="nav-dropdown-item"
-                >Finance &amp; Fintech</a
-              >
-              <a
-                href="saas-security"
-                class="nav-dropdown-item nav-apps-only"
-                >SaaS &amp; Enterprise</a
-              >
-              <a
-                href="healthcare-security"
-                class="nav-dropdown-item nav-apps-only"
-                >Healthcare &amp; Life Sciences</a
-              >
-              <a
-                href="industry-edtech"
-                class="nav-dropdown-item nav-apps-only"
-                >EdTech</a
-              >
-              <a
-                href="industry-ecommerce"
-                class="nav-dropdown-item nav-apps-only"
-                >E-commerce &amp; Retail</a
-              >
-              <a
-                href="industry-govtech"
-                class="nav-dropdown-item nav-apps-only"
-                >Public Sector / GovTech</a
-              >
-              <!-- ✅ Shared -->
-              <a href="gaming-security" class="nav-dropdown-item"
-                >Gaming &amp; Digital Assets</a
-              >
-            </div>
-          </div>
-
-          <!-- Resources dropdown -->
-          <div class="nav-link nav-dropdown">
-            <span>Resources</span>
-            <svg
-              width="10"
-              height="10"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-            <div class="nav-dropdown-menu">
-              <a href="Resources.html" class="nav-dropdown-item">All Resources</a>
-              <a href="what-is-ptaas" class="nav-dropdown-item">What is PTaaS?</a>
-              <a href="compliance-guides" class="nav-dropdown-item">Compliance Guides</a>
-              <a href="security-glossary" class="nav-dropdown-item">Security Glossary</a>
-              <a href="pentest-readiness" class="nav-dropdown-item">Pentest Readiness Quiz</a>
-              <a href="cve-research" class="nav-dropdown-item">CVE Research</a>
-              <a href="brand-kit" class="nav-dropdown-item">Brand Kit</a>
-              <a href="https://discover.credshields.com/" class="nav-dropdown-item" target="_blank" rel="noopener noreferrer">Blog ↗</a>
-              <a href="resource-library" class="nav-dropdown-item">Resource Library</a>
-              <a href="events" class="nav-dropdown-item">Events</a>
-              <a href="faq" class="nav-dropdown-item">FAQ</a>
-            </div>
-          </div>
-
-          <a href="case-studies.html" class="nav-link nav-apps-only">Case Studies</a>
-          <a href="why-us" class="nav-link">Why Us</a>
-
-
-          <!-- Institutions - Chain only -->
-          <div class="nav-link nav-dropdown nav-chain-only">
-            <span>Institutions</span>
-            <svg
-              width="10"
-              height="10"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-            >
-              <path d="M6 9l6 6 6-6" />
-            </svg>
-            <div class="nav-dropdown-menu">
-              <a href="Institutions.html" class="nav-dropdown-item">Overview</a>
-              <a href="vc-crypto-funds.html" class="nav-dropdown-item"
-                >VCs &amp; Crypto Funds</a
-              >
-              <a href="stablecoins.html" class="nav-dropdown-item"
-                >Stablecoins</a
-              >
-              <a href="crosschainbridge.html" class="nav-dropdown-item"
-                >Cross-Chain Bridge</a
-              >
-              <a href="realworldassets.html" class="nav-dropdown-item"
-                >Real World Assets</a
-              >
-              <a href="payments.html" class="nav-dropdown-item">Payments</a>
-            </div>
-          </div>
-
-        </nav>
-
-        <!-- Nav Actions -->
-        <div class="nav-actions">
-          <a
-            class="btn-nav-demo"
-            href="https://calendly.com/shashank-credshields/credshields?back=1"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Book a Demo
-          </a>
-          <a class="btn-primary" href="#contact">
-            Get Scoped
-          </a>
-        </div>
-
-        <!-- Mobile Menu Button -->
-        <button
-          class="mobile-menu-btn"
-          id="mobile-menu-btn"
-          aria-label="Open menu"
-          aria-expanded="false"
-        >
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-
-    <!-- ═══════════════════════════════════════════════════════════
-     MOBILE OVERLAY
-════════════════════════════════════════════════════════════ -->
-    <div
-      class="mobile-overlay"
-      id="mobile-overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Navigation"
-    >
-      <div class="mobile-overlay-head">
-        <a href="index.html" class="nav-logo">
-          <!-- ▓▓▓▓▓ ⛓ CHAIN MODE - white logo (dark bg) ▓▓▓▓▓ -->
-          <img
-            src="images/credshields_white_logo.svg"
-            alt="CredShields"
-            width="110"
-            height="30"
-            class="show-chain"
-          />
-          <!-- ░░░░░ 📱 APPS MODE - black logo (light bg) ░░░░░ -->
-          <img
-            src="images/credshields_black_logo.svg"
-            alt="CredShields"
-            width="110"
-            height="30"
-            class="show-apps"
-          />
-        </a>
-        <button class="mobile-close" id="mobile-close" aria-label="Close menu">
-          ✕
-        </button>
-      </div>
-
-      <div class="mobile-nav-item">
-        <a
-          href="about"
-          class="mobile-nav-link"
-          style="display: block; padding: 16px 0"
-          >About</a
-        >
-      </div>
-
-      <!-- Services -->
-      <div class="mobile-nav-item">
-        <div
-          class="mobile-nav-link mobile-nav-toggle"
-          data-target="mob-solutions"
-        >
-          <span>Services</span>
-          <svg
-            class="mobile-chevron"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            style="transition: transform 200ms"
-          >
-            <path d="M6 9l6 6 6-6" />
-          </svg>
-        </div>
-        <div class="mobile-sub" id="mob-solutions">
-          <a href="services" class="mobile-sub-link">All services →</a>
-          <div class="nav-dropdown-section-title">MANUAL + AI PENTESTING</div>
-          <a href="web-pentest" class="mobile-sub-link">Web App Pentesting</a>
-          <a href="mobile-pentest" class="mobile-sub-link">Mobile App Pentesting</a>
-          <a href="api-security" class="mobile-sub-link">API Security Testing</a>
-          <a href="cloud-pentest" class="mobile-sub-link">Cloud Security Review</a>
-          <a href="red-team" class="mobile-sub-link">Red Team Engagement</a>
-          <div class="nav-dropdown-section-title">CONTINUOUS &amp; TOOLING</div>
-          <a href="devsecops" class="mobile-sub-link">DevSecOps Integration</a>
-          <a href="code-review-sast" class="mobile-sub-link">Source Code Review &amp; SAST</a>
-          <div class="nav-dropdown-section-title">WEB3</div>
-          <a href="web3-security" class="mobile-sub-link">Web3 Security</a>
-          <a href="https://solidityscan.com/" class="mobile-sub-link" target="_blank" rel="noopener noreferrer">SolidityScan ↗</a>
-          <a href="owasp-2026" class="mobile-sub-link">OWASP Smart Contract Top 10 2026</a>
-          <a href="owasp-2025" class="mobile-sub-link">OWASP Smart Contract Top 10 2025</a>
-          <a href="web3-ecosystem" class="mobile-sub-link">Web3 Ecosystem</a>
-          <a href="recently-audited" class="mobile-sub-link">Recently audited</a>
-          <a href="https://solidityscan.com/web3hackhub" class="mobile-sub-link" target="_blank" rel="noopener noreferrer">Web3HackHub ↗</a>
-          <div class="nav-dropdown-section-title">SPECIALIZED</div>
-          <a href="ai-llm-security" class="mobile-sub-link">AI / LLM AppSec</a>
-          <a href="compliance" class="mobile-sub-link">Compliance Readiness</a>
-          <a href="smart-contract-audits" class="mobile-sub-link">Smart Contract Audits</a>
-        </div>
-      </div>
-
-      <!-- Industries -->
-      <div class="mobile-nav-item">
-        <div
-          class="mobile-nav-link mobile-nav-toggle"
-          data-target="mob-industries"
-        >
-          <span>Industries</span>
-          <svg
-            class="mobile-chevron"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            style="transition: transform 200ms"
-          >
-            <path d="M6 9l6 6 6-6" />
-          </svg>
-        </div>
-        <div class="mobile-sub" id="mob-industries">
-          <!-- ⛓ Chain-only -->
-          <a
-            href="web3-protocol-security.html"
-            class="mobile-sub-link nav-chain-only"
-            >Web3 Protocols &amp; Exchanges</a
-          >
-          <a href="stablecoins.html" class="mobile-sub-link nav-chain-only"
-            >Stablecoins</a
-          >
-          <a href="realworldassets.html" class="mobile-sub-link nav-chain-only"
-            >Real World Assets</a
-          >
-          <a href="crosschainbridge.html" class="mobile-sub-link nav-chain-only"
-            >Cross-Chain Bridge</a
-          >
-          <a href="payments.html" class="mobile-sub-link nav-chain-only"
-            >Payments &amp; DeFi</a
-          >
-          <!-- 📱 Apps-only (from apps_site) -->
-          <a href="fintech-security" class="mobile-sub-link"
-            >Finance &amp; Fintech</a
-          >
-          <a href="saas-security" class="mobile-sub-link nav-apps-only"
-            >SaaS &amp; Enterprise</a
-          >
-          <a
-            href="healthcare-security"
-            class="mobile-sub-link nav-apps-only"
-            >Healthcare &amp; Life Sciences</a
-          >
-          <a href="industry-edtech" class="mobile-sub-link nav-apps-only"
-            >EdTech</a
-          >
-          <a
-            href="industry-ecommerce"
-            class="mobile-sub-link nav-apps-only"
-            >E-commerce &amp; Retail</a
-          >
-          <a href="industry-govtech" class="mobile-sub-link nav-apps-only"
-            >Public Sector / GovTech</a
-          >
-          <!-- ✅ Shared -->
-          <a href="gaming-security" class="mobile-sub-link"
-            >Gaming &amp; Digital Assets</a
-          >
-        </div>
-      </div>
-
-      <!-- Resources -->
-      <div class="mobile-nav-item">
-        <div
-          class="mobile-nav-link mobile-nav-toggle"
-          data-target="mob-resources"
-        >
-          <span>Resources</span>
-          <svg
-            class="mobile-chevron"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            style="transition: transform 200ms"
-          >
-            <path d="M6 9l6 6 6-6" />
-          </svg>
-        </div>
-        <div class="mobile-sub" id="mob-resources">
-          <a href="Resources.html" class="mobile-sub-link">All Resources</a>
-          <a href="what-is-ptaas" class="mobile-sub-link">What is PTaaS?</a>
-          <a href="compliance-guides" class="mobile-sub-link">Compliance Guides</a>
-          <a href="security-glossary" class="mobile-sub-link">Security Glossary</a>
-          <a href="pentest-readiness" class="mobile-sub-link">Pentest Readiness Quiz</a>
-          <a href="cve-research" class="mobile-sub-link">CVE Research</a>
-          <a href="brand-kit" class="mobile-sub-link">Brand Kit</a>
-          <a href="https://discover.credshields.com/" class="mobile-sub-link" target="_blank" rel="noopener noreferrer">Blog ↗</a>
-          <a href="resource-library" class="mobile-sub-link">Resource Library</a>
-          <a href="events" class="mobile-sub-link">Events</a>
-          <a href="faq" class="mobile-sub-link">FAQ</a>
-        </div>
-      </div>
-
-      <div class="mobile-nav-item nav-apps-only">
-        <a href="case-studies.html" class="mobile-nav-link">Case Studies</a>
-      </div>
-
-      <div class="mobile-nav-item">
-        <a href="why-us" class="mobile-nav-link">Why Us</a>
-      </div>
-
-      <!-- Institutions - Chain only -->
-      <div class="mobile-nav-item nav-chain-only">
-        <div
-          class="mobile-nav-link mobile-nav-toggle"
-          data-target="mob-institutions"
-        >
-          <span>Institutions</span>
-          <svg
-            class="mobile-chevron"
-            width="16"
-            height="16"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            style="transition: transform 200ms"
-          >
-            <path d="M6 9l6 6 6-6" />
-          </svg>
-        </div>
-        <div class="mobile-sub" id="mob-institutions">
-          <a href="Institutions.html" class="mobile-sub-link">Overview</a>
-          <a href="vc-crypto-funds.html" class="mobile-sub-link"
-            >VCs &amp; Crypto Funds</a
-          >
-          <a href="stablecoins.html" class="mobile-sub-link">Stablecoins</a>
-          <a href="crosschainbridge.html" class="mobile-sub-link"
-            >Cross-Chain Bridge</a
-          >
-          <a href="realworldassets.html" class="mobile-sub-link"
-            >Real World Assets</a
-          >
-          <a href="payments.html" class="mobile-sub-link">Payments</a>
-        </div>
-      </div>
-
-      <div class="mobile-overlay-cta">
-        <a
-          class="btn-secondary-lg btn-mobile-demo"
-          href="https://calendly.com/shashank-credshields/credshields?back=1"
-          target="_blank"
-          rel="noopener noreferrer"
-          style="width: 100%; justify-content: center"
-        >
-          Book a Demo
-        </a>
-        <a
-          class="btn-primary-lg"
-          href="#contact"
-          style="width: 100%; text-align: center"
-        >
-          Get Scoped
-        </a>
-        <button
-          class="btn-secondary-lg"
-          style="width: 100%; justify-content: center"
-          data-free-ai-scan
-        >
-          Run Free AI Scan
-        </button>
-      </div>
-    </div>
+<style>
+  header {
+    font-family: "Figtree Variable", Figtree, system-ui, sans-serif;
+    background: #f4f8f4;
+  }
+  .cs-link { font-family: "Figtree Variable", Figtree, system-ui, sans-serif; font-weight: 600; color: #2e7d0e; }
+  .cs-link:hover { color: #256a0b; }
+  .cs-nav { display: flex; flex-wrap: wrap; gap: 4px; font-size: 15px; font-weight: 500; }
+  .cs-nav__item { position: relative; }
+  .cs-nav__top { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; color: #0a1a0c; transition: background 150ms ease, color 150ms ease; }
+  .cs-nav__top:hover, .cs-nav__item:hover > .cs-nav__top, .cs-nav__item:focus-within > .cs-nav__top { background: #e1f1d9; color: #256a0b; }
+  .cs-nav__top[aria-current] { color: #2e7d0e; }
+  .cs-nav__top:focus-visible, .cs-nav__menu a:focus-visible { outline: none; box-shadow: 0 0 0 2px #f4f8f4, 0 0 0 4px #a8ff45; }
+  .cs-nav__caret { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform 150ms ease; }
+  .cs-nav__item:hover .cs-nav__caret, .cs-nav__item:focus-within .cs-nav__caret { transform: rotate(180deg); }
+  .cs-nav__menu { position: absolute; left: 0; top: 100%; z-index: 60; padding-top: 10px; opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity 150ms ease, transform 150ms ease, visibility 0s linear 150ms; }
+  .cs-nav__item:hover > .cs-nav__menu, .cs-nav__item:focus-within > .cs-nav__menu { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+  .cs-nav__panel { display: grid; gap: 2px; width: 320px; padding: 10px; box-sizing: border-box; background: #ffffff; border: 1px solid rgba(10, 26, 12, 0.12); border-radius: 3px; box-shadow: 0 4px 16px rgba(10, 26, 12, 0.08); text-align: left; }
+  .cs-nav__panel a { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 3px; color: #0a1a0c; transition: background 150ms ease; }
+  .cs-nav__panel a:hover { background: #f4f8f4; color: #0a1a0c; }
+  .cs-nav__panel b { font-size: 15px; font-weight: 600; line-height: 1.3; }
+  .cs-nav__panel span { font-size: 13px; font-weight: 400; line-height: 1.4; color: #4a6650; }
+  .cs-nav__menu--wide { left: -150px; }
+  .cs-nav__panel--cols { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 20px; width: 820px; max-width: calc(100vw - 64px); padding: 18px; }
+  .cs-nav__panel--cols a { padding: 7px 10px; font-size: 14.5px; font-weight: 500; line-height: 1.3; }
+  .cs-nav__col { display: flex; flex-direction: column; gap: 1px; }
+  .cs-nav__h { padding: 6px 10px 8px; font-family: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace; font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #256a0b; }
+  .cs-nav__foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 10px; padding-top: 12px; border-top: 1px solid rgba(10, 26, 12, 0.12); }
+  .cs-nav__foot a { flex-direction: row; font-weight: 600; color: #2e7d0e; }
+  .cs-btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1px solid transparent; font-family: "Figtree Variable", Figtree, system-ui, sans-serif; font-weight: 600; line-height: 1; text-decoration: none; }
+  .cs-btn--primary { background: #2e7d0e; color: #f4f8f4; }
+  .cs-btn--primary:hover, .cs-btn--primary:active { background: #256a0b; }
+  @media (max-width: 1000px) {
+    .cs-nav__menu { display: none; }
+    .cs-nav__caret { display: none; }
+  }
+</style>

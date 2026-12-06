@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/platform-page.css";
+import pageRaw from "../data/platform-page.html?raw";
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = pageRaw.replaceAll("__ROUTE__", base);
+
+const title = "CredShields One: agentic pentesting platform | CredShields";
+const description = "CredShields One runs autonomous agents against each release and marks what they exploited. Start a scan when something changes, and rerun it once the fix ships.";
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="cs-root handoff-platform" set:html={pageHtml} />
+  <script>
+    import { mountPlatformPage } from "../scripts/platform-tour.js";
+    const page = document.querySelector(".handoff-platform");
+    if (page) mountPlatformPage(page);
+  </script>
+</BaseLayout>

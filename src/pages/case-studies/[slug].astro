@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import HandoffReading from "../../components/HandoffReading.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../../styles/handoff-home.css";
+import "../../styles/handoff-reading.css";
+import manifest from "../../data/case-studies/manifest.json";
+
+export function getStaticPaths() {
+  return manifest.map((page) => ({
+    params: { slug: page.slug },
+    props: { page },
+  }));
+}
+
+const files = import.meta.glob("../../data/case-studies/*.html", {
+  query: "?raw",
+  import: "default",
+  eager: true,
+});
+
+const { page } = Astro.props;
+const source = Object.entries(files).find(([file]) => file.endsWith(`/${page.slug}.html`));
+if (!source) throw new Error(`Missing case study markup for ${page.slug}`);
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = source[1].replaceAll("__ROUTE__", base);
+---
+
+<BaseLayout title={page.title} description={page.description}>
+  <HandoffReading html={pageHtml} />
+</BaseLayout>

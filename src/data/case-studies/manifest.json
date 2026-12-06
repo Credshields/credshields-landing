@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "agricultural-marketplace-platform",
+    "title": "Agricultural marketplace platform case study | CredShields",
+    "description": "A web application and API penetration test for an agricultural marketplace platform, covering the farmer facing web platform and every backend API behind it."
+  },
+  {
+    "slug": "aws-cloud-security-audit",
+    "title": "AWS cloud security audit case study | CredShields",
+    "description": "A full infrastructure AWS audit for a crypto friendly neobank: compute, storage, database, networking, and IAM. 42 findings, 1 critical, resolved on retest."
+  },
+  {
+    "slug": "capx-ai",
+    "title": "Capx AI case study | CredShields",
+    "description": "A web and API pentest for Capx AI covering Web3 wallet authentication, Firebase, and on chain transaction logging. 7 findings, including a critical SSRF."
+  },
+  {
+    "slug": "cefi-exchange-platform",
+    "title": "CeFi exchange platform case study | CredShields",
+    "description": "A security engagement for a centralised crypto exchange, where transaction volume and custody responsibility raise the stakes of every finding."
+  },
+  {
+    "slug": "coworking-marketplace-platform",
+    "title": "Coworking marketplace platform case study | CredShields",
+    "description": "A security engagement for an APAC coworking SaaS platform, covering the booking and subscription flows the business runs on."
+  },
+  {
+    "slug": "crypto-exchange-backoffice-security",
+    "title": "Crypto exchange backoffice security case study | CredShields",
+    "description": "An internal backoffice pentest for a global crypto exchange: the trading platform, privileged admin interfaces, and the APIs behind them."
+  },
+  {
+    "slug": "crypto-market-making-infrastructure",
+    "title": "Crypto market making infrastructure case study | CredShields",
+    "description": "A dual track engagement for a crypto market making firm: an AWS audit across 10+ regions plus a red team phishing simulation. All attack vectors blocked."
+  },
+  {
+    "slug": "custody-security-simulation",
+    "title": "Custody security simulation case study | CredShields",
+    "description": "A custody security simulation against a cross border payments and crypto custody operation. Five phishing and dusting scenarios, all blocked."
+  },
+  {
+    "slug": "defi-lending-platform",
+    "title": "DeFi lending platform case study | CredShields",
+    "description": "A dual track engagement for a DeFi private credit platform: a web and API pentest alongside a full AWS cloud audit, both pre launch."
+  },
+  {
+    "slug": "enterprise-mobile-and-web-security-program",
+    "title": "Enterprise mobile and web security programme | CredShields",
+    "description": "An enterprise security programme for a consumer electronics brand: 11 mobile apps across smart appliance, dealer, and enterprise, plus 3 backend systems."
+  },
+  {
+    "slug": "gasless-payment-relay-layer",
+    "title": "Gasless payment relay layer case study | CredShields",
+    "description": "An API assessment of a gasless payment relay: signed token transfers and relay handling, tested on testnet ahead of mainnet launch."
+  },
+  {
+    "slug": "holmes-ai",
+    "title": "Holmes AI case study | CredShields",
+    "description": "A web and API pentest across an AI procurement platform, focused on multi tenant boundaries: who authenticates and who can read whose records."
+  },
+  {
+    "slug": "real-estate-tokenization-platform",
+    "title": "Real estate tokenisation platform case study | CredShields",
+    "description": "2 web audits for a real estate tokenisation platform: the investor dashboard and token purchase flows, and the admin portal behind them."
+  },
+  {
+    "slug": "sports-data-and-betting-analytics",
+    "title": "Sports data and betting analytics case study | CredShields",
+    "description": "A security engagement for a global sports data and betting analytics company, whose data feeds directly influence commercial and regulatory outcomes."
+  },
+  {
+    "slug": "web3-wallet-platform",
+    "title": "Web3 wallet platform case study | CredShields",
+    "description": "A security engagement for a Web3 wallet and DeFi infrastructure platform, where a single flaw can put user held digital assets at risk."
+  }
+]

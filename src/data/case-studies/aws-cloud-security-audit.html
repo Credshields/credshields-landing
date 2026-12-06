@@ -1,0 +1,43 @@
+<nav aria-label="On this page" style="border-bottom: 1px solid rgba(10, 26, 12, 0.12); background: rgb(255, 255, 255);"><div class="rs-wrap" style="display: flex; flex-wrap: wrap; gap: 4px 6px; padding-top: 8px; padding-bottom: 8px;"><a href="__ROUTE__platform#cases" class="rs-sub">← All case studies</a><a href="#stats" class="rs-sub">Findings</a><a href="#risks" class="rs-sub">What was found</a><a href="#outcome" class="rs-sub">Outcome</a><a href="#fits" class="rs-sub">Relevant for</a><a href="#faq" class="rs-sub">Questions</a></div></nav><section>
+  <div class="rs-wrap cz-hero">
+    <div>
+      <nav aria-label="Breadcrumb"><ol class="rs-crumb"><li><a href="__ROUTE__platform">Platform</a></li><li><a href="__ROUTE__platform#cases">Case studies</a></li><li><span aria-current="page">AWS cloud security audit</span></li></ol></nav>
+      <span class="cs-eyebrow" style="color: rgb(37, 106, 11);">CASE STUDY · CRYPTO FRIENDLY NEOBANK</span>
+      <h1 class="rs-h1" style="font-size: 56px;">42 findings across a full AWS environment</h1>
+      <p class="rs-lead">A full infrastructure AWS cloud security audit for a crypto friendly neobank, covering compute, storage, database, networking, and IAM from the root account down.</p>
+    </div>
+    <aside class="cz-facts" aria-label="Engagement scope">
+      <h2>The scope, in short</h2>
+      <dl><dt>ENGAGEMENT TYPE</dt><dd>AWS cloud security audit, full infrastructure review</dd><dt>SCOPE</dt><dd>Complete AWS cloud environment including compute, storage, database, networking, and IAM</dd><dt>INDUSTRY</dt><dd>Fintech, crypto friendly neobank</dd></dl>
+    </aside>
+  </div></section><section id="stats" class="cs-on-deep" style="background: rgb(30, 58, 36); color: rgb(244, 248, 244);">
+  <div class="rs-wrap" style="padding-top: 72px; padding-bottom: 80px;">
+    <span class="cs-eyebrow">Findings overview</span>
+    <h2 class="rs-h2" style="color: rgb(244, 248, 244);">42 findings, 1 critical</h2>
+    <div class="cz-stats"><div class="cz-stat"><b class="cs-hl-deep" style="color: rgb(168, 255, 69);">42</b><span class="cs-eyebrow" style="display: block; margin-top: 12px;">TOTAL FINDINGS</span></div><div class="cz-stat"><b>1</b><span class="cs-eyebrow" style="display: block; margin-top: 12px;">CRITICAL</span></div><div class="cz-stat"><b>7 + 7</b><span class="cs-eyebrow" style="display: block; margin-top: 12px;">HIGH + MEDIUM</span></div><div class="cz-stat"><b>24 + 2</b><span class="cs-eyebrow" style="display: block; margin-top: 12px;">LOW + INFORMATIONAL</span></div></div>
+  </div></section><section id="risks" class="rs-sec">
+  <div class="rs-wrap">
+    <div class="rs-head"><div style="max-width: 700px;"><span class="cs-eyebrow">Key risk areas identified</span><h2 class="rs-h2">What the audit found</h2></div></div>
+    <ol class="cz-risks"><li><span class="cz-risks__n">01</span><p>Cloud storage buckets publicly readable, exposing user and operational data to the open internet.</p></li><li><span class="cz-risks__n">02</span><p>Unencrypted EBS volumes and database snapshots storing sensitive user financial data.</p></li><li><span class="cz-risks__n">03</span><p>Root AWS account accessed and used without MFA, putting the highest privilege credentials at risk.</p></li><li><span class="cz-risks__n">04</span><p>User accounts without MFA across the AWS environment.</p></li><li><span class="cz-risks__n">05</span><p>Load balancer transmitting data in clear text over HTTP, exposing user traffic to interception.</p></li><li><span class="cz-risks__n">06</span><p>Database clusters publicly accessible and unencrypted, with short backup retention reducing recovery options.</p></li><li><span class="cz-risks__n">07</span><p>IAM policy misconfigurations, unused credentials, weak password policies, and unused security groups.</p></li></ol>
+  </div></section><section id="outcome" class="rs-sec" style="background: rgb(255, 255, 255);">
+  <div class="rs-wrap sv-two">
+    <div><span class="cs-eyebrow">Outcome</span><h2 class="rs-h2" style="font-size: 32px;">How it ended</h2></div>
+    <p class="cz-out">Critical public data exposure was resolved. IAM, encryption, and network security were significantly improved on retest.</p>
+  </div></section><section id="fits" class="rs-sec">
+  <div class="rs-wrap sv-two">
+    <div><span class="cs-eyebrow">Relevant for</span><h2 class="rs-h2" style="font-size: 32px;">Environments like this tend to behave the same way</h2></div>
+    <ul class="sv-tick" style="margin-top: 0px; border-bottom: 1px solid rgba(10, 26, 12, 0.12);"><li>Fintech companies on AWS or any major cloud provider.</li><li>Neobanks and digital financial services with cloud first architecture.</li><li>Companies pre fundraising or pre audit needing a full cloud hygiene review.</li></ul>
+  </div></section><section id="faq" class="rs-sec">
+  <div class="rs-wrap sv-two">
+    <div><span class="cs-eyebrow">Common questions</span><h2 class="rs-h2" style="font-size: 32px;">Questions engagements like this raise</h2></div>
+    <div style="border-top: 1px solid rgba(10, 26, 12, 0.12);"><details class="rs-qa"><summary>What does a full AWS infrastructure review cover?</summary><p>Every layer an attacker could reach: compute instances, storage buckets, database clusters, network configuration, load balancers, and the IAM policies governing who and what can act on any of it.</p></details><details class="rs-qa"><summary>How common is root account access without MFA?</summary><p>More common than most teams expect, especially in accounts that grew quickly. It is also one of the highest severity findings possible, since the root account has no ceiling on what it can do.</p></details><details class="rs-qa"><summary>Why flag unused credentials and security groups?</summary><p>Anything unused is untested and unmonitored by definition. It sits in the environment as standing risk with no operational benefit, which makes it a common target and an easy one to remove.</p></details><details class="rs-qa"><summary>What happens after the findings are delivered?</summary><p>A retest cycle against the same findings once fixes land, so each fix is confirmed.</p></details></div>
+  </div></section><section id="more" class="rs-sec">
+  <div class="rs-wrap" style="padding-top: 64px; padding-bottom: 64px;">
+    <div class="rs-head"><div><span class="cs-eyebrow">More case studies</span><h2 class="rs-h2" style="font-size: 32px;">Other engagements</h2></div><a href="__ROUTE__platform#cases" class="cs-link">All 15 case studies →</a></div>
+    <div class="sv-grid3"><a href="__ROUTE__case-studies/agricultural-marketplace-platform" class="rs-card" style="padding: 26px;"><span class="cs-eyebrow" style="color: rgb(37, 106, 11);">Web and API</span><h3 class="rs-h3" style="font-size: 22px;">AgriTech marketplace</h3><p>19 findings, including a shared API key exposing all platform data.</p><span class="rs-more">Read the case study →</span></a><a href="__ROUTE__case-studies/capx-ai" class="rs-card" style="padding: 26px;"><span class="cs-eyebrow" style="color: rgb(37, 106, 11);">Web and API</span><h3 class="rs-h3" style="font-size: 22px;">Capx AI token launch platform</h3><p>7 findings led by a critical SSRF in the API proxy.</p><span class="rs-more">Read the case study →</span></a><a href="__ROUTE__case-studies/cefi-exchange-platform" class="rs-card" style="padding: 26px;"><span class="cs-eyebrow" style="color: rgb(37, 106, 11);">Exchange</span><h3 class="rs-h3" style="font-size: 22px;">Indian crypto exchange</h3><p>High volume transaction systems under test.</p><span class="rs-more">Read the case study →</span></a></div>
+  </div></section><section id="contact" class="cs-on-deep" style="background: rgb(10, 26, 12); color: rgb(244, 248, 244);">
+  <div style="max-width: 1248px; margin: 0px auto; padding: 112px 32px; box-sizing: border-box; text-align: center;">
+    <span class="cs-eyebrow">Scope an engagement</span>
+    <h2 style="margin: 12px auto 0px; max-width: 900px; font-family: &quot;Bricolage Grotesque Variable&quot;, &quot;Bricolage Grotesque&quot;, system-ui, sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.03em;">Start with a <span class="cs-hl-deep">scoping call</span></h2>
+    <div style="margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;"><a href="__ROUTE__contact" class="cs-btn cs-btn--lime">Book an assessment</a><a href="__ROUTE__services" class="cs-btn cs-btn--ghost">See all services</a></div>
+  </div></section>

@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/handoff-reading.css";
+import pageRaw from "../data/resources-page.html?raw";
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = pageRaw.replaceAll("__ROUTE__", base);
+
+const title = "Pentesting guides, comparisons, and tools | CredShields";
+const description = "Reference material for teams scoping a pentest: framework requirements, vulnerability definitions, vendor comparisons, and published CredShields research.";
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="cs-root handoff-reading" set:html={pageHtml} />
+  <script>
+    import { mountResourcesBrowser } from "../scripts/resources-browser.js";
+    const page = document.querySelector(".handoff-reading");
+    if (page) mountResourcesBrowser(page);
+  </script>
+</BaseLayout>

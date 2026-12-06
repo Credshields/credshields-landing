@@ -1,0 +1,207 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/contact-page.css";
+
+const title = "Book a pentest assessment | CredShields";
+const description = "Share what needs securing. CredShields replies with scope and next steps.";
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="contact-page">
+    <div class="rs-wrap" style="display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start; padding-top: 72px; padding-bottom: 96px;">
+      <div style="flex: 1 1 400px; min-width: 0px; max-width: 540px;">
+        <span class="cs-eyebrow" style="color: rgb(37, 106, 11);">Book an assessment</span>
+        <h1 class="rs-h1" style="font-size: 56px;">Start with a scoped assessment</h1>
+        <p class="rs-lead">Share what needs securing. CredShields replies with scope and next steps.</p>
+        <ul style="list-style: none; margin: 32px 0px 0px; padding: 0px; display: flex; flex-direction: column; gap: 14px; font-size: 16px; line-height: 1.5;">
+          <li style="display: flex; gap: 12px;"><svg viewBox="0 0 16 16" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; margin-top: 4px;"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="#2e7d0e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Critical findings reported as soon as they are confirmed</span></li>
+          <li style="display: flex; gap: 12px;"><svg viewBox="0 0 16 16" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; margin-top: 4px;"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="#2e7d0e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>A fixed quote before work starts</span></li>
+          <li style="display: flex; gap: 12px;"><svg viewBox="0 0 16 16" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; margin-top: 4px;"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="#2e7d0e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Scope and pricing before any commitment</span></li>
+        </ul>
+        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid rgba(10, 26, 12, 0.12); display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: rgb(74, 102, 80);">
+          <span>Prefer to see the platform first? <a href="https://calendly.com/shashank-credshields/credshields" target="_blank" rel="noopener" class="cs-link">Book a demo ↗</a></span>
+          <span>Already a CredShields One customer? <a href="https://one.credshields.com/login" target="_blank" rel="noopener" class="cs-link">Sign in ↗</a></span>
+          <span>Want to look around first? <a href={`${base}platform#tour`} class="cs-link">Take the product tour →</a></span>
+        </div>
+      </div>
+      <div id="form" style="flex: 1 1 440px; min-width: 0px; max-width: 580px;">
+        <div class="rs-card" style="padding: 32px; gap: 16px;">
+          <form class="cs-contact-form" data-hubspot-contact-form novalidate>
+            <div class="cs-contact-status" role="status" aria-live="polite"></div>
+            <label class="cs-contact-field"><div>Email <strong>*</strong></div><input type="email" name="email" autocomplete="email" required></label>
+            <fieldset class="cs-contact-fieldset">
+              <legend>What are you looking for from the CredShields team?</legend>
+              <div class="cs-contact-checkgrid">
+                <label class="cs-contact-check"><input type="checkbox" name="need" value="Smart Contract Audit"><span>Smart Contract Audit</span></label>
+                <label class="cs-contact-check"><input type="checkbox" name="need" value="Web Application Audit"><span>Web Application Audit</span></label>
+                <label class="cs-contact-check"><input type="checkbox" name="need" value="Cloud Infrastructure Audit"><span>Cloud Infrastructure Audit</span></label>
+                <label class="cs-contact-check"><input type="checkbox" name="need" value="Others"><span>Others</span></label>
+              </div>
+            </fieldset>
+            <div class="cs-contact-grid">
+              <label class="cs-contact-field"><div>Company Name</div><input type="text" name="company" autocomplete="organization"></label>
+              <label class="cs-contact-field"><div>Project Website</div><input type="url" name="website" inputmode="url" placeholder="https://"></label>
+            </div>
+            <fieldset class="cs-contact-fieldset">
+              <legend>Platform for the project</legend>
+              <div class="cs-contact-checkgrid cs-contact-checkgrid--platform">
+                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Arbitrum"><span>Arbitrum</span></label>
+                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Base"><span>Base</span></label>
+                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Binance"><span>Binance</span></label>
+                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Ethereum"><span>Ethereum</span></label>
+                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Polygon"><span>Polygon</span></label>
+                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Others"><span>Others</span></label>
+              </div>
+            </fieldset>
+            <div class="cs-contact-grid">
+              <label class="cs-contact-field"><div>Telegram ID <strong>*</strong></div><input type="text" name="telegram" autocomplete="off" required></label>
+              <label class="cs-contact-field"><div>Link to the calendar <span>(Schedule Meeting)</span></div><input type="url" name="calendar" inputmode="url" placeholder="https://"></label>
+            </div>
+            <div class="cs-contact-actions">
+              <button class="cs-btn cs-btn--primary cs-contact-submit" type="submit">Submit request</button>
+              <a class="cs-contact-calendar" href="https://calendly.com/koda-credshields/30min" target="_blank" rel="noopener noreferrer">Schedule instead ↗</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script is:inline>
+    (function () {
+      var hubspotSubmitUrl = "https://api.hsforms.com/submissions/v3/integration/submit/24889894/cc23008b-c474-483e-ab9b-031cffe53005";
+      var fieldMap = {
+        email: "email",
+        need: "what_are_you_looking_for_from_the_credshields_team_",
+        company: "company",
+        website: "website",
+        platform: "platform_for_the_project",
+        telegram: "telegram_id",
+        calendar: "link_to_the_calendar_schedule_meeting"
+      };
+      var fallbackFieldMap = {
+        email: "email",
+        company: "company",
+        website: "website",
+        telegram: "telegram_handle",
+        expectation: "briefly_describe_your_expectation_"
+      };
+      var form = document.querySelector("[data-hubspot-contact-form]");
+      if (!form) return;
+
+      function checkedValues(name) {
+        return Array.prototype.slice.call(form.querySelectorAll('input[name="' + name + '"]:checked')).map(function (input) {
+          return input.value;
+        });
+      }
+
+      function normalizeUrl(value) {
+        var trimmed = (value || "").trim();
+        if (!trimmed) return "";
+        if (/^https?:\/\//i.test(trimmed)) return trimmed;
+        return "https://" + trimmed;
+      }
+
+      function setStatus(message, state) {
+        var status = form.querySelector(".cs-contact-status");
+        if (!status) return;
+        status.textContent = message || "";
+        status.dataset.state = state || "";
+      }
+
+      function hubspotCookie() {
+        var match = document.cookie.match(/(?:^|;\s*)hubspotutk=([^;]+)/);
+        return match ? decodeURIComponent(match[1]) : "";
+      }
+
+      function payload(fields) {
+        var body = {
+          submittedAt: Date.now(),
+          fields: fields,
+          context: {
+            pageUri: window.location.href,
+            pageName: document.title
+          }
+        };
+        var hutk = hubspotCookie();
+        if (hutk) body.context.hutk = hutk;
+        return body;
+      }
+
+      function postFields(fields) {
+        return fetch(hubspotSubmitUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload(fields))
+        }).then(function (response) {
+          if (!response.ok) throw new Error("HubSpot returned " + response.status);
+          return response.json().catch(function () { return {}; });
+        });
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var submit = form.querySelector(".cs-contact-submit");
+        var email = form.elements.email.value.trim();
+        var telegram = form.elements.telegram.value.trim();
+        var need = checkedValues("need");
+        var platform = checkedValues("platform");
+
+        if (!email || !telegram) {
+          setStatus("Please add your email and Telegram ID before submitting.", "error");
+          form.reportValidity();
+          return;
+        }
+
+        var fields = [
+          { name: fieldMap.email, value: email },
+          { name: fieldMap.telegram, value: telegram }
+        ];
+        var fallbackFields = [
+          { name: fallbackFieldMap.email, value: email },
+          { name: fallbackFieldMap.telegram, value: telegram }
+        ];
+        var company = form.elements.company.value.trim();
+        var website = normalizeUrl(form.elements.website.value);
+        var calendar = normalizeUrl(form.elements.calendar.value);
+        var expectation = [
+          need.length ? "Looking for: " + need.join(", ") : "",
+          platform.length ? "Platform: " + platform.join(", ") : "",
+          calendar ? "Schedule meeting link: " + calendar : ""
+        ].filter(Boolean).join("\n");
+
+        if (need.length) fields.push({ name: fieldMap.need, value: need.join(";") });
+        if (company) {
+          fields.push({ name: fieldMap.company, value: company });
+          fallbackFields.push({ name: fallbackFieldMap.company, value: company });
+        }
+        if (website) {
+          fields.push({ name: fieldMap.website, value: website });
+          fallbackFields.push({ name: fallbackFieldMap.website, value: website });
+        }
+        if (platform.length) fields.push({ name: fieldMap.platform, value: platform.join(";") });
+        if (calendar) fields.push({ name: fieldMap.calendar, value: calendar });
+        if (expectation) fallbackFields.push({ name: fallbackFieldMap.expectation, value: expectation });
+
+        setStatus("Submitting your request...", "pending");
+        if (submit) submit.disabled = true;
+
+        postFields(fields).catch(function () {
+          return postFields(fallbackFields);
+        }).then(function () {
+          form.reset();
+          setStatus("Thanks. Your request has been submitted and our team will get back to you soon.", "success");
+        }).catch(function () {
+          setStatus("We could not submit the form just now. Please try again, or schedule a meeting instead.", "error");
+        }).finally(function () {
+          if (submit) submit.disabled = false;
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

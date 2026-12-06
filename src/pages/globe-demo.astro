@@ -1,0 +1,35 @@
+---
+import { ParticleOrb } from "../components/particle-orb/ParticleOrb.tsx";
+
+const title = "Particle orb";
+const description = "An interactive particle orb. Drag to rotate, hover to part the dots.";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+  </head>
+  <body>
+    <ParticleOrb client:load />
+    <p>Drag to throw it. Move across the shell to part the particles.</p>
+    <style>
+      html, body { margin: 0; height: 100%; background: #05060a; overflow: hidden; }
+      canvas { cursor: grab; }
+      p {
+        position: fixed;
+        left: 24px;
+        right: 24px;
+        bottom: 22px;
+        margin: 0;
+        pointer-events: none;
+        color: rgba(214, 236, 244, 0.72);
+        font: 15px/1.45 system-ui, sans-serif;
+      }
+    </style>
+  </body>
+</html>
