@@ -1,10 +1,10 @@
 
 .rehaul-get-started {
-  --rehaul-display: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont,
+  --rehaul-display: "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
-  --rehaul-body: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  --rehaul-body: "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
-  --rehaul-mono: "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  --rehaul-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   background: #1e3a24;
   color: #f4f8f4;
   scroll-margin-top: 80px;

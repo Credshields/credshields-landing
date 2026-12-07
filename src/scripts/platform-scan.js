@@ -56,8 +56,8 @@ const SCAN_STAGES = [
   { label: "Validating findings", note: "9 findings · 5 verified exploitable" },
 ];
 
-const DISPLAY = '"Bricolage Grotesque Variable", "Bricolage Grotesque", system-ui, sans-serif';
-const MONO = '"JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace';
+const DISPLAY = '"Bricolage Grotesque Variable", system-ui, sans-serif';
+const MONO = '"JetBrains Mono Variable", ui-monospace, monospace';
 
 function stageIndex(prog) {
   return Math.min(SCAN_STAGES.length - 1, Math.floor(prog / (100 / SCAN_STAGES.length)));

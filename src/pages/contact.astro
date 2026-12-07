@@ -30,8 +30,8 @@ const base = import.meta.env.BASE_URL.endsWith("/")
           <span>Want to look around first? <a href={`${base}platform#tour`} class="cs-link">Take the product tour →</a></span>
         </div>
       </div>
-      <div id="form" style="flex: 1 1 440px; min-width: 0px; max-width: 580px;">
-        <div class="rs-card" style="padding: 32px; gap: 16px;">
+      <div id="form" style="flex: 1 1 440px; min-width: 0px; max-width: 638px;">
+        <div class="rs-card" style="padding: 25px; gap: 16px;">
           <form class="cs-contact-form" data-hubspot-contact-form novalidate>
             <div class="cs-contact-status" role="status" aria-live="polite"></div>
             <label class="cs-contact-field"><div>Email <strong>*</strong></div><input type="email" name="email" autocomplete="email" required></label>
@@ -59,7 +59,7 @@ const base = import.meta.env.BASE_URL.endsWith("/")
                 <label class="cs-contact-check"><input type="checkbox" name="platform" value="Others"><span>Others</span></label>
               </div>
             </fieldset>
-            <div class="cs-contact-grid">
+            <div class="cs-contact-grid cs-contact-grid--calendar">
               <label class="cs-contact-field"><div>Telegram ID <strong>*</strong></div><input type="text" name="telegram" autocomplete="off" required></label>
               <label class="cs-contact-field"><div>Link to the calendar <span>(Schedule Meeting)</span></div><input type="url" name="calendar" inputmode="url" placeholder="https://"></label>
             </div>

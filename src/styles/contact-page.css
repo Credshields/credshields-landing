@@ -1,20 +1,26 @@
-.contact-page { background: #f4f8f4; color: #0a1a0c; font-family: "Figtree Variable", Figtree, system-ui, sans-serif; }
-.rs-wrap { max-width: 1248px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; }
-.rs-h1 { margin: 14px 0 0; font-family: "Bricolage Grotesque Variable", "Bricolage Grotesque", system-ui, sans-serif; font-weight: 600; font-size: 60px; line-height: 1.03; letter-spacing: -0.03em; text-wrap: balance; }
-.rs-lead { margin: 22px 0 0; max-width: 640px; font-size: 20px; line-height: 1.55; color: #4a6650; }
+.contact-page { background: #f4f8f4; color: #0a1a0c; font-family: "Figtree Variable", system-ui, sans-serif; }
+.rs-wrap { max-width: 1314px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; }
+.rs-h1 { margin: 14px 0 0; font-family: "Bricolage Grotesque Variable", system-ui, sans-serif; font-weight: 600; font-size: 60px; line-height: 1.03; letter-spacing: -0.03em; text-wrap: balance; }
+.rs-lead { margin: 22px 0 0; max-width: 640px; font-size: 17px; font-weight: 600; line-height: 1.55; color: #4a6650; }
 .rs-card { display: flex; flex-direction: column; gap: 10px; padding: 24px; background: #ffffff; border: 1px solid rgba(10,26,12,.12); border-radius: 3px; color: #0a1a0c; box-sizing: border-box; }
-.rs-input { width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1px solid rgba(10,26,12,.2); border-radius: 2px; background: #ffffff; font-family: "Figtree Variable", Figtree, system-ui, sans-serif; font-size: 16px; color: #0a1a0c; }
+.rs-input { width: 100%; box-sizing: border-box; min-height: 48px; padding: 12px 14px; border: 1px solid rgba(10,26,12,.2); border-radius: 2px; background: #ffffff; font-family: "Figtree Variable", system-ui, sans-serif; font-size: 16px; color: #0a1a0c; }
 .rs-input:focus { outline: none; box-shadow: 0 0 0 2px #f4f8f4, 0 0 0 4px #a8ff45; }
-.rs-label { display: flex; flex-direction: column; gap: 6px; font-family: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #4a6650; }
+.rs-label { display: flex; flex-direction: column; gap: 6px; font-family: "JetBrains Mono Variable", ui-monospace, monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #4a6650; }
 select.rs-input { appearance: auto; }
-.cs-eyebrow { font-family: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace; font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; line-height: 1.4; }
-.cs-link { font-family: "Figtree Variable", Figtree, system-ui, sans-serif; font-weight: 600; color: #2e7d0e; text-decoration: none; }
+.cs-eyebrow { font-family: "JetBrains Mono Variable", ui-monospace, monospace; font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; line-height: 1.4; }
+.cs-link { font-family: "Figtree Variable", system-ui, sans-serif; font-weight: 600; color: #2e7d0e; text-decoration: none; }
 .cs-link:hover { color: #256a0b; }
-.cs-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border-radius: 999px; border: 1px solid transparent; font-family: "Figtree Variable", Figtree, system-ui, sans-serif; font-size: 16px; font-weight: 600; line-height: 1; text-decoration: none; cursor: pointer; }
+.cs-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 26px; border-radius: 999px; border: 1px solid transparent; font-family: "Figtree Variable", system-ui, sans-serif; font-size: 16px; font-weight: 600; line-height: 1; text-decoration: none; cursor: pointer; }
 .cs-btn--primary { background: #2e7d0e; color: #f4f8f4; }
 .cs-btn--primary:hover, .cs-btn--primary:active { background: #256a0b; }
 .cs-caption { font-size: 13px; line-height: 1.55; color: #4a6650; }
-.contact-page .cs-contact-field { display: block; }
-.contact-page .cs-contact-field input { display: block; width: 100%; margin-top: 8px; }
-.contact-page .cs-contact-field span { display: block; margin-top: 2px; }
+.contact-page .cs-contact-field { display: block; font-family: "JetBrains Mono Variable", ui-monospace, monospace; font-weight: 400; text-transform: uppercase; }
+.contact-page .cs-contact-field strong { font-weight: 400; }
+.contact-page .cs-contact-fieldset legend { font-family: "JetBrains Mono Variable", ui-monospace, monospace; font-weight: 400; text-transform: uppercase; }
+.contact-page .cs-contact-field input { display: block; width: 100%; margin-top: 8px; text-transform: none; background: #ffffff; border-radius: 0; }
+.contact-page .cs-contact-check { background: #ffffff; border-radius: 0; }
+.contact-page .cs-contact-field > div { white-space: nowrap; }
+.contact-page .cs-contact-grid--calendar { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); }
+.contact-page .cs-contact-field span { display: inline; margin-top: 0; font-weight: 400; }
+.contact-page .cs-contact-check span { font-family: "Figtree Variable", system-ui, sans-serif; font-weight: 600; text-transform: capitalize; }
 @media (max-width: 900px) { .rs-h1 { font-size: 44px; } }

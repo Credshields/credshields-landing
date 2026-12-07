@@ -6,11 +6,11 @@ Checked against `src/pages` in this repo on 7 December 2026.
 
 ## Summary
 
-The November handoff has 67 internal routes. **65 have an Astro page. 2 do not.**
+The November handoff has 67 internal routes. **67 have an Astro page.**
 
-This branch brings the export into the Astro site: home, platform, resources, sample report, contact, brand kit, the CVE hub, both OWASP pages, and the resource library are real pages. Guides, case studies, and CVE write-ups are dynamic routes (`/guides/[slug]`, `/case-studies/[slug]`, `/research/[slug]`) fed by markup in `src/data/`. Solution and industry pages are present under shorter slugs.
+This branch brings the export into the Astro site: home, platform, resources, sample report, contact, brand kit, security and trust, the research hub, the CVE hub, both OWASP pages, and the resource library are real pages. Guides, case studies, and CVE write-ups are dynamic routes (`/guides/[slug]`, `/case-studies/[slug]`, `/research/[slug]`) fed by markup in `src/data/`. Solution and industry pages are present under shorter slugs.
 
-Still open: `/security` (header and footer still link `security.html`) and `/research` (the hub; the eight CVE articles already exist). Sign-in stays on `https://one.credshields.com/login`. Privacy policy and terms were never in the export.
+Sign-in stays on `https://one.credshields.com/login`. Privacy policy and terms were never in the export.
 
 **Status**
 
@@ -18,7 +18,7 @@ Still open: `/security` (header and footer still link `security.html`) and `/res
 - **present** — an Astro page exists for this route. The slug may differ from the handoff. This does not prove the handoff markup was copied through; confirm the section content.
 - **missing** — no Astro page. Some of these are still linked from the header, footer, or other pages as `*.html`, which will 404.
 
-**46 done, 19 present, 2 missing.**
+**48 done, 19 present, 0 missing.**
 
 Handoff HTML lives at `../credshields-handoff_2/html/<file>`. PDFs are the same path under `design/pdf/`.
 
@@ -30,7 +30,7 @@ Handoff HTML lives at `../credshields-handoff_2/html/<file>`. PDFs are the same 
 | `/platform` | `html/platform.html` | Start a pentest the day something changes | done | `src/pages/platform.astro` |
 | `/services` | `html/services.html` | Penetration testing that goes all the way to the fix | present | `src/pages/services.astro` |
 | `/contact` | `html/contact.html` | Start with a scoped assessment | done | `src/pages/contact.astro` |
-| `/security` | `html/security.html` | How CredShields secures client data | missing | still linked as `security.html` |
+| `/security` | `html/security.html` | How CredShields secures client data | done | `src/pages/security.astro` |
 | `/careers` | `html/careers.html` | Let's secure it together | present | `src/pages/careers.astro` |
 | `/brand-kit` | `html/brand-kit.html` | Brand brief | done | `src/pages/brand-kit.astro` |
 | `/resources` | `html/resources.html` | Pentesting guides, comparisons, and tools | done | `src/pages/resources.astro` |
@@ -69,7 +69,7 @@ Handoff path prefix `/solutions/`. Landing uses shorter slugs.
 
 | Handoff route | Handoff file | Handoff h1 | Status | Landing page |
 |---|---|---|---|---|
-| `/research` | `html/research.html` | Research behind the testing | missing | CVE pages exist; the hub page does not |
+| `/research` | `html/research.html` | Research behind the testing | done | `src/pages/research.astro` |
 | `/owasp-smart-contract-top-10-2026` | `html/owasp-smart-contract-top-10-2026.html` | OWASP Smart Contract Top 10 2026 | done | `src/pages/owasp-2026.astro` |
 | `/owasp-smart-contract-top-10-2025` | `html/owasp-smart-contract-top-10-2025.html` | OWASP Smart Contract Top 10 2025 | done | `src/pages/owasp-2025.astro` |
 | `/cve-research` | `html/cve-research.html` | Disclosures from CredShields researchers | done | `src/pages/cve-research.astro` |
@@ -153,4 +153,4 @@ These exist in `src/pages` and were not routes in the 19 November export:
 
 ## Missing routes, grouped for agents
 
-1. Trust and hubs: `/security`, `/research`
+None. Every internal handoff route has an Astro page.

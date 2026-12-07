@@ -1,9 +1,29 @@
-function mountScrollSpy() {
-  const nav = document.querySelector('nav[aria-label="On this page"]');
-  const links = nav ? [...nav.querySelectorAll('a[href^="#"]')] : [];
-  const sections = links
-    .map((link) => document.getElementById(link.getAttribute("href").slice(1)))
-    .filter(Boolean);
+function sectionId(link) {
+  const raw = link.getAttribute("href") || "";
+  const hashAt = raw.indexOf("#");
+  if (hashAt < 0) return "";
+  const id = raw.slice(hashAt + 1);
+  if (!id) return "";
+  if (raw.startsWith("#")) return id;
+  try {
+    const url = new URL(link.href, window.location.href);
+    const here = window.location.pathname.replace(/\/+$/, "");
+    const there = url.pathname.replace(/\/+$/, "");
+    return here === there ? id : "";
+  } catch {
+    return "";
+  }
+}
+
+function mountScrollSpy(root) {
+  const nav = (root || document).querySelector('nav[aria-label="On this page"]');
+  const pairs = nav
+    ? [...nav.querySelectorAll("a[href*='#']")]
+        .map((link) => [link, document.getElementById(sectionId(link))])
+        .filter(([, section]) => section)
+    : [];
+  const links = pairs.map(([link]) => link);
+  const sections = pairs.map(([, section]) => section);
   if (!nav || !sections.length) return;
   const mark = () => {
     const line = window.scrollY + 180;
@@ -53,7 +73,7 @@ function mountRequestForm(form, options) {
   const again = document.createElement("button");
   again.type = "button";
   again.className = "rs-chip";
-  again.style.cssText = "cursor:pointer;font-family:Figtree,system-ui,sans-serif";
+  again.style.cssText = "cursor:pointer;font-family:'Figtree Variable',system-ui,sans-serif";
   again.textContent = options.again;
   sent.append(stamp(options.stamp), note, again);
   form.insertAdjacentElement("afterend", sent);
@@ -197,10 +217,80 @@ function mountBrandKit(root) {
   });
 }
 
+function mountSecurityAccordion(root) {
+  const items = [...root.querySelectorAll(".sv-acc__i")];
+  if (items.length !== 4 || root.dataset.securityReady) return;
+  root.dataset.securityReady = "1";
+
+  const select = (index) => {
+    items.forEach((item, itemIndex) => {
+      const on = itemIndex === index;
+      item.classList.toggle("is-on", on);
+      const button = item.querySelector("button");
+      if (button) button.setAttribute("aria-expanded", on ? "true" : "false");
+    });
+  };
+
+  items.forEach((item, index) => {
+    item.addEventListener("click", () => select(index));
+  });
+}
+
+function mountFindingPicker(root) {
+  root.querySelectorAll(".sv-app").forEach((app) => {
+    if (app.dataset.findingsReady) return;
+    const finds = [...app.querySelectorAll(".sv-find")];
+    const views = [...app.querySelectorAll(".sv-fd")];
+    if (!finds.length || finds.length !== views.length) return;
+    app.dataset.findingsReady = "1";
+
+    const select = (index) => {
+      finds.forEach((button, buttonIndex) => {
+        const on = buttonIndex === index;
+        button.classList.toggle("is-on", on);
+        button.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      views.forEach((view, viewIndex) => view.classList.toggle("is-on", viewIndex === index));
+    };
+
+    finds.forEach((button, index) => {
+      button.addEventListener("click", () => select(index));
+    });
+  });
+}
+
+function mountEngagementSteps(root) {
+  const track = root.querySelector(".sv-track");
+  const panels = root.querySelector(".sv-panels");
+  if (!track || !panels || root.dataset.stepsReady) return;
+  const steps = [...track.querySelectorAll(".sv-step")];
+  const views = [...panels.querySelectorAll(".sv-panel")];
+  const marks = [...root.querySelectorAll(".sv-share i")];
+  if (!steps.length || steps.length !== views.length) return;
+  root.dataset.stepsReady = "1";
+
+  const select = (index) => {
+    steps.forEach((step, stepIndex) => {
+      const on = stepIndex === index;
+      step.classList.toggle("is-on", on);
+      step.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    views.forEach((view, viewIndex) => view.classList.toggle("is-on", viewIndex === index));
+    marks.forEach((mark, markIndex) => mark.classList.toggle("is-on", markIndex === index));
+  };
+
+  steps.forEach((step, index) => {
+    step.addEventListener("click", () => select(index));
+  });
+}
+
 export function mountReadingPage(root) {
-  mountScrollSpy();
+  mountScrollSpy(root);
   mountResourceLibrary(root);
   mountSampleReport(root);
   mountMetrics(root);
   mountBrandKit(root);
+  mountSecurityAccordion(root);
+  mountEngagementSteps(root);
+  mountFindingPicker(root);
 }

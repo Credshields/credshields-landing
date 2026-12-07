@@ -18,7 +18,7 @@ const page = (slug: string) => `${base}${slug}`;
     <div style="display: grid; grid-template-columns: repeat(3, minmax(140px, 180px)); gap: 32px; font-size: 15px;">
       <div style="display: flex; flex-direction: column; gap: 10px;"><span class="cs-eyebrow">Explore</span><a href={page("platform")}>CredShields One</a><a href={page("services")}>Pentesting services</a><a href="https://solidityscan.com/" target="_blank" rel="noopener">SolidityScan ↗</a></div>
       <div style="display: flex; flex-direction: column; gap: 10px;"><span class="cs-eyebrow">Company</span><a href={page("about")}>About</a><a href={page("careers")}>Careers</a><a href={page("resources")}>Resources</a><a href={page("brand-kit")}>Brand kit</a><a href="contact.html">Contact</a></div>
-      <div style="display: flex; flex-direction: column; gap: 10px;"><span class="cs-eyebrow">Legal</span><a href="security.html">Security and trust</a><a href="#company">Privacy policy</a><a href="#company">Terms of service</a></div>
+      <div style="display: flex; flex-direction: column; gap: 10px;"><span class="cs-eyebrow">Legal</span><a href={page("security")}>Security and trust</a><a href="#company">Privacy policy</a><a href="#company">Terms of service</a></div>
     </div>
   </div>
   <div style="max-width: 1248px; margin: 0px auto; padding: 22px 32px; box-sizing: border-box; border-top: 1px solid rgba(244, 248, 244, 0.16);">
@@ -42,14 +42,14 @@ const page = (slug: string) => `${base}${slug}`;
 
 <style>
   footer {
-    font-family: "Figtree Variable", Figtree, system-ui, sans-serif;
+    font-family: "Figtree Variable", system-ui, sans-serif;
   }
   footer a {
     color: inherit;
     text-decoration: none;
   }
   .cs-eyebrow {
-    font-family: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
+    font-family: "JetBrains Mono Variable", ui-monospace, monospace;
     font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.14em;
@@ -76,7 +76,7 @@ const page = (slug: string) => `${base}${slug}`;
     border: 1px solid rgba(10, 26, 12, 0.12);
     border-radius: 3px;
     color: #0a1a0c;
-    font-family: "Figtree Variable", Figtree, system-ui, sans-serif;
+    font-family: "Figtree Variable", system-ui, sans-serif;
   }
   .cs-cert img {
     display: block;
@@ -97,7 +97,7 @@ const page = (slug: string) => `${base}${slug}`;
   }
   .cs-cert i {
     font-style: normal;
-    font-family: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
+    font-family: "JetBrains Mono Variable", ui-monospace, monospace;
     font-size: 10.5px;
     font-weight: 500;
     letter-spacing: 0.14em;
@@ -111,7 +111,7 @@ const page = (slug: string) => `${base}${slug}`;
     padding: 0 12px;
     border: 1px solid rgba(244, 248, 244, 0.16);
     border-radius: 999px;
-    font-family: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, monospace;
+    font-family: "JetBrains Mono Variable", ui-monospace, monospace;
     font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.1em;

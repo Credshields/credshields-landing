@@ -38,9 +38,9 @@
   --duration-hover: 150ms; /* Hover and press transitions. */
   --duration-panel: 250ms; /* Panels, drawers, menus. */
   --duration-reveal: 600ms; /* Scroll reveal: fade plus 14px rise. */
-  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
-  --font-body: Figtree, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --font-body: "Figtree Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
   --text-display-1: 700 128px/0.94 var(--font-display); /* Covers and site heroes. One per view. */
   --text-display-2: 600 52px/1.08 var(--font-display); /* Page and section headlines, statement bands. */
   --text-display-3: 600 38px/1.1 var(--font-display); /* Subsection headlines, slide titles. */
@@ -236,29 +236,29 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-shot--deep{border-color:rgba(244,248,244,.16);background:#1e3a24}.cs-shot--deep .cs-shot__bar{background:#0a1a0c;border-color:rgba(244,248,244,.16)}.cs-shot--deep .cs-shot__bar i{background:rgba(244,248,244,.2)}.cs-shot--deep .cs-shot__body{border-color:rgba(244,248,244,.3);background:repeating-linear-gradient(135deg,rgba(244,248,244,.04) 0 10px,transparent 10px 20px)}
 .cs-tile{transition:background 150ms ease}.cs-tile:hover{background:#25482d!important}
 @keyframes csProg{from{width:0}to{width:100%}}.cs-prog{position:absolute;left:0;bottom:0;height:3px;background:#2e7d0e;animation:csProg 3.2s linear}
-.cs-seg{cursor:pointer;min-height:40px;padding:0 16px;border-radius:999px;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:14px;font-weight:600;transition:background 150ms ease,color 150ms ease,border-color 150ms ease}.cs-seg:hover{border-color:#2e7d0e!important}.cs-seg:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45}
+.cs-seg{cursor:pointer;min-height:40px;padding:0 16px;border-radius:999px;font-family:"Figtree Variable", system-ui,sans-serif;font-size:14px;font-weight:600;transition:background 150ms ease,color 150ms ease,border-color 150ms ease}.cs-seg:hover{border-color:#2e7d0e!important}.cs-seg:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45}
 .cs-range{accent-color:#2e7d0e;height:4px}
 .cs-app{background:#f4f8f4;color:#0a1a0c;border:1px solid rgba(10,26,12,.12);border-radius:8px;overflow:hidden;text-align:left}
 .cs-root .cs-app .cs-eyebrow{color:#4a6650}
 .cs-app__bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#ffffff;border-bottom:1px solid rgba(10,26,12,.12)}.cs-app__bar i{width:9px;height:9px;border-radius:50%;background:rgba(10,26,12,.14)}
-.cs-app__name{margin-left:8px;font-family:"Bricolage Grotesque Variable", "Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:14px}.cs-app__crumb{font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:12px;color:#4a6650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cs-app__demo{margin-left:auto;flex:none;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#4a6650;border:1px dashed rgba(10,26,12,.25);padding:3px 9px;border-radius:999px}
+.cs-app__name{margin-left:8px;font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:14px}.cs-app__crumb{font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:12px;color:#4a6650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-app__demo{margin-left:auto;flex:none;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#4a6650;border:1px dashed rgba(10,26,12,.25);padding:3px 9px;border-radius:999px}
 .cs-app__body{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:484px}.cs-app__split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
 .cs-app__side{background:#ffffff;border-right:1px solid rgba(10,26,12,.12);padding:20px 12px;display:flex;flex-direction:column;gap:4px}.cs-app__main{padding:32px 36px;display:flex;flex-direction:column;justify-content:center}
-.cs-tgt{display:flex;align-items:center;gap:10px;width:100%;min-height:42px;padding:0 12px;border:0;border-radius:3px;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:14.5px;font-weight:500;text-align:left;cursor:pointer;transition:background 150ms ease,color 150ms ease}.cs-tgt:hover{background:#e1f1d9!important}.cs-tgt svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.cs-addr{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid rgba(10,26,12,.12);border-radius:2px;background:#ffffff;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:13px}.cs-chip{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border:1px solid rgba(10,26,12,.12);border-radius:999px;background:#ffffff;font-size:13px;color:#4a6650}
+.cs-tgt{display:flex;align-items:center;gap:10px;width:100%;min-height:42px;padding:0 12px;border:0;border-radius:3px;font-family:"Figtree Variable", system-ui,sans-serif;font-size:14.5px;font-weight:500;text-align:left;cursor:pointer;transition:background 150ms ease,color 150ms ease}.cs-tgt:hover{background:#e1f1d9!important}.cs-tgt svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cs-addr{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid rgba(10,26,12,.12);border-radius:2px;background:#ffffff;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:13px}.cs-chip{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border:1px solid rgba(10,26,12,.12);border-radius:999px;background:#ffffff;font-size:13px;color:#4a6650}
 .cs-bar{height:8px;border-radius:999px;background:rgba(10,26,12,.1);overflow:hidden}.cs-bar span{display:block;height:100%;background:#2e7d0e;border-radius:999px;transition:width 160ms linear}@keyframes csFill{from{width:0}to{width:100%}}.cs-bar .cs-fill{animation:csFill 1.8s linear both}
 .cs-stages{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}.cs-stages li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(10,26,12,.12);font-size:15px;transition:opacity 250ms ease}.cs-stages li:last-child{border-bottom:0}
-.cs-stg{width:22px;height:22px;flex:none;border-radius:50%;border:1.5px solid;display:inline-flex;align-items:center;justify-content:center;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:11px;box-sizing:border-box}
+.cs-stg{width:22px;height:22px;flex:none;border-radius:50%;border:1.5px solid;display:inline-flex;align-items:center;justify-content:center;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11px;box-sizing:border-box}
 .cs-cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1px;background:rgba(10,26,12,.12);border:1px solid rgba(10,26,12,.12);border-radius:3px;overflow:hidden}.cs-cell{background:#ffffff;padding:20px}
 .cs-count{display:flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid rgba(10,26,12,.12);border-radius:3px}.cs-count i{width:8px;height:8px;border-radius:50%;flex:none}.cs-count b{margin-left:auto;font-weight:600}
-.cs-fact{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(10,26,12,.12);color:#4a6650}.cs-fact b{font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:13px;font-weight:500;color:#0a1a0c}
-.cs-textbtn{background:transparent;border:0;padding:0;cursor:pointer;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:16px;font-weight:600;color:#2e7d0e}.cs-textbtn:hover{color:#256a0b}
-.cs-step{display:block;width:100%;padding:24px;border:0;text-align:left;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;cursor:pointer;transition:background 150ms ease,box-shadow 150ms ease}.cs-step:hover{background:#25482d!important}
-.cs-sev{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border:1px solid;border-radius:999px;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}.cs-sev::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
-.cs-st{display:inline-flex;align-items:center;height:24px;padding:0 10px;border:1px solid;border-radius:999px;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:12.5px;font-weight:600;transition:background 250ms ease,color 250ms ease}
-.cs-frow{display:flex;flex-direction:column;gap:10px;width:100%;padding:18px 20px;border:0;border-bottom:1px solid rgba(10,26,12,.12);text-align:left;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;cursor:pointer;transition:background 150ms ease,box-shadow 150ms ease}.cs-frow:hover{background:#f4f8f4!important}
-.cs-abtn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid rgba(10,26,12,.2);background:#ffffff;color:#0a1a0c;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:14.5px;font-weight:600;cursor:pointer;transition:background 150ms ease,border-color 150ms ease}.cs-abtn:hover{border-color:#2e7d0e}.cs-abtn--go{background:#2e7d0e;color:#f4f8f4;border-color:#2e7d0e}.cs-abtn--go:hover{background:#256a0b}
+.cs-fact{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(10,26,12,.12);color:#4a6650}.cs-fact b{font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:13px;font-weight:500;color:#0a1a0c}
+.cs-textbtn{background:transparent;border:0;padding:0;cursor:pointer;font-family:"Figtree Variable", system-ui,sans-serif;font-size:16px;font-weight:600;color:#2e7d0e}.cs-textbtn:hover{color:#256a0b}
+.cs-step{display:block;width:100%;padding:24px;border:0;text-align:left;font-family:"Figtree Variable", system-ui,sans-serif;cursor:pointer;transition:background 150ms ease,box-shadow 150ms ease}.cs-step:hover{background:#25482d!important}
+.cs-sev{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border:1px solid;border-radius:999px;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}.cs-sev::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.cs-st{display:inline-flex;align-items:center;height:24px;padding:0 10px;border:1px solid;border-radius:999px;font-family:"Figtree Variable", system-ui,sans-serif;font-size:12.5px;font-weight:600;transition:background 250ms ease,color 250ms ease}
+.cs-frow{display:flex;flex-direction:column;gap:10px;width:100%;padding:18px 20px;border:0;border-bottom:1px solid rgba(10,26,12,.12);text-align:left;font-family:"Figtree Variable", system-ui,sans-serif;cursor:pointer;transition:background 150ms ease,box-shadow 150ms ease}.cs-frow:hover{background:#f4f8f4!important}
+.cs-abtn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid rgba(10,26,12,.2);background:#ffffff;color:#0a1a0c;font-family:"Figtree Variable", system-ui,sans-serif;font-size:14.5px;font-weight:600;cursor:pointer;transition:background 150ms ease,border-color 150ms ease}.cs-abtn:hover{border-color:#2e7d0e}.cs-abtn--go{background:#2e7d0e;color:#f4f8f4;border-color:#2e7d0e}.cs-abtn--go:hover{background:#256a0b}
 .cs-tgt:focus-visible,.cs-step:focus-visible,.cs-frow:focus-visible,.cs-abtn:focus-visible,.cs-textbtn:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45}
 @media (max-width:900px){.cs-app__body,.cs-app__split{grid-template-columns:1fr}.cs-app__side{flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:1px solid rgba(10,26,12,.12)}.cs-tgt{width:auto}.cs-app__main{padding:24px 20px}.cs-app__crumb{display:none}}
 .cs-track::-webkit-scrollbar{display:none}
@@ -267,13 +267,13 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-edge{stroke-dasharray:400;stroke-dashoffset:0}.cs-edge.cs-draw{animation:csDraw 700ms ease both}.cs-edge.cs-draw2{animation:csDraw2 700ms ease both}
 .cs-dot{height:6px;border:0;border-radius:999px;padding:0;cursor:pointer;transition:width 250ms ease,background 250ms ease}.cs-dot:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45}
 .cs-arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(10,26,12,.2);background:#ffffff;color:#0a1a0c;font-size:18px;cursor:pointer;transition:border-color 150ms ease,background 150ms ease}.cs-arrow:hover{border-color:#2e7d0e;background:#e1f1d9}.cs-arrow:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45}
-.cs-slot{display:flex;align-items:center;justify-content:center;min-height:40px;padding:0 8px;border-radius:2px;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:14px;font-weight:600;letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background 300ms ease,border-color 300ms ease,color 300ms ease}
+.cs-slot{display:flex;align-items:center;justify-content:center;min-height:40px;padding:0 8px;border-radius:2px;font-family:"Figtree Variable", system-ui,sans-serif;font-size:14px;font-weight:600;letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background 300ms ease,border-color 300ms ease,color 300ms ease}
 .cs-faq{transition:background 150ms ease}.cs-faq:hover{background:#e1f1d9}
 .cs-loop-btn{cursor:pointer;background:transparent;border:0;padding:0;font-family:inherit}
 .cs-loop-btn:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45;border-radius:999px}
-.cs-input{width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;border:1px solid rgba(10,26,12,.12);border-radius:2px;background:#ffffff;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:16px;color:#0a1a0c}
+.cs-input{width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;border:1px solid rgba(10,26,12,.12);border-radius:2px;background:#ffffff;font-family:"Figtree Variable", system-ui,sans-serif;font-size:16px;color:#0a1a0c}
 .cs-input:focus{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45}
-.cs-link{font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-weight:600;color:#2e7d0e}.cs-link:hover{color:#256a0b}
+.cs-link{font-family:"Figtree Variable", system-ui,sans-serif;font-weight:600;color:#2e7d0e}.cs-link:hover{color:#256a0b}
 @media (max-width:1100px){.cs-pin,.cs-detail{display:none}.cs-stage{height:520px}}
 @media (max-width:760px){.cs-field{display:none}.cs-stage{height:380px}}
 
@@ -295,7 +295,7 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-nav__panel--cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 20px;width:820px;max-width:calc(100vw - 64px);padding:18px}
 .cs-nav__panel--cols a{padding:7px 10px;font-size:14.5px;font-weight:500;line-height:1.3}
 .cs-nav__col{display:flex;flex-direction:column;gap:1px}
-.cs-nav__h{padding:6px 10px 8px;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#256a0b}
+.cs-nav__h{padding:6px 10px 8px;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#256a0b}
 .cs-nav__foot{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:10px;padding-top:12px;border-top:1px solid rgba(10,26,12,.12)}
 .cs-nav__foot a{flex-direction:row;font-weight:600;color:#2e7d0e}
 @media (max-width:1000px){.cs-nav__menu{display:none}.cs-nav__caret{display:none}}
@@ -308,7 +308,7 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-trust__logo:hover img{opacity:1}
 @keyframes csTrust{to{transform:translateX(calc(-100% / 3))}}
 @media (prefers-reduced-motion:reduce){.cs-trust__track{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.cs-trust__logo[aria-hidden="true"]{display:none}.cs-trust__rail{-webkit-mask-image:none;mask-image:none}}
-.cs-path{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;margin:-8px 0;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;line-height:1.4;color:#4a6650}
+.cs-path{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;margin:-8px 0;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;line-height:1.4;color:#4a6650}
 .cs-path a{color:inherit;text-decoration:none;padding:8px 0 6px;border-bottom:2px solid transparent;transition:color 150ms ease,border-color 150ms ease}
 .cs-path a:hover{color:#0a1a0c}
 .cs-path a.is-on{color:#0a1a0c;border-bottom-color:#2e7d0e}
@@ -316,8 +316,8 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-path span{color:rgba(10,26,12,.38)}
 .cs-rows{border-top:1px solid rgba(10,26,12,.12)}
 .cs-row{display:grid;grid-template-columns:132px minmax(0,1fr) 24px;gap:20px;align-items:baseline;padding:26px 0;border-bottom:1px solid rgba(10,26,12,.12);text-decoration:none;color:#0a1a0c}
-.cs-row__t{font-family:"Bricolage Grotesque Variable", "Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:22px;line-height:1.2;letter-spacing:-0.02em;transition:color 150ms ease}
-.cs-row__a{font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-weight:600;font-size:18px;color:#2e7d0e;text-align:right;transition:transform 150ms ease}
+.cs-row__t{font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:22px;line-height:1.2;letter-spacing:-0.02em;transition:color 150ms ease}
+.cs-row__a{font-family:"Figtree Variable", system-ui,sans-serif;font-weight:600;font-size:18px;color:#2e7d0e;text-align:right;transition:transform 150ms ease}
 .cs-row:hover .cs-row__t{color:#256a0b}
 .cs-row:hover .cs-row__a{transform:translateX(4px)}
 .cs-row:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45}
@@ -325,32 +325,32 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 @media (max-width:560px){.cs-loop__label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 .cs-ph{border-top:1px solid rgba(10,26,12,.12)}
 .cs-ph__wrap{max-width:1248px;margin:0 auto;padding:88px 32px;box-sizing:border-box}
-.cs-ph__flag{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px dashed rgba(10,26,12,.5);border-radius:2px;background:#ffffff;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#0a1a0c}
+.cs-ph__flag{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px dashed rgba(10,26,12,.5);border-radius:2px;background:#ffffff;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#0a1a0c}
 .cs-ph__lead{margin:14px 0 0;max-width:520px;font-size:18px;line-height:1.5;color:#4a6650}
 .cs-ph__panel,.cs-ph__split{margin-top:40px;border:1.5px dashed rgba(10,26,12,.3);border-radius:6px;background:repeating-linear-gradient(135deg,rgba(10,26,12,.03) 0 10px,transparent 10px 20px);overflow:hidden}
-.cs-ph__top{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1.5px dashed rgba(10,26,12,.3);font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:12.5px;color:#4a6650}
+.cs-ph__top{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1.5px dashed rgba(10,26,12,.3);font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:12.5px;color:#4a6650}
 .cs-ph__top i{width:9px;height:9px;border-radius:50%;background:rgba(10,26,12,.14)}.cs-ph__top span{margin-left:8px}
 .cs-ph__cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.5px}
 .cs-ph__col{display:flex;flex-direction:column;gap:14px;padding:32px;outline:1.5px dashed rgba(10,26,12,.3)}
-.cs-ph__k{font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#4a6650}
-.cs-ph__n{font-family:"Bricolage Grotesque Variable", "Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:40px;line-height:1;letter-spacing:-.03em;color:rgba(10,26,12,.38)}
+.cs-ph__k{font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#4a6650}
+.cs-ph__n{font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:40px;line-height:1;letter-spacing:-.03em;color:rgba(10,26,12,.38)}
 .cs-ph__rows{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .cs-ph__rows li{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;color:#4a6650}
-.cs-ph__rows b{padding:3px 8px;border:1px dashed rgba(10,26,12,.3);border-radius:2px;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.cs-ph__rows b{padding:3px 8px;border:1px dashed rgba(10,26,12,.3);border-radius:2px;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
 .cs-ph__meter{display:block;height:10px;margin-top:6px;border:1px dashed rgba(10,26,12,.3);border-radius:999px}
 .cs-ph__note{font-size:15px;line-height:1.5;color:#4a6650}
 .cs-ph__split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1.5px}
 .cs-ph__tabs{display:flex;flex-direction:column;gap:12px;padding:32px;outline:1.5px dashed rgba(10,26,12,.3)}
-.cs-ph__tab{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 18px;border:1.5px dashed rgba(10,26,12,.3);border-radius:3px;background:#ffffff;font-family:"Bricolage Grotesque Variable", "Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:17px;text-align:center;color:rgba(10,26,12,.5)}
+.cs-ph__tab{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 18px;border:1.5px dashed rgba(10,26,12,.3);border-radius:3px;background:#ffffff;font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:17px;text-align:center;color:rgba(10,26,12,.5)}
 .cs-ph__tab.is-on{border-style:solid;border-color:#0a1a0c;color:#0a1a0c}
 .cs-ph__detail{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:40px 36px;outline:1.5px dashed rgba(10,26,12,.3)}
 .cs-ph__line{display:block;height:9px;border-radius:2px;background:rgba(10,26,12,.1)}
 .cs-gapside{padding:32px;border-left:1px solid rgba(10,26,12,.12);display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-width:0}
 @media (max-width:905px){.cs-gapside{border-left:0;border-top:1px solid rgba(10,26,12,.12)}}
 .cs-slab{cursor:pointer}.cs-slab:hover .cs-stack__lab{fill:#0a1a0c}
-.cs-stack__lab{font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:12.5px;font-weight:500}
-.cs-stack__mark{font-family:"Figtree Variable", Figtree, system-ui,sans-serif;font-size:12.5px;font-weight:600}
-.cs-stack__note{font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.cs-stack__lab{font-family:"Figtree Variable", system-ui,sans-serif;font-size:12.5px;font-weight:500}
+.cs-stack__mark{font-family:"Figtree Variable", system-ui,sans-serif;font-size:12.5px;font-weight:600}
+.cs-stack__note{font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
 @media (max-width:640px){.cs-stack{width:136%!important;margin:0 -18%;transform:translateX(4%)}.cs-stack__lab,.cs-stack__lead,.cs-stack__mark,.cs-stack__note{display:none}.cs-gapside{padding:28px 24px}}
 @media (max-width:860px){.cs-panel{grid-template-columns:minmax(0,1fr)!important;gap:28px!important;padding:28px 24px!important;min-height:0!important}}
 .cs-range2{-webkit-appearance:none;appearance:none;display:block;width:100%;height:28px;margin:0;background:transparent;cursor:pointer}
@@ -370,28 +370,28 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-fixd__p{grid-area:1/1;display:flex;flex-direction:column;align-items:flex-start;gap:16px;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity 260ms ease,transform 260ms ease,visibility 0s linear 260ms}
 .cs-fixd__p.is-on{opacity:1;visibility:visible;transform:none;transition:opacity 380ms ease 160ms,transform 520ms cubic-bezier(.2,.8,.2,1) 160ms,visibility 0s}
 .cs-aud{display:flex;gap:8px;height:330px}
-.cs-aud__p{position:relative;flex:1 1 0;min-width:0;overflow:hidden;margin:0;padding:0;border:1px solid rgba(10,26,12,.12);border-radius:4px;background:#f4f8f4;color:#0a1a0c;font-family:"Figtree Variable", Figtree, system-ui,sans-serif;text-align:left;cursor:pointer;transition:flex-grow 620ms cubic-bezier(.2,.8,.2,1),background 320ms ease,border-color 320ms ease}
+.cs-aud__p{position:relative;flex:1 1 0;min-width:0;overflow:hidden;margin:0;padding:0;border:1px solid rgba(10,26,12,.12);border-radius:4px;background:#f4f8f4;color:#0a1a0c;font-family:"Figtree Variable", system-ui,sans-serif;text-align:left;cursor:pointer;transition:flex-grow 620ms cubic-bezier(.2,.8,.2,1),background 320ms ease,border-color 320ms ease}
 .cs-aud__p:hover{border-color:#2e7d0e;background:#e1f1d9}
 .cs-aud__p.is-on,.cs-aud__p.is-on:hover{background:#0a1a0c;border-color:#0a1a0c;cursor:default}
 .cs-aud__p:focus-visible{outline:none;box-shadow:0 0 0 2px #ffffff,0 0 0 4px #a8ff45}
 .cs-aud__tab{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:22px 20px}
 .cs-aud__label{transition:opacity 240ms ease 200ms}.cs-aud__p.is-on .cs-aud__label{opacity:0;transition:opacity 120ms ease}.cs-aud__n{transition:color 320ms ease}.cs-aud__p.is-on .cs-aud__n{color:rgba(244,248,244,.6)}
 .cs-aud__p.is-on .cs-aud__tab{padding-left:36px}
-.cs-aud__n{font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.14em;color:#4a6650}
-.cs-aud__label{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Bricolage Grotesque Variable", "Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:19px;line-height:1.15;letter-spacing:-.01em;white-space:nowrap}
+.cs-aud__n{font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.14em;color:#4a6650}
+.cs-aud__label{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:19px;line-height:1.15;letter-spacing:-.01em;white-space:nowrap}
 .cs-aud__body{position:absolute;left:36px;bottom:34px;width:min(600px,calc(100vw - 150px));display:flex;flex-direction:column;align-items:flex-start;gap:14px;opacity:0;transform:translateY(14px);transition:opacity 140ms ease,transform 140ms ease;pointer-events:none}
 .cs-aud__p.is-on .cs-aud__body{opacity:1;transform:none;transition:opacity 420ms ease 280ms,transform 620ms cubic-bezier(.2,.8,.2,1) 280ms}
-.cs-aud__k{font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#a8ff45}
-.cs-aud__t{font-family:"Bricolage Grotesque Variable", "Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:clamp(28px,3.3vw,44px);line-height:1.06;letter-spacing:-.025em;color:#f4f8f4;text-wrap:balance}
+.cs-aud__k{font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#a8ff45}
+.cs-aud__t{font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:clamp(28px,3.3vw,44px);line-height:1.06;letter-spacing:-.025em;color:#f4f8f4;text-wrap:balance}
 .cs-aud__d{max-width:500px;font-size:17px;line-height:1.55;color:rgba(244,248,244,.82)}
 @media (max-width:900px){.cs-aud{flex-direction:column;height:auto}.cs-aud__p{flex:none!important;height:60px;transition:height 520ms cubic-bezier(.2,.8,.2,1),background 320ms ease,border-color 320ms ease}.cs-aud__p.is-on{height:310px}.cs-aud__tab{flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;padding:0 20px;height:60px}.cs-aud__label{writing-mode:horizontal-tb;transform:none;font-size:17px}.cs-aud__p.is-on .cs-aud__tab{padding-left:20px}.cs-aud__body{left:20px;right:20px;bottom:24px;width:auto}}
 @media (prefers-reduced-motion:reduce){.cs-aud__p,.cs-aud__body,.cs-fixd__p{transition:none!important}}
 .cs-certs{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.cs-cert{display:inline-flex;align-items:center;gap:10px;min-height:58px;box-sizing:border-box;padding:7px 16px 7px 9px;background:#ffffff;border:1px solid rgba(10,26,12,.12);border-radius:3px;color:#0a1a0c;font-family:"Figtree Variable", Figtree, system-ui,sans-serif}
+.cs-cert{display:inline-flex;align-items:center;gap:10px;min-height:58px;box-sizing:border-box;padding:7px 16px 7px 9px;background:#ffffff;border:1px solid rgba(10,26,12,.12);border-radius:3px;color:#0a1a0c;font-family:"Figtree Variable", system-ui,sans-serif}
 .cs-cert img{display:block;height:42px;width:auto;flex:none}
 .cs-cert span{display:flex;flex-direction:column;gap:3px;line-height:1.15}
 .cs-cert b{font-weight:600;font-size:14.5px;white-space:nowrap}
-.cs-cert i{font-style:normal;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#4a6650}
+.cs-cert i{font-style:normal;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#4a6650}
 .cs-tp{color:inherit}.cs-tp:hover{color:#f4f8f4;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:640px){footer#company div[style*="grid-template-columns: repeat("]{grid-template-columns:repeat(2,minmax(0,1fr))!important;width:100%}}
 @media (max-width:1040px){.cs-root header{height:auto!important;padding-top:16px!important;padding-bottom:16px!important;row-gap:10px!important}}
@@ -399,10 +399,10 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-agc__card{display:flex;flex-direction:column;gap:12px;padding:28px;background:#ffffff;border:1px solid rgba(10,26,12,.12);border-radius:3px;color:#0a1a0c}
 .cs-agc__ic{width:44px;height:44px;border-radius:50%;background:#e1f1d9;display:inline-flex;align-items:center;justify-content:center}
 .cs-agc__ic svg{width:22px;height:22px;fill:none;stroke:#2e7d0e;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.cs-agc__t{margin:4px 0 0;font-family:"Bricolage Grotesque Variable", "Bricolage Grotesque",system-ui,sans-serif;font-weight:600;font-size:21px;line-height:1.15;letter-spacing:-.01em}
+.cs-agc__t{margin:4px 0 0;font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:21px;line-height:1.15;letter-spacing:-.01em}
 .cs-agc__d{margin:0;font-size:15px;line-height:1.55;color:#4a6650}
 .cs-agc__l{list-style:none;margin:auto 0 0;padding:8px 0 0;display:flex;flex-wrap:wrap;gap:6px}
-.cs-agc__l li{padding:4px 10px;border:1px solid rgba(10,26,12,.14);border-radius:999px;font-family:"JetBrains Mono Variable", "JetBrains Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.04em;color:#4a6650}
+.cs-agc__l li{padding:4px 10px;border:1px solid rgba(10,26,12,.14);border-radius:999px;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11.5px;letter-spacing:.04em;color:#4a6650}
 .cs-agc__card--ink{background:#0a1a0c;border-color:#0a1a0c;color:#f4f8f4}
 .cs-agc__card--ink .cs-agc__ic{background:rgba(168,255,69,.14)}
 .cs-agc__card--ink .cs-agc__ic svg{stroke:#a8ff45}
