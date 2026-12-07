@@ -256,14 +256,14 @@ html[data-mode="apps"] .nav-wrap:not(.is-scrolled) .mobile-menu-btn span {
 }
 
 .nav-wrap .nav-link {
-  font: 500 14px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 14px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
 
 .nav-wrap .nav-dropdown-item,
 .nav-wrap .nav-dropdown-flagship-row {
-  font: 400 14.5px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 400 14.5px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
@@ -273,7 +273,7 @@ html[data-mode="apps"] .nav-wrap:not(.is-scrolled) .mobile-menu-btn span {
 }
 
 .nav-wrap .nav-actions .btn-primary {
-  font: 600 14px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 600 14px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
@@ -284,7 +284,7 @@ html[data-mode="apps"] .nav-wrap:not(.is-scrolled) .mobile-menu-btn span {
   border-radius: var(--radius);
   background: transparent;
   color: #0a1a0c;
-  font: 500 14px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 14px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   white-space: nowrap;
   transition:
@@ -324,13 +324,13 @@ html[data-mode="apps"]
 }
 
 .mobile-overlay .mobile-nav-link {
-  font: 500 14.5px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 14.5px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
 
 .mobile-overlay .mobile-sub-link {
-  font: 400 14.5px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 400 14.5px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }

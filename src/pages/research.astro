@@ -1,0 +1,26 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/handoff-reading.css";
+import pageRaw from "../data/reading/research.html?raw";
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = pageRaw.replaceAll("__ROUTE__", base);
+
+const title = "Security research: OWASP, CVEs, and Web3 data | CredShields";
+const description = "CredShields research: the OWASP Smart Contract Top 10, CVE disclosures credited by Apple, Google, and Red Hat, and the Web3HackHub incident database.";
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="cs-root handoff-reading" set:html={pageHtml} />
+  <script>
+    import { mountResearchFilters } from "../scripts/research-filters.js";
+    const page = document.querySelector(".handoff-reading");
+    if (page) mountResearchFilters(page);
+  </script>
+</BaseLayout>

@@ -1871,9 +1871,9 @@ html[data-mode="apps"] .eyebrow-num { color: var(--green); }
 
 /* Shared typography and palette for refreshed pages. */
 :root {
-  --font-display: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-  --font-body: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-  --font-code: "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  --font-display: "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-body: "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-code: "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   --color-forest: #2E7D0E;
   --color-forest-600: #256A0B;
   --color-forest-100: #E1F1D9;
@@ -3147,14 +3147,14 @@ html[data-mode="apps"] .nav-wrap:not(.is-scrolled) .mobile-menu-btn span {
 }
 
 .nav-wrap .nav-link {
-  font: 500 14px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 14px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
 
 .nav-wrap .nav-dropdown-item,
 .nav-wrap .nav-dropdown-flagship-row {
-  font: 400 14.5px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 400 14.5px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
@@ -3164,7 +3164,7 @@ html[data-mode="apps"] .nav-wrap:not(.is-scrolled) .mobile-menu-btn span {
 }
 
 .nav-wrap .nav-actions .btn-primary {
-  font: 600 14px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 600 14px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
@@ -3175,7 +3175,7 @@ html[data-mode="apps"] .nav-wrap:not(.is-scrolled) .mobile-menu-btn span {
   border-radius: var(--radius);
   background: transparent;
   color: #0a1a0c;
-  font: 500 14px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 14px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   white-space: nowrap;
   transition:
@@ -3215,13 +3215,13 @@ html[data-mode="apps"]
 }
 
 .mobile-overlay .mobile-nav-link {
-  font: 500 14.5px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 14.5px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
 
 .mobile-overlay .mobile-sub-link {
-  font: 400 14.5px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 400 14.5px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: 0;
 }
@@ -3229,9 +3229,9 @@ html[data-mode="apps"]
 .rehaul-hero {
   --rehaul-display: "Figtree Variable", "JetBrains Mono Variable", "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
-  --rehaul-body: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  --rehaul-body: "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
-  --rehaul-mono: "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  --rehaul-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   --rehaul-lime: #a8ff45;
   position: relative;
   display: flex;
@@ -3529,7 +3529,7 @@ html[data-mode="apps"]
 .rehaul-clients-title {
   margin: 0;
   color: #4a6650;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.18em;
   text-align: center;
   text-transform: uppercase;
@@ -3600,7 +3600,7 @@ html[data-mode="apps"]
 .rehaul-platform-eyebrow {
   margin-bottom: 18px;
   color: #2e7d0e;
-  font: 500 12px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 12px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
@@ -3609,7 +3609,7 @@ html[data-mode="apps"]
   margin: 0 0 18px;
   color: #2e7d0e;
   font: 600 clamp(30px, calc(20.8px + 2.8vw), 52px) / 1.08
-    "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: -0.025em;
   text-wrap: pretty;
@@ -3618,7 +3618,7 @@ html[data-mode="apps"]
 .rehaul-platform-intro {
   margin: 0 0 40px;
   color: #4a6650;
-  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree",
+  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree Variable",
     -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -3691,7 +3691,7 @@ html[data-mode="apps"]
 .rehaul-product-url {
   margin-left: 12px;
   color: #4a6650;
-  font: 400 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
 }
 
 .rehaul-product-bar-small .rehaul-product-url {
@@ -3711,7 +3711,7 @@ html[data-mode="apps"]
   flex-wrap: wrap;
   gap: 12px;
   color: #4a6650;
-  font: 400 14px/1.55 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 14px/1.55 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -3726,7 +3726,7 @@ html[data-mode="apps"]
 .rehaul-platform-caption-label {
   flex-shrink: 0;
   color: #2e7d0e;
-  font: 500 10px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 10px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
 }
 
@@ -3761,7 +3761,7 @@ html[data-mode="apps"]
 }
 
 .rehaul-platform-card-copy strong {
-  font: 600 24px/1.2 "Bricolage Grotesque", -apple-system,
+  font: 600 24px/1.2 "Bricolage Grotesque Variable", -apple-system,
     BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 }
 
@@ -3856,7 +3856,7 @@ html[data-mode="apps"]
 .rehaul-position-lead,
 .rehaul-position-copy {
   color: #0a1a0c;
-  font: 400 clamp(14px, calc(12px + 0.5vw), 17px) / 1.8 "Figtree",
+  font: 400 clamp(14px, calc(12px + 0.5vw), 17px) / 1.8 "Figtree Variable",
     -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -3892,14 +3892,14 @@ html[data-mode="apps"]
 
 .rehaul-release-label {
   color: #4a6650;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
 }
 
 .rehaul-release-copy {
   margin-top: 6px;
   color: #4a6650;
-  font: 400 13px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 400 13px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
@@ -3907,7 +3907,7 @@ html[data-mode="apps"]
   align-self: center;
   padding: 0 10px;
   color: #4a6650;
-  font: 400 14px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 14px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
 }
 
 .rehaul-release-arrow-accent {
@@ -3929,7 +3929,7 @@ html[data-mode="apps"]
 
 .rehaul-release-featured-title > span:first-child {
   color: #256a0b;
-  font: 600 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 600 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
 }
 
@@ -3940,7 +3940,7 @@ html[data-mode="apps"]
   border-radius: 999px;
   background: #efffdd;
   color: #1e3a24;
-  font: 500 11px/1.4 "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px/1.4 "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -3964,7 +3964,7 @@ html[data-mode="apps"]
 .rehaul-how-intro {
   margin: 0 0 48px;
   color: #4a6650;
-  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree",
+  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree Variable",
     -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -3996,7 +3996,7 @@ html[data-mode="apps"]
 .rehaul-how-number {
   padding-top: 3px;
   color: #4a6650;
-  font: 600 13px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 600 13px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
 }
 
 .rehaul-how-stage-heading {
@@ -4010,7 +4010,7 @@ html[data-mode="apps"]
 .rehaul-how-stage h3 {
   margin: 0;
   color: #0a1a0c;
-  font: 600 18px/1.2 "Bricolage Grotesque", -apple-system,
+  font: 600 18px/1.2 "Bricolage Grotesque Variable", -apple-system,
     BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   letter-spacing: -0.015em;
 }
@@ -4018,7 +4018,7 @@ html[data-mode="apps"]
 .rehaul-how-stage p {
   margin: 0;
   color: #4a6650;
-  font: 400 14.5px/1.6 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 14.5px/1.6 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4029,7 +4029,7 @@ html[data-mode="apps"]
   align-items: center;
   gap: 6px;
   border-radius: 999px;
-  font: 500 11px/1.4 "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px/1.4 "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -4062,7 +4062,7 @@ html[data-mode="apps"]
   gap: 16px;
   border-bottom: 1px solid rgba(244, 248, 244, 0.12);
   color: rgba(244, 248, 244, 0.5);
-  font: 400 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
 }
 
 .rehaul-terminal-live {
@@ -4075,7 +4075,7 @@ html[data-mode="apps"]
   overflow-x: auto;
   padding: 18px 16px;
   color: rgba(244, 248, 244, 0.78);
-  font: 400 12.5px/1.9 "JetBrains Mono", ui-monospace, "SF Mono",
+  font: 400 12.5px/1.9 "JetBrains Mono Variable", ui-monospace, "SF Mono",
     monospace;
 }
 
@@ -4110,14 +4110,14 @@ html[data-mode="apps"]
 .rehaul-scope-note > div {
   margin-bottom: 8px;
   color: #2e7d0e;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
 }
 
 .rehaul-scope-note p {
   margin: 0;
   color: #4a6650;
-  font: 400 14px/1.6 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 14px/1.6 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4156,7 +4156,7 @@ html[data-mode="apps"]
 
 .rehaul-compare-head {
   color: #4a6650;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.12em;
 }
 
@@ -4177,7 +4177,7 @@ html[data-mode="apps"]
 
 .rehaul-compare-label {
   color: #0a1a0c;
-  font: 500 14px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 14px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
@@ -4211,7 +4211,7 @@ html[data-mode="apps"]
 
 .rehaul-compare-value {
   color: #4a6650;
-  font: 400 12px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 12px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
 }
 
 .rehaul-compare-featured-value {
@@ -4238,7 +4238,7 @@ html[data-mode="apps"]
 .rehaul-who-intro {
   margin: 0 0 44px;
   color: #4a6650;
-  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree",
+  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree Variable",
     -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4272,14 +4272,14 @@ html[data-mode="apps"]
 
 .rehaul-who-label {
   color: #4a6650;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
 }
 
 .rehaul-who-card h3 {
   margin: 0;
   color: #0a1a0c;
-  font: 600 20px/1.2 "Bricolage Grotesque", -apple-system,
+  font: 600 20px/1.2 "Bricolage Grotesque Variable", -apple-system,
     BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   letter-spacing: -0.02em;
   text-wrap: balance;
@@ -4288,7 +4288,7 @@ html[data-mode="apps"]
 .rehaul-who-card p {
   margin: 0;
   color: #4a6650;
-  font: 400 15px/1.65 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 15px/1.65 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4297,7 +4297,7 @@ html[data-mode="apps"]
   margin-top: auto;
   padding-top: 8px;
   color: #4a6650;
-  font: 400 12px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 12px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.06em;
 }
 
@@ -4315,7 +4315,7 @@ html[data-mode="apps"]
 .rehaul-team-intro {
   margin: 0 0 48px;
   color: #4a6650;
-  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree",
+  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree Variable",
     -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4334,7 +4334,7 @@ html[data-mode="apps"]
 
 .rehaul-team-stat-value {
   color: #0a1a0c;
-  font: 700 clamp(30px, 3vw, 40px) "Bricolage Grotesque", -apple-system,
+  font: 700 clamp(30px, 3vw, 40px) "Bricolage Grotesque Variable", -apple-system,
     BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   letter-spacing: -0.02em;
 }
@@ -4342,7 +4342,7 @@ html[data-mode="apps"]
 .rehaul-team-stat-label {
   margin-top: 6px;
   color: #4a6650;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
 }
 
@@ -4378,20 +4378,20 @@ html[data-mode="apps"]
 .rehaul-team-person h3 {
   margin: 0;
   color: #0a1a0c;
-  font: 600 16px "Bricolage Grotesque", -apple-system, BlinkMacSystemFont,
+  font: 600 16px "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
 }
 
 .rehaul-team-person h3 + div {
   color: #4a6650;
-  font: 400 12px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 400 12px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
 .rehaul-team-card > p {
   margin: 0;
   color: #4a6650;
-  font: 400 14px/1.6 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 14px/1.6 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4399,7 +4399,7 @@ html[data-mode="apps"]
 .rehaul-team-credentials {
   margin-top: 12px;
   color: #4a6650;
-  font: 400 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.04em;
 }
 
@@ -4438,7 +4438,7 @@ html[data-mode="apps"]
 .rehaul-controls-eyebrow {
   margin-bottom: 18px;
   color: #a8ff45;
-  font: 500 12px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 12px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
@@ -4447,7 +4447,7 @@ html[data-mode="apps"]
   margin: 0 0 18px;
   color: #f4f8f4;
   font: 600 clamp(30px, calc(20.8px + 2.8vw), 52px) / 1.08
-    "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   letter-spacing: -0.025em;
   text-wrap: pretty;
@@ -4456,7 +4456,7 @@ html[data-mode="apps"]
 .rehaul-controls-intro > p {
   margin: 0 0 28px;
   color: #a9bfae;
-  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree",
+  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree Variable",
     -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4473,13 +4473,13 @@ html[data-mode="apps"]
   border: 1px solid rgba(168, 255, 69, 0.24);
   border-radius: 999px;
   color: #c9e8af;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.08em;
 }
 
 .rehaul-controls-intro > a {
   color: #a8ff45;
-  font: 500 14px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 14px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
@@ -4513,7 +4513,7 @@ html[data-mode="apps"]
 
 .rehaul-control-number {
   color: #5c7562;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
 }
 
 .rehaul-control-heading {
@@ -4525,21 +4525,21 @@ html[data-mode="apps"]
 
 .rehaul-control-heading strong {
   color: #f4f8f4;
-  font: 600 16px "Bricolage Grotesque", -apple-system, BlinkMacSystemFont,
+  font: 600 16px "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   letter-spacing: -0.01em;
 }
 
 .rehaul-control-heading > span {
   color: #89a490;
-  font: 400 13.5px/1.5 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 13.5px/1.5 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
 
 .rehaul-control-toggle {
   color: #a8ff45;
-  font: 400 18px/1 "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 18px/1 "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   transition: transform 220ms ease;
 }
 
@@ -4552,7 +4552,7 @@ html[data-mode="apps"]
   margin: 0 0 20px;
   padding-left: 31px;
   color: #a9bfae;
-  font: 400 14px/1.65 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 14px/1.65 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4597,21 +4597,21 @@ html[data-mode="apps"]
   border-radius: 999px;
   background: #efffdd;
   color: #1e3a24;
-  font: 500 11px/1.4 "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px/1.4 "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
 .rehaul-ai-features-label span:last-child {
   color: rgba(244, 248, 244, 0.5);
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.16em;
 }
 
 .rehaul-ai-features h2 {
   margin: 0 0 12px;
   color: #f4f8f4;
-  font: 600 clamp(24px, 2.6vw, 32px) / 1.15 "Bricolage Grotesque",
+  font: 600 clamp(24px, 2.6vw, 32px) / 1.15 "Bricolage Grotesque Variable",
     -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   letter-spacing: -0.02em;
   text-wrap: balance;
@@ -4620,7 +4620,7 @@ html[data-mode="apps"]
 .rehaul-ai-features-copy > p {
   margin: 0;
   color: rgba(244, 248, 244, 0.7);
-  font: 400 15px/1.65 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 15px/1.65 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4637,7 +4637,7 @@ html[data-mode="apps"]
   border: 1px solid rgba(244, 248, 244, 0.16);
   border-radius: 999px;
   color: #c9e8af;
-  font: 400 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.1em;
 }
 
@@ -4654,7 +4654,7 @@ html[data-mode="apps"]
   max-width: 680px;
   margin: 0 0 40px;
   color: #4a6650;
-  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree",
+  font: 400 clamp(15px, calc(13px + 0.5vw), 18px) / 1.6 "Figtree Variable",
     -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4711,14 +4711,14 @@ html[data-mode="apps"]
 
 .rehaul-service-list strong {
   color: #0a1a0c;
-  font: 600 16px "Bricolage Grotesque", -apple-system, BlinkMacSystemFont,
+  font: 600 16px "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   letter-spacing: -0.015em;
 }
 
 .rehaul-service-list small {
   color: #4a6650;
-  font: 400 13px/1.45 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 13px/1.45 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4726,7 +4726,7 @@ html[data-mode="apps"]
 .rehaul-service-list i {
   flex-shrink: 0;
   color: #2e7d0e;
-  font: 400 15px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 15px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   font-style: normal;
 }
 
@@ -4748,7 +4748,7 @@ html[data-mode="apps"]
   border-bottom: 1px solid rgba(10, 26, 12, 0.12);
   background: rgba(10, 26, 12, 0.04);
   color: #4a6650;
-  font: 500 10px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 10px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.16em;
 }
 
@@ -4768,7 +4768,7 @@ html[data-mode="apps"]
 .rehaul-service-detail-body h3 {
   margin: 0;
   color: #0a1a0c;
-  font: 600 20px/1.2 "Bricolage Grotesque", -apple-system,
+  font: 600 20px/1.2 "Bricolage Grotesque Variable", -apple-system,
     BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   letter-spacing: -0.02em;
 }
@@ -4776,7 +4776,7 @@ html[data-mode="apps"]
 .rehaul-service-detail-label {
   margin-bottom: 10px;
   color: #4a6650;
-  font: 500 10px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 10px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.14em;
 }
 
@@ -4791,7 +4791,7 @@ html[data-mode="apps"]
   align-items: baseline;
   gap: 10px;
   color: #4a6650;
-  font: 400 14px/1.5 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 14px/1.5 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
 }
 
@@ -4812,7 +4812,7 @@ html[data-mode="apps"]
   border: 1px solid rgba(10, 26, 12, 0.12);
   border-radius: 3px;
   color: #0a1a0c;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
 }
 
 .rehaul-service-deliverable {
@@ -4827,7 +4827,7 @@ html[data-mode="apps"]
 .rehaul-service-deliverable p {
   margin: 0;
   color: #4a6650;
-  font: 400 14px/1.55 "Figtree", -apple-system, BlinkMacSystemFont,
+  font: 400 14px/1.55 "Figtree Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -4844,7 +4844,7 @@ html[data-mode="apps"]
   border-radius: 999px;
   background: #2e7d0e;
   color: #f4f8f4;
-  font: 600 13px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 600 13px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
@@ -4854,7 +4854,7 @@ html[data-mode="apps"]
 
 .rehaul-service-actions a:last-child {
   color: #2e7d0e;
-  font: 500 13px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 13px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
@@ -4876,7 +4876,7 @@ html[data-mode="apps"]
 .rehaul-compliance-inner > p {
   margin: 0;
   color: #4a6650;
-  font: 500 11px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 500 11px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -4906,11 +4906,11 @@ html[data-mode="apps"]
 
 /* Get started */
 .rehaul-get-started {
-  --rehaul-display: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont,
+  --rehaul-display: "Bricolage Grotesque Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI", system-ui, sans-serif;
-  --rehaul-body: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  --rehaul-body: "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
-  --rehaul-mono: "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  --rehaul-mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   background: #1e3a24;
   color: #f4f8f4;
   scroll-margin-top: 80px;
@@ -5215,7 +5215,7 @@ html[data-mode="apps"]
   max-width: 240px;
   margin: 0 0 18px;
   color: rgba(244, 248, 244, 0.6);
-  font: 400 13px/1.6 "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 400 13px/1.6 "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
   text-wrap: pretty;
 }
@@ -5260,7 +5260,7 @@ html[data-mode="apps"]
 
 .rehaul-footer-score {
   color: rgba(244, 248, 244, 0.9);
-  font: 500 13px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 13px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
@@ -5270,7 +5270,7 @@ html[data-mode="apps"]
 
 .rehaul-footer-review-count {
   color: rgba(244, 248, 244, 0.5);
-  font: 400 12px "JetBrains Mono", ui-monospace, "SF Mono", monospace;
+  font: 400 12px "JetBrains Mono Variable", ui-monospace, "SF Mono", monospace;
   letter-spacing: 0.06em;
 }
 
@@ -5281,7 +5281,7 @@ html[data-mode="apps"]
 
 .rehaul-footer-review-actions a {
   color: #a8ff45;
-  font: 500 12.5px "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 500 12.5px "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
@@ -5311,7 +5311,7 @@ html[data-mode="apps"]
 
 .rehaul-footer-company {
   color: rgba(244, 248, 244, 0.5);
-  font: 400 12px/1.5 "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI",
+  font: 400 12px/1.5 "Figtree Variable", -apple-system, BlinkMacSystemFont, "Segoe UI",
     system-ui, sans-serif;
 }
 
@@ -5509,8 +5509,8 @@ html[data-mode="apps"]
 }
 
 .rehaul-workflow {
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --font-body: "Figtree", sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --font-body: "Figtree Variable", sans-serif;
   --color-forest: #2e7d0e;
   --color-forest-600: #2e7d0e;
   --color-ink: #0a1a0c;

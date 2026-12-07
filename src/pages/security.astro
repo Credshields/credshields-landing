@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HandoffReading from "../components/HandoffReading.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/handoff-reading.css";
+import pageRaw from "../data/reading/security.html?raw";
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = pageRaw.replaceAll("__ROUTE__", base);
+const title = "Security and trust: how client data is handled | CredShields";
+const description = "How CredShields handles client data: no model training on client data, per client isolation, access controls, retention, deletion, and what is shared under NDA.";
+---
+
+<BaseLayout title={title} description={description}>
+  <HandoffReading html={pageHtml} />
+</BaseLayout>

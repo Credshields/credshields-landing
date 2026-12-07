@@ -2,7 +2,7 @@
 // The static export is one frozen frame (slide 02 active, no controls wired).
 // Each slide keeps its own map; becoming active replays that slide's motion.
 
-const STAMP = `<g class="cs-flag"><path d="M495 149 V95" stroke="#0a1a0c" stroke-width="2" stroke-linecap="round" fill="none"></path><rect x="427" y="66" width="122" height="30" rx="3" fill="#1e3a24"></rect><rect x="423" y="62" width="122" height="30" rx="3" fill="#2e7d0e"></rect><path d="M438 77 l5 5 l9 -10" fill="none" stroke="#f4f8f4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><text x="461" y="81.5" fill="#f4f8f4" style="font-family: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: .1em">VALIDATED</text></g>`;
+const STAMP = `<g class="cs-flag"><path d="M495 149 V95" stroke="#0a1a0c" stroke-width="2" stroke-linecap="round" fill="none"></path><rect x="427" y="66" width="122" height="30" rx="3" fill="#1e3a24"></rect><rect x="423" y="62" width="122" height="30" rx="3" fill="#2e7d0e"></rect><path d="M438 77 l5 5 l9 -10" fill="none" stroke="#f4f8f4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><text x="461" y="81.5" fill="#f4f8f4" style="font-family: 'JetBrains Mono Variable', ui-monospace, monospace; font-size: 11px; letter-spacing: .1em">VALIDATED</text></g>`;
 
 function svgNode(markup) {
   const doc = new DOMParser().parseFromString(
