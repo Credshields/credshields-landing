@@ -408,3 +408,55 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-agc__card--ink .cs-agc__ic svg{stroke:#a8ff45}
 .cs-agc__card--ink .cs-agc__d{color:rgba(244,248,244,.82)}
 .cs-agc__card--ink .cs-agc__l li{border-color:rgba(244,248,244,.24);color:rgba(244,248,244,.86)}
+.cs-pentest{margin-top:48px}
+.cs-pentest__stage{display:grid;grid-template-columns:minmax(260px,5fr) minmax(300px,7fr);gap:28px 36px;align-items:center;padding:0;min-height:560px}
+.cs-pentest__copy{position:relative;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end}
+.cs-pentest__step{position:absolute;left:0;right:0;top:0}
+.cs-pentest__n{font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:96px;line-height:.9;letter-spacing:-.05em;color:#e1f1d9}
+.cs-pentest__k{margin:18px 0 0;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:#2e7048}
+.cs-pentest__t{margin:12px 0 0;font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:34px;line-height:1.08;letter-spacing:-.025em}
+.cs-pentest__d{margin:16px 0 0;max-width:420px;font-size:17px;line-height:1.55;color:#4a6650}
+.cs-pentest__term{margin-top:22px;padding:14px 16px;border-radius:3px;background:#0f2117;color:#eef5ef;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:13px;line-height:1.5;display:flex;gap:10px;align-items:flex-start;min-height:48px}
+.cs-pentest__term i{width:7px;height:14px;margin-top:2px;background:#7ee39b;flex:0 0 auto}
+.cs-pentest__bars{display:flex;gap:8px;margin-top:28px}
+.cs-pentest__bars span{flex:1;height:4px;border-radius:2px;background:#e3ebe4;overflow:hidden}
+.cs-pentest__bars i{display:block;height:100%;width:0;background:#2e7048}
+.cs-pentest__view{position:relative;height:520px;overflow:hidden}
+@media (min-width:861px){
+  .cs-pentest__view{
+    --cs-pentest-bleed:min(200px, max(0px, (100vw - 1248px) / 2 - 8px));
+    justify-self:start;
+    width:calc(100% + var(--cs-pentest-bleed));
+    margin-right:calc(-1 * var(--cs-pentest-bleed));
+    height:calc(520px + var(--cs-pentest-bleed) * 52 / 67);
+  }
+}
+.cs-pentest__view canvas{display:block;width:100%;height:100%}
+.cs-pentest__run{position:absolute;transform:translate(-50%,0);background:#0f2117;color:#7ee39b;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.16em;padding:6px 10px;border-radius:4px;white-space:nowrap}
+.cs-pentest__stick{position:absolute;width:3px;background:#245437;transform:translateX(-50%)}
+.cs-pentest__tag{position:absolute;transform-origin:88% 100%;display:flex;align-items:center;gap:10px;background:#2e7048;color:#fff;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:13px;font-weight:500;letter-spacing:.16em;padding:10px 14px;border-radius:3px;box-shadow:5px 5px 0 #245437;white-space:nowrap}
+@media (max-width:860px){.cs-pentest__stage{grid-template-columns:1fr;padding:0;min-height:0}.cs-pentest__copy{min-height:320px}.cs-pentest__n{font-size:72px}.cs-pentest__t{font-size:28px}.cs-pentest__view{height:auto;aspect-ratio:6 / 5}}
+@media (prefers-reduced-motion:reduce){.cs-pentest__term i{opacity:1!important}}
+.cs-gear{margin-top:48px}
+.cs-gear__stage{display:grid;grid-template-columns:minmax(260px,5fr) minmax(300px,7fr);gap:28px 36px;align-items:stretch;padding:0;min-height:480px;background:var(--white);overflow:hidden}
+.cs-gear__copy{position:relative;min-height:460px;display:flex;flex-direction:column;justify-content:flex-end;padding:36px 0 0 40px;margin-bottom:36px;box-sizing:border-box}
+.cs-gear__step{position:absolute;left:40px;right:0;top:36px}
+.cs-gear__n{font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:96px;line-height:.9;letter-spacing:-.05em;color:#e1f1d9}
+.cs-gear__k{margin:18px 0 0;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:#256a0b}
+.cs-gear__t{margin:12px 0 0;max-width:440px;font-family:"Bricolage Grotesque Variable",system-ui,sans-serif;font-weight:600;font-size:28px;line-height:1.14;letter-spacing:-.02em}
+.cs-gear__term{margin-top:22px;padding:14px 16px;border-radius:3px;background:#0a1a0c;color:#f4f8f4;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:13px;line-height:1.5;display:flex;gap:10px;align-items:flex-start;min-height:48px}
+.cs-gear__term i{width:7px;height:14px;margin-top:2px;background:#a8ff45;flex:0 0 auto}
+.cs-gear__bars{display:flex;gap:8px;margin-top:0}
+.cs-gear__bars span{flex:1;height:4px;border-radius:2px;background:#e3ebe4;overflow:hidden}
+.cs-gear__bars i{display:block;height:100%;width:0;background:#2e7d0e}
+.cs-gear__view{position:relative;height:auto;min-height:440px;align-self:stretch;overflow:hidden;background:var(--white);min-width:0}
+.cs-gear__fit{position:absolute;top:0;left:0;width:104%;height:104%}
+.cs-gear__view canvas{display:block;width:100%;height:100%}
+.cs-gear__calls{position:absolute;width:min(280px,70%);pointer-events:none}
+.cs-gear__call{position:absolute;left:16px;top:0;width:100%}
+.cs-gear__ck{margin:0;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#4a6650}
+.cs-gear__cs{margin:6px 0 0;font-size:15px;line-height:1.3;font-weight:500}
+.cs-gear__cs b{color:#2e7d0e}
+.cs-gear__closed{position:absolute;display:flex;align-items:center;gap:8px;background:#2e7d0e;color:#f4f8f4;font-family:"JetBrains Mono Variable",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.16em;padding:8px 12px;border-radius:3px;box-shadow:5px 5px 0 #1e3a24;white-space:nowrap;transform-origin:left center}
+@media (max-width:860px){.cs-gear__stage{grid-template-columns:1fr;min-height:0}.cs-gear__copy{min-height:340px;padding:28px 0 0 24px;margin-bottom:28px}.cs-gear__step{left:24px;top:28px}.cs-gear__n{font-size:72px}.cs-gear__t{font-size:24px}.cs-gear__view{min-height:0;height:auto;aspect-ratio:6 / 5;width:100%}}
+@media (prefers-reduced-motion:reduce){.cs-gear__term i{opacity:1!important}}
