@@ -145,26 +145,27 @@ const description = "CredShields secures apps, smart contracts, and Web3 protoco
       import { mountHeroShield } from "../scripts/hero-shield.js";
       import { mountSecurityGap } from "../scripts/security-gap.js";
       import { mountPlatformScan } from "../scripts/platform-scan.js";
-      import { mountAttackCarousel } from "../scripts/attack-carousel.js";
+      import { mountPentestProcess } from "../scripts/pentest-process.js";
       import { mountFindingsPanel } from "../scripts/findings-panel.js";
       import { mountAudienceCards } from "../scripts/audience-cards.js";
       import { mountFaqList } from "../scripts/faq-list.js";
-      import { mountFindingLoop } from "../scripts/finding-loop.js";
+      import { mountFindingGear } from "../scripts/finding-gear.js";
+      // #fix plays the five-step gear on its own.
       const stage = document.querySelector("#top .cs-stage");
       if (stage) mountHeroShield(stage);
       const gap = document.querySelector("#problem");
       if (gap) mountSecurityGap(gap);
       const platform = document.querySelector("#platform");
       if (platform) mountPlatformScan(platform);
-      const attack = document.querySelector("#how");
-      if (attack) mountAttackCarousel(attack);
+      const pentest = document.querySelector("#pentest-process");
+      if (pentest) mountPentestProcess(pentest);
       const proof = document.querySelector("#proof");
       if (proof) mountFindingsPanel(proof);
       const teams = document.querySelector("#teams");
       if (teams) mountAudienceCards(teams);
       const faq = document.querySelector("#faq");
       if (faq) mountFaqList(faq);
-      const fix = document.querySelector("#fix");
-      if (fix) mountFindingLoop(fix);
+      const gear = document.querySelector("#finding-gear");
+      if (gear) mountFindingGear(gear);
     </script>
 </BaseLayout>
