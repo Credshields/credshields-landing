@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "build:netlify": "npm run build -- --site https://credshields.com --base / && node scripts/netlify-build.js",
     "preview": "astro preview"
   },
   "repository": {
