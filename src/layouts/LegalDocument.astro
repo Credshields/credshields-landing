@@ -1,0 +1,174 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/handoff-reading.css";
+
+interface Props {
+  title: string;
+  description: string;
+  updated: string;
+  dateTime: string;
+  sections: { id: string; label: string }[];
+}
+
+const { title, description, updated, dateTime, sections } = Astro.props;
+---
+
+<BaseLayout title={`${title} | CredShields`} description={description}>
+  <main class="cs-root legal-document" aria-labelledby="legal-title">
+    <header class="legal-hero">
+      <div class="rs-wrap">
+        <p class="cs-eyebrow">Legal</p>
+        <h1 id="legal-title" class="rs-h1">{title}</h1>
+        <p class="legal-date">Last updated <time datetime={dateTime}>{updated}</time></p>
+      </div>
+    </header>
+
+    <div class="rs-wrap legal-content">
+      <nav class="legal-contents" aria-label="Document contents">
+        <p class="cs-eyebrow">On this page</p>
+        <ul>
+          {sections.map(({ id, label }) => (
+            <li><a href={`${Astro.url.pathname}#${id}`}>{label}</a></li>
+          ))}
+        </ul>
+      </nav>
+      <article class="legal-copy">
+        <slot />
+      </article>
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .legal-hero {
+    padding-block: clamp(48px, 8vw, 96px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .legal-hero .cs-eyebrow {
+    color: var(--forest-600);
+  }
+
+  .legal-date {
+    margin-top: 16px;
+    color: var(--dim);
+  }
+
+  .legal-content {
+    display: grid;
+    grid-template-columns: minmax(0, 224px) minmax(0, 760px);
+    gap: clamp(32px, 6vw, 88px);
+    align-items: start;
+    padding-block: clamp(40px, 6vw, 80px);
+  }
+
+  .legal-contents {
+    position: sticky;
+    top: 24px;
+    max-height: calc(100dvh - 48px);
+    overflow: auto;
+    padding: 16px 20px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-card);
+    background: var(--white);
+  }
+
+  .legal-contents ul {
+    margin-top: 10px;
+  }
+
+  .legal-contents a {
+    display: block;
+    padding-block: 5px;
+    color: var(--forest-600);
+    font-size: 0.9375rem;
+    line-height: 1.4;
+  }
+
+  .legal-contents a:hover,
+  .legal-contents a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .legal-copy {
+    color: var(--dim);
+    font-size: 1.0625rem;
+    line-height: 1.72;
+    overflow-wrap: anywhere;
+  }
+
+  .legal-copy :global(h2),
+  .legal-copy :global(h3) {
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.2;
+    scroll-margin-top: 24px;
+  }
+
+  .legal-copy :global(h2) {
+    margin: 40px 0 12px;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+
+  .legal-copy :global(h3) {
+    margin: 24px 0 10px;
+    font-size: 1.25rem;
+  }
+
+  .legal-copy > :global(:first-child) {
+    margin-top: 0;
+  }
+
+  .legal-copy :global(p + p),
+  .legal-copy :global(ul + p) {
+    margin-top: 14px;
+  }
+
+  .legal-copy :global(ul) {
+    margin: 12px 0;
+    padding-left: 1.4em;
+    list-style: disc;
+  }
+
+  .legal-copy :global(li + li) {
+    margin-top: 6px;
+  }
+
+  .legal-copy :global(a) {
+    color: var(--forest-600);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  @media (max-width: 760px) {
+    .legal-content {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .legal-contents {
+      position: static;
+      max-height: none;
+    }
+
+    .legal-contents ul {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 16px;
+    }
+  }
+
+  @media (max-width: 1000px) {
+    :global(header:has(+ .legal-document)) {
+      height: auto !important;
+      min-height: 104px;
+      padding-block: 16px !important;
+      row-gap: 8px !important;
+    }
+  }
+</style>

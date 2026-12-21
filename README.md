@@ -1,6 +1,6 @@
 # CredShields landing
 
-Astro site for the CredShields marketing pages, plus the static HTML tree that Netlify still publishes.
+Astro site for the CredShields marketing pages, plus legacy HTML pages that are still served on Netlify.
 
 ## Astro structure
 
@@ -14,7 +14,7 @@ There are 40 `.astro` files under `src`. The home page is `src/pages/index.astro
 - `src/styles` — page stylesheets. `global.css` holds shared tokens, resets, and layout.
 - `src/images` — images imported by Astro pages.
 - `public` — files copied as-is into the Astro build (favicon, logos, page scripts).
-- `scripts/netlify-build.js` — staging publish step. See below.
+- `scripts/netlify-build.js` — copies legacy pages and assets after the Netlify Astro build.
 
 ## Run
 
@@ -26,15 +26,15 @@ npm run preview  # serve the Astro build
 
 `astro.config.mjs` sets `base` to `/credshields-landing`, so the dev server is at `localhost:4321/credshields-landing`.
 
-## Staging (Netlify)
+## Netlify
 
-`netlify.toml` publishes `dist` at the site root. The build command is `node scripts/netlify-build.js`. `dist/` is gitignored and is created on deploy. Push source only.
+`netlify.toml` runs `npm run build:netlify` and publishes `dist` at the site root. Use the same command to build the Netlify output locally.
 
-That script wipes `dist`, then copies root `.html` files and the `css/`, `js/`, `images/`, and `CredShields_Logos/` directories. It rewrites cache-busting query strings. It does not run `astro build`.
+The command builds Astro for `https://credshields.com/` and then copies the remaining legacy pages and their assets into `dist`. When Astro already serves a route, the build redirects the old `.html` URL to the Astro page. The existing Netlify redirects and headers are defined in `netlify.toml`.
 
-## Production (GitHub Pages)
+## GitHub Pages preview
 
-The production site is the GitHub Pages project site at `credshields.github.io/credshields-landing`. `astro.config.mjs` sets `base` to `/credshields-landing` so asset paths match that subdirectory. Removing `base` breaks those production paths. Local `astro dev` still runs if you drop it.
+The `stage` workflow builds the GitHub Pages preview at `credshields.github.io/credshields-landing`. It uses the default `/credshields-landing` base from `astro.config.mjs`.
 
 ## Fonts
 
