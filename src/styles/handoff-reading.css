@@ -123,7 +123,8 @@
 .gd-wire__row{display:grid;grid-template-columns:44px minmax(0,1fr) 70px minmax(0,1fr);gap:14px;padding:10px 18px;border-bottom:1px solid rgba(244,248,244,.1)}.gd-wire__c{padding:10px 18px;color:rgba(244,248,244,.7)}
 @media (max-width:1000px){.gd-hero{grid-template-columns:1fr}.gd-tl li{grid-template-columns:48px minmax(0,1fr)}.gd-wire__row{grid-template-columns:44px minmax(0,1fr)}.gd-kv,.gd-vector dl{grid-template-columns:1fr}.gd-kv dt,.gd-vector dt{padding-bottom:0}.gd-kv dd,.gd-vector dd{border-top:0;padding-top:4px}}
 .gd-bar{height:4px;margin-top:10px;border-radius:999px;background:rgba(10,26,12,.12);overflow:hidden}.gd-bar i{display:block;height:100%;border-radius:999px;background:#2e7d0e;transition:width 250ms ease}
-nav[aria-label="On this page"]{position:sticky;top:104px;z-index:30}
+/* Keep the section bar below the header's stacking context (z-index: 5). */
+nav[aria-label="On this page"]{position:sticky;top:104px;z-index:4}
 nav[aria-label="On this page"]::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--read,0)*100%);background:#2e7d0e}
 nav[aria-label="On this page"] a.is-here{background:#e1f1d9;color:#256a0b}
 .cs-root section[id],.cs-root aside[id]{scroll-margin-top:168px}
