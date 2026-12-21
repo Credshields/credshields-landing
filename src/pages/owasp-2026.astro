@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HandoffReading from "../components/HandoffReading.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/handoff-reading.css";
+import pageRaw from "../data/reading/owasp-2026.html?raw";
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = pageRaw.replaceAll("__ROUTE__", base);
+const title = "OWASP Smart Contract Top 10 2026: all 10 risks | CredShields";
+const description = "The OWASP Smart Contract Top 10 for 2026: every risk explained, what changed from 2025, and the $3.67B of 2025 loss data behind the ranking.";
+---
+
+<BaseLayout title={title} description={description}>
+  <HandoffReading html={pageHtml} />
+</BaseLayout>

@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HandoffReading from "../components/HandoffReading.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/handoff-reading.css";
+import pageRaw from "../data/reading/owasp-2025.html?raw";
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = pageRaw.replaceAll("__ROUTE__", base);
+const title = "OWASP Smart Contract Top 10 2025: first edition | CredShields";
+const description = "The 2025 OWASP Smart Contract Top 10: 10 risk categories from access control to denial of service, built on $1.42B of 2024 loss data across 149 incidents.";
+---
+
+<BaseLayout title={title} description={description}>
+  <HandoffReading html={pageHtml} />
+</BaseLayout>

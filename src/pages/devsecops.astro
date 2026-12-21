@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HandoffReading from "../components/HandoffReading.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/handoff-reading.css";
+import pageRaw from "../data/reading/devsecops.html?raw";
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = pageRaw.replaceAll("__ROUTE__", base);
+const title = 'DevSecOps integration and CI security gates | CredShields';
+const description = 'DevSecOps integration that wires CredShields One into CI, tunes merge gates to proven findings, and routes results to the tools engineers already use.';
+---
+
+<BaseLayout title={title} description={description}>
+  <HandoffReading html={pageHtml} />
+</BaseLayout>

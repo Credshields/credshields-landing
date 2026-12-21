@@ -1,0 +1,38 @@
+{
+  "name": "credshields-landing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "copy-and-process.js",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "build:netlify": "npm run build -- --site https://credshields.com --base / && node scripts/netlify-build.js",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Credshields/credshields-landing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Credshields/credshields-landing/issues"
+  },
+  "homepage": "https://github.com/Credshields/credshields-landing#readme",
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource-variable/figtree": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "astro": "^7.3.3",
+    "motion": "^15.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.160.1"
+  },
+  "devDependencies": {
+    "@astrojs/react": "^7.1.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0"
+  }
+}

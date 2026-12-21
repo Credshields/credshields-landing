@@ -1,0 +1,185 @@
+---
+import { Image } from "astro:assets";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import shashank from "../images/shashank.png";
+import indranil from "../images/indranil.png";
+import aditya from "../images/aditya.png";
+import boostVc from "../images/boostVc.svg";
+import draper from "../images/draper.svg";
+import aptemis from "../images/aptemis_capital.svg";
+import amand from "../images/amand_ventures.svg";
+import "../styles/about.css";
+
+const title = "About CredShields | Web3 & Enterprise Security Experts";
+const description = "Learn how CredShields delivers advanced smart contract audits, Web3 security research, and enterprise-grade application testing across global organizations.";
+
+const stats = [
+  { value: "2,000+", label: "VAPT engagements" },
+  { value: "200+", label: "Engineering teams" },
+  { value: "20+", label: "CVEs disclosed" },
+  { value: "100%", label: "Reports human-reviewed" },
+];
+
+const principles = [
+  {
+    title: "We reproduce every finding",
+    description: "Every finding in the report comes with evidence. Zero false positives is the delivery standard we hold every report to.",
+    icon: "M8 12l3 3 5-6 M12 3l7 3v5c0 4-3 8-7 10-4-2-7-6-7-10V6z",
+  },
+  {
+    title: "A name on every finding",
+    description: "You know who found it and who confirmed it. That researcher is in your Slack channel and on the debrief call.",
+    icon: "M8 7a4 4 0 1 0 8 0 4 4 0 1 0-8 0 M4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2",
+  },
+  {
+    title: "Our own team runs every engagement",
+    description: "We deliver every engagement in-house. That matters when your contract carries flow-down security requirements.",
+    icon: "M3 8h18v12H3z M8 8V4h8v4 M3 13h18 M10 12v2h4v-2",
+  },
+  {
+    title: "We document the limits of the test",
+    description: "We spell out what was outside scope, what we would test next, and why.",
+    icon: "M7 3h7l4 4v14H7z M14 3v5h4 M10 12h5 M10 16h5",
+  },
+];
+
+const team = [
+  {
+    name: "Shashank",
+    role: "Co-founder & CEO",
+    portrait: shashank,
+    bio: "12 years of pentesting and 5 years running bug bounty programs. Listed in the halls of fame of Google, Facebook, Apple, and 30+ others. Credited on CVE-2017-7063, CVE-2017-7062, and CVE-2017-2458.",
+  },
+  {
+    name: "Indranil Roy",
+    role: "Co-founder & CBO",
+    portrait: indranil,
+    bio: "Ex-Deloitte Cyber Risk. Open-source contributor to Nmap and Metasploit, with hall-of-fame recognitions from Tesla, Samsung, Cisco, Nokia, and 20+ others.",
+  },
+  {
+    name: "Aditya",
+    role: "Audit & Research Lead",
+    portrait: aditya,
+    bio: "10+ years and 500+ pentests across banking, fintech, healthcare, and telecom. Led pentest teams at Cobalt and HackerOne. OSCP, CREST CPSA, AWS Security.",
+  },
+];
+
+const investors = [
+  { name: "Boost VC", logo: boostVc },
+  { name: "Draper", logo: draper },
+  { name: "Aptemis Capital", logo: aptemis },
+  { name: "Amand Ventures", logo: amand },
+];
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const assessmentLink = `${base}contact`;
+---
+
+<BaseLayout title={title} description={description}>
+  <main class="about-page">
+    <section id="top" class="about-hero" aria-labelledby="about-title">
+      <div class="about-shell about-hero-layout">
+        <div>
+          <p class="about-kicker">About CredShields</p>
+          <h1 id="about-title">Offensive security researchers <span>who built a product</span></h1>
+          <p class="about-intro">Two decades of offensive security experience inform our AI-powered pentesting and manual assessments across web, mobile, cloud, APIs, and smart contracts.</p>
+          <div class="about-actions">
+            <a class="about-button" href={assessmentLink}>Book an assessment</a>
+            <a class="about-link" href="https://app.credshields.com" target="_blank" rel="noopener noreferrer">See CredShields One <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div id="numbers" class="about-metrics">
+          <img class="about-metrics-mark" src="images/about-icon-black.png" alt="" width="360" height="360" />
+          <h2 class="about-kicker">CredShields in numbers</h2>
+          <dl>
+            {stats.map(({ value, label }) => (
+              <div>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="about-section about-story" aria-labelledby="about-story-title">
+      <div class="about-shell about-story-layout">
+        <div>
+          <p class="about-kicker">Our story</p>
+          <h2 id="about-story-title">CredShields started with SolidityScan</h2>
+        </div>
+        <div class="about-story-copy">
+          <p>CredShields grew out of SolidityScan, a Solidity and EVM scanner built for Web3 teams that needed faster smart contract reviews. SolidityScan still serves those teams under its own name.</p>
+          <p>We saw the same problem across application security. Engineering teams were handed long lists of automated findings and had to figure out which ones they could act on.</p>
+          <p>We built CredShields One and our testing services around the same standard. A researcher reproduces and signs every finding we report.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles" class="about-section" aria-labelledby="about-principles-title">
+      <div class="about-shell">
+        <p class="about-kicker">How we work</p>
+        <h2 id="about-principles-title">What you can expect from us</h2>
+        <ul class="about-principles">
+          {principles.map(({ title, description, icon }) => (
+            <li>
+              <svg class="about-principle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d={icon} />
+              </svg>
+              <div>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section id="team" class="about-section about-team" aria-labelledby="about-team-title">
+      <div class="about-shell">
+        <p class="about-kicker">Leadership</p>
+        <h2 id="about-team-title">The people behind CredShields</h2>
+        <ul class="about-team-grid">
+          {team.map(({ name, role, portrait, bio }) => (
+            <li class="about-team-card">
+              <Image src={portrait} alt="" class="about-portrait" width={400} height={400} fit="cover" format="webp" loading="lazy" />
+              <div class="about-team-bio">
+                <h3>{name}</h3>
+                <p class="about-team-role">{role}</p>
+                <p>{bio}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+
+        <div class="about-investors">
+          <h3 class="about-kicker">Backed by</h3>
+          <ul>
+            {investors.map(({ name, logo }) => (
+              <li><Image src={logo} alt={name} loading="lazy" /></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="about-contact" aria-labelledby="about-contact-title">
+      <div class="about-shell">
+        <p class="about-kicker">Scope an engagement</p>
+        <h2 id="about-contact-title">Start with a <span>scoping call</span></h2>
+        <div class="about-actions">
+          <a class="about-button" href={assessmentLink}>Book an assessment</a>
+          <a class="about-button about-button-outline" href={`${base}services`}>See all services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

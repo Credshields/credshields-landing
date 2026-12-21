@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "cve-2017-2458",
+    "title": "CVE-2017-2458: Apple Keyboards buffer overflow | CredShields",
+    "description": "CVE-2017-2458 is a CVSS 7.8 buffer overflow in Apple’s Keyboards component that let a crafted app run code in a privileged context."
+  },
+  {
+    "slug": "cve-2017-7062",
+    "title": "CVE-2017-7062: Apple Contacts buffer overflow | CredShields",
+    "description": "CVE-2017-7062 is a CVSS 9.8 buffer overflow in Apple’s Contacts component that allowed remote code execution on iOS, macOS, tvOS, and watchOS."
+  },
+  {
+    "slug": "cve-2017-7063",
+    "title": "CVE-2017-7063: WhatsApp crash on iOS via vCard | CredShields",
+    "description": "A flaw in iOS and WhatsApp contact handling let a single vCard permanently crash the victim’s WhatsApp on every open. Disclosed to Apple and fixed."
+  },
+  {
+    "slug": "cve-2026-102295",
+    "title": "CVE-2026-102295: Quay OAuth callback XSS | CredShields",
+    "description": "CVE-2026-102295 is a CVSS 5.4 cross site scripting flaw in the OAuth callback handler of Red Hat Quay 3, introduced in Quay 3.16. Reported by CredShields."
+  },
+  {
+    "slug": "cve-2026-102576",
+    "title": "CVE-2026-102576: Quay sign in redirect XSS | CredShields",
+    "description": "CVE-2026-102576 is a CVSS 4.2 cross site scripting flaw in Red Hat Quay 3: the sign in page follows an unvalidated redirect_url. Reported by CredShields."
+  },
+  {
+    "slug": "cve-2026-105447",
+    "title": "CVE-2026-105447: Quay superuser write tokens | CredShields",
+    "description": "CVE-2026-105447: the Red Hat Quay build trigger API exposed repository write tokens to global read only superusers. CVSS 5.5. Reported by CredShields."
+  },
+  {
+    "slug": "cve-2026-106033",
+    "title": "CVE-2026-106033: Ansible platform redirect XSS | CredShields",
+    "description": "CVE-2026-106033 is a CVSS 5.4 cross site scripting flaw in the /redirect route of the Red Hat Ansible Automation Platform UI. Reported by CredShields."
+  },
+  {
+    "slug": "cve-2026-10753",
+    "title": "CVE-2026-10753: Site Kit REST API authorisation | CredShields",
+    "description": "CVE-2026-10753: Site Kit by Google before 1.176.0 let Editors with dashboard sharing change an admin only setting through a REST API endpoint."
+  }
+]

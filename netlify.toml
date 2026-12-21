@@ -1,6 +1,14 @@
 [build]
-  command = "node scripts/netlify-build.js"
+  command = "npm run build:netlify"
   publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22.22.3"
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
 
 [[redirects]]
   from = "/realwordassets"
@@ -9,52 +17,32 @@
 
 [[redirects]]
   from = "/tos"
-  to = "/tos.html"
-  status = 200
+  to = "/terms"
+  status = 301
 
 [[redirects]]
   from = "/tos/"
-  to = "/tos.html"
-  status = 200
-
-[[redirects]]
-  from = "/terms"
-  to = "/tos.html"
-  status = 200
-
-[[redirects]]
-  from = "/terms/"
-  to = "/tos.html"
-  status = 200
-
-[[redirects]]
-  from = "/privacy"
-  to = "/privacy.html"
-  status = 200
-
-[[redirects]]
-  from = "/privacy/"
-  to = "/privacy.html"
-  status = 200
+  to = "/terms"
+  status = 301
 
 [[redirects]]
   from = "/cookie"
-  to = "/privacy.html#cookies"
+  to = "/privacy#cookies"
   status = 301
 
 [[redirects]]
   from = "/cookie/"
-  to = "/privacy.html#cookies"
+  to = "/privacy#cookies"
   status = 301
 
 [[redirects]]
   from = "/cookies"
-  to = "/privacy.html#cookies"
+  to = "/privacy#cookies"
   status = 301
 
 [[redirects]]
   from = "/cookies/"
-  to = "/privacy.html#cookies"
+  to = "/privacy#cookies"
   status = 301
 
 [[redirects]]

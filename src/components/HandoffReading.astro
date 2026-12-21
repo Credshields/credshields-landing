@@ -1,0 +1,15 @@
+---
+interface Props {
+  html: string;
+}
+
+const { html } = Astro.props;
+---
+
+<div class="cs-root handoff-reading" set:html={html} />
+<script>
+  import { mountReadingPage } from "../scripts/reading-page.js";
+
+  const page = document.querySelector(".handoff-reading");
+  if (page) mountReadingPage(page);
+</script>

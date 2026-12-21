@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import HandoffReading from "../components/HandoffReading.astro";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+import "../styles/handoff-reading.css";
+import pageRaw from "../data/reading/code-review-sast.html?raw";
+
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+const pageHtml = pageRaw.replaceAll("__ROUTE__", base);
+const title = 'Source code review and SAST tuning services | CredShields';
+const description = 'Source code review that follows the paths a scanner cannot, plus SAST tuning that separates real alerts from unreachable ones and noise.';
+---
+
+<BaseLayout title={title} description={description}>
+  <HandoffReading html={pageHtml} />
+</BaseLayout>

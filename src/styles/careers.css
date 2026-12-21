@@ -1,0 +1,124 @@
+.careers-hero {
+  align-items: center;
+  padding-top: 72px;
+}
+
+.careers-hero .cs-eyebrow {
+  color: var(--forest-600);
+}
+
+.careers-hero-art {
+  position: relative;
+  overflow: hidden;
+  filter: url("#careers-team-background");
+}
+
+.careers-hero-filter {
+  position: absolute;
+}
+
+.careers-hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.careers-hero-art canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.careers-filters:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.careers-filters button[aria-pressed="true"] {
+  background: var(--deep);
+  color: var(--cream);
+}
+
+.careers-roles {
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+}
+
+.careers-role {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content max-content;
+  align-items: center;
+  justify-items: start;
+  gap: 8px 28px;
+  padding: 22px 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.handoff-reading a.careers-role:hover {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.careers-role:focus-visible,
+.careers-filters button:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+
+.careers-role .rs-h3 {
+  font-size: 22px;
+}
+
+.careers-role p {
+  margin-top: 6px;
+  color: var(--dim);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.careers-role .rs-more {
+  margin: 0;
+  padding: 0;
+}
+
+.careers-contact {
+  padding-block: clamp(64px, 9vw, 112px);
+  background: var(--ink);
+  color: var(--cream);
+  text-align: center;
+}
+
+.careers-contact h2 {
+  max-width: 900px;
+  margin: 12px auto 0;
+  font: 600 clamp(2.5rem, 5vw, 4rem)/1.02 var(--font-display);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.careers-contact .rs-actions {
+  justify-content: center;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+@media (max-width: 900px) {
+  .careers-role {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 1000px) {
+  .careers-hero-art {
+    width: min(100%, 560px);
+  }
+
+  header:has(+ .careers-page) {
+    height: auto !important;
+    min-height: 104px;
+    padding-block: 16px !important;
+    row-gap: 8px !important;
+  }
+}

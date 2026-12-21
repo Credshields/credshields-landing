@@ -18,8 +18,7 @@ AGENTS.md
 .DS_Store
 .playwright-mcp/
 node_modules/
-package-lock.json
-package.json
+.astro/
 scripts/
 !scripts/
 scripts/*

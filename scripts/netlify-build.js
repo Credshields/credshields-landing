@@ -85,6 +85,7 @@ function rewriteCss(filePath) {
 
 function walk(dir, visitor) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.name.startsWith('.')) continue;
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       walk(fullPath, visitor);
@@ -104,28 +105,45 @@ function hashBuildManifest() {
   return hash.digest('hex').slice(0, 12);
 }
 
-fs.rmSync(outDir, { recursive: true, force: true });
-fs.mkdirSync(outDir, { recursive: true });
+if (!fs.existsSync(path.join(outDir, 'index.html'))) {
+  throw new Error('Build the Astro site before adding legacy files.');
+}
 
 for (const dir of copyDirs) {
   const from = path.join(root, dir);
-  if (fs.existsSync(from)) {
-    fs.cpSync(from, path.join(outDir, dir), {
-      recursive: true,
-      filter: (source) => !path.basename(source).startsWith('.')
-    });
-  }
+  if (!fs.existsSync(from)) continue;
+
+  walk(from, (source) => {
+    const target = path.join(outDir, path.relative(root, source));
+    if (fs.existsSync(target)) return;
+
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.copyFileSync(source, target);
+    if (path.extname(target).toLowerCase() === '.css') rewriteCss(target);
+  });
 }
 
+const migratedRedirects = [];
 for (const file of copyFiles) {
-  fs.copyFileSync(path.join(root, file), path.join(outDir, file));
+  const target = path.join(outDir, file);
+  if (fs.existsSync(target)) continue;
+
+  const route = file === 'tos.html' ? 'terms' : path.parse(file).name;
+  if (fs.existsSync(path.join(outDir, route, 'index.html'))) {
+    migratedRedirects.push(`/${encodeURIComponent(file)} /${encodeURIComponent(route)} 301`);
+    continue;
+  }
+
+  fs.copyFileSync(path.join(root, file), target);
+  rewriteHtml(target);
 }
 
-walk(outDir, (filePath) => {
-  const ext = path.extname(filePath).toLowerCase();
-  if (ext === '.html') rewriteHtml(filePath);
-  if (ext === '.css') rewriteCss(filePath);
-});
+if (migratedRedirects.length) {
+  const publicRedirects = path.join(root, 'public', '_redirects');
+  const existingRules = fs.existsSync(publicRedirects) ? fs.readFileSync(publicRedirects, 'utf8').trimEnd() : '';
+  const rules = [existingRules, ...migratedRedirects].filter(Boolean).join('\n');
+  fs.writeFileSync(path.join(outDir, '_redirects'), `${rules}\n`);
+}
 
 console.log(`Built dist with cache key ${deployKey}`);
 console.log(`Build manifest ${hashBuildManifest()}`);

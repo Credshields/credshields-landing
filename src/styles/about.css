@@ -1,0 +1,401 @@
+.about-page {
+  --about-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --about-body: "Figtree Variable", system-ui, sans-serif;
+  --about-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --about-line: rgba(10, 26, 12, 0.14);
+  --about-muted: #4a6650;
+  --about-forest: #256a0b;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--about-body);
+}
+
+.about-shell {
+  width: min(100%, 1248px);
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4vw, 32px);
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+  font-family: var(--about-display);
+}
+
+.about-page h1,
+.about-section h2 {
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.about-page h1 {
+  max-width: 15ch;
+  font-size: clamp(2.65rem, 5vw, 4.25rem);
+}
+
+.about-page h1 span {
+  color: var(--green);
+}
+
+.about-section h2 {
+  max-width: 19ch;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+}
+
+.about-page .about-kicker,
+.about-team-role {
+  color: var(--about-forest);
+  font: 500 0.75rem/1.5 var(--about-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.about-kicker {
+  margin-bottom: 18px;
+}
+
+.about-hero {
+  padding-block: clamp(56px, 9vw, 128px);
+  border-bottom: 1px solid var(--about-line);
+}
+
+.about-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 88px);
+}
+
+.about-intro {
+  max-width: 51ch;
+  margin-top: 24px;
+  color: var(--about-muted);
+  font-size: clamp(1.0625rem, 2vw, 1.25rem);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  margin-top: 32px;
+}
+
+.about-button,
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  font-weight: 600;
+}
+
+.about-button {
+  justify-content: center;
+  padding-inline: 24px;
+  border-radius: 999px;
+  background: var(--green);
+  color: white;
+}
+
+.about-button:hover {
+  background: var(--about-forest);
+}
+
+.about-link {
+  color: var(--about-forest);
+}
+
+.about-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.about-actions a:focus-visible {
+  outline: 2px solid var(--about-forest);
+  outline-offset: 4px;
+}
+
+.about-metrics {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(20px, 3.2vw, 40px);
+  border: 1px solid #36543b;
+  border-radius: var(--r-lg);
+  background: #102815;
+  color: #f4f8f4;
+}
+
+.about-metrics-mark {
+  position: absolute;
+  z-index: -1;
+  top: -40px;
+  right: -100px;
+  opacity: 0.08;
+  filter: invert(1);
+  pointer-events: none;
+}
+
+.about-metrics .about-kicker {
+  color: #c5d9c7;
+}
+
+.about-metrics dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.about-metrics dl > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 6px;
+  padding: 20px 12px 20px 0;
+  border-top: 1px solid rgba(244, 248, 244, 0.22);
+}
+
+.about-metrics dl > div:nth-child(even) {
+  padding-inline: clamp(12px, 2vw, 24px) 0;
+  border-left: 1px solid rgba(244, 248, 244, 0.22);
+}
+
+.about-metrics dd {
+  color: var(--lime);
+  font: 700 clamp(2rem, 4vw, 3.125rem)/1 var(--about-display);
+  letter-spacing: -0.04em;
+}
+
+.about-metrics dt {
+  color: #d3e0d4;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.about-section {
+  padding-block: clamp(56px, 8vw, 100px);
+  border-bottom: 1px solid var(--about-line);
+}
+
+.about-story,
+.about-team {
+  background: #ebf3eb;
+}
+
+.about-story-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(24px, 6vw, 88px);
+}
+
+.about-story-copy {
+  display: grid;
+  gap: 16px;
+  max-width: 62ch;
+  font-size: clamp(1rem, 1.8vw, 1.125rem);
+}
+
+.about-story-copy p,
+.about-principles p,
+.about-team-bio > p:last-child {
+  color: var(--about-muted);
+  text-wrap: pretty;
+}
+
+.about-principles,
+.about-team-grid {
+  display: grid;
+  gap: 20px;
+  margin-top: clamp(28px, 4vw, 44px);
+}
+
+.about-principles {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.about-principles li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-content: start;
+  gap: 20px;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--about-line);
+  border-radius: var(--r-lg);
+  background: white;
+}
+
+.about-principle-icon {
+  box-sizing: content-box;
+  width: 22px;
+  height: 22px;
+  padding: 10px;
+  border-radius: var(--radius);
+  background: #e1f1d9;
+  color: var(--about-forest);
+}
+
+.about-principles h3,
+.about-team-bio h3 {
+  font-size: clamp(1.25rem, 2vw, 1.625rem);
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+}
+
+.about-principles p,
+.about-team-bio > p:last-child {
+  margin-top: 10px;
+}
+
+.about-team-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.about-team-card {
+  overflow: hidden;
+  border: 1px solid var(--about-line);
+  border-radius: var(--r-lg);
+  background: white;
+}
+
+.about-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center top;
+  background: #d7e7d5;
+}
+
+.about-team-bio {
+  padding: clamp(20px, 2.5vw, 28px);
+}
+
+.about-team-role {
+  margin-top: 6px;
+}
+
+.about-investors {
+  margin-top: clamp(44px, 6vw, 76px);
+  padding-top: 28px;
+  border-top: 1px solid var(--about-line);
+}
+
+.about-investors ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.about-investors li {
+  display: grid;
+  place-items: center;
+  min-height: 88px;
+  padding: 16px;
+  border: 1px solid var(--about-line);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+.about-investors img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 140px);
+  max-height: 32px;
+  filter: grayscale(1) brightness(0);
+  opacity: 0.8;
+}
+
+.about-contact {
+  padding-block: clamp(64px, 9vw, 112px);
+  background: #0a1a0c;
+  color: #f4f8f4;
+  text-align: center;
+}
+
+.about-contact .about-kicker {
+  margin-bottom: 12px;
+  color: #a8bea8;
+}
+
+.about-contact h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.about-contact h2 span {
+  color: var(--lime);
+}
+
+.about-contact .about-actions {
+  justify-content: center;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+.about-contact .about-button {
+  background: var(--lime);
+  color: #0a1a0c;
+}
+
+.about-contact .about-button:hover {
+  background: var(--lime-hover);
+}
+
+.about-contact .about-button-outline {
+  border: 1px solid #718873;
+  background: transparent;
+  color: #f4f8f4;
+}
+
+.about-contact .about-button-outline:hover {
+  border-color: currentColor;
+  background: transparent;
+}
+
+.about-contact .about-actions a:focus-visible {
+  outline-color: var(--lime);
+}
+
+@media (max-width: 1000px) {
+  header:has(+ .about-page) {
+    /* The shared header sets a fixed height inline. Let it grow when the nav wraps. */
+    height: auto !important;
+    min-height: 104px;
+    padding-block: 16px !important;
+    row-gap: 8px !important;
+  }
+}
+
+@media (max-width: 800px) {
+  .about-hero-layout,
+  .about-story-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-metrics {
+    max-width: 36rem;
+  }
+
+  .about-team-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .about-principles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-investors ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
