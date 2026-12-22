@@ -10,10 +10,6 @@ const assetExtensions = new Set([
 ]);
 
 const copyDirs = ['css', 'js', 'images', 'CredShields_Logos'];
-const copyFiles = fs.readdirSync(root).filter((file) => {
-  const ext = path.extname(file).toLowerCase();
-  return ext === '.html';
-});
 
 const deployKey = (
   process.env.COMMIT_REF ||
@@ -49,30 +45,6 @@ function versionedUrl(url) {
   return `${withoutHash}${separator}v=${deployKey}${hash}`;
 }
 
-function rewriteHtml(filePath) {
-  let html = fs.readFileSync(filePath, 'utf8');
-
-  html = html.replace(/\b(href|src)=("([^"]+)"|'([^']+)')/gi, (match, attr, quoted, doubleValue, singleValue) => {
-    const quote = quoted[0];
-    const value = doubleValue || singleValue || '';
-    return `${attr}=${quote}${versionedUrl(value)}${quote}`;
-  });
-
-  html = html.replace(/\bsrcset=("([^"]+)"|'([^']+)')/gi, (match, quoted, doubleValue, singleValue) => {
-    const quote = quoted[0];
-    const value = doubleValue || singleValue || '';
-    const rewritten = value.split(',').map((candidate) => {
-      const parts = candidate.trim().split(/\s+/);
-      if (!parts[0]) return candidate;
-      parts[0] = versionedUrl(parts[0]);
-      return parts.join(' ');
-    }).join(', ');
-    return `srcset=${quote}${rewritten}${quote}`;
-  });
-
-  fs.writeFileSync(filePath, html);
-}
-
 function rewriteCss(filePath) {
   let css = fs.readFileSync(filePath, 'utf8');
 
@@ -106,7 +78,7 @@ function hashBuildManifest() {
 }
 
 if (!fs.existsSync(path.join(outDir, 'index.html'))) {
-  throw new Error('Build the Astro site before adding legacy files.');
+  throw new Error('Build the Astro site before adding supplemental assets.');
 }
 
 for (const dir of copyDirs) {
@@ -121,28 +93,6 @@ for (const dir of copyDirs) {
     fs.copyFileSync(source, target);
     if (path.extname(target).toLowerCase() === '.css') rewriteCss(target);
   });
-}
-
-const migratedRedirects = [];
-for (const file of copyFiles) {
-  const target = path.join(outDir, file);
-  if (fs.existsSync(target)) continue;
-
-  const route = file === 'tos.html' ? 'terms' : path.parse(file).name;
-  if (fs.existsSync(path.join(outDir, route, 'index.html'))) {
-    migratedRedirects.push(`/${encodeURIComponent(file)} /${encodeURIComponent(route)} 301`);
-    continue;
-  }
-
-  fs.copyFileSync(path.join(root, file), target);
-  rewriteHtml(target);
-}
-
-if (migratedRedirects.length) {
-  const publicRedirects = path.join(root, 'public', '_redirects');
-  const existingRules = fs.existsSync(publicRedirects) ? fs.readFileSync(publicRedirects, 'utf8').trimEnd() : '';
-  const rules = [existingRules, ...migratedRedirects].filter(Boolean).join('\n');
-  fs.writeFileSync(path.join(outDir, '_redirects'), `${rules}\n`);
 }
 
 console.log(`Built dist with cache key ${deployKey}`);

@@ -1,6 +1,6 @@
 # CredShields landing
 
-Astro site for the CredShields marketing pages, plus legacy HTML pages that are still served on Netlify.
+Astro site for the CredShields marketing pages.
 
 ## Astro structure
 
@@ -14,7 +14,7 @@ There are 40 `.astro` files under `src`. The home page is `src/pages/index.astro
 - `src/styles` — page stylesheets. `global.css` holds shared tokens, resets, and layout.
 - `src/images` — images imported by Astro pages.
 - `public` — files copied as-is into the Astro build (favicon, logos, page scripts).
-- `scripts/netlify-build.js` — copies legacy pages and assets after the Netlify Astro build.
+- `scripts/netlify-build.js` — copies supplemental assets after the Netlify Astro build.
 
 ## Run
 
@@ -30,7 +30,7 @@ npm run preview  # serve the Astro build
 
 `netlify.toml` runs `npm run build:netlify` and publishes `dist` at the site root. Use the same command to build the Netlify output locally.
 
-The command builds Astro for `https://credshields.com/` and then copies the remaining legacy pages and their assets into `dist`. When Astro already serves a route, the build redirects the old `.html` URL to the Astro page. The existing Netlify redirects and headers are defined in `netlify.toml`.
+The command builds Astro for `https://credshields.com/` and then copies supplemental assets into `dist`. Redirects from old page URLs live in `public/_redirects`. Additional redirects and headers are defined in `netlify.toml`.
 
 ## GitHub Pages preview
 

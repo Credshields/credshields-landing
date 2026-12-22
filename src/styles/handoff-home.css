@@ -228,7 +228,6 @@ a{color:inherit;text-decoration:none;transition:color 150ms ease}a:hover{color:#
 .cs-caret{animation:csBlink 1s steps(1) infinite}
 .cs-live{box-shadow:0 0 0 0 rgba(46,125,14,.45);animation:csPulse 1.6s ease-out infinite}
 .cs-reveal{animation:csIn 600ms ease both}
-.cs-pin:hover{transform:scale(1.04)!important}
 .cs-pin:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45;border-radius:999px}
 .cs-cap{cursor:pointer;font-family:inherit;transition:border-color 150ms ease,background 150ms ease}.cs-cap:hover{border-color:#2e7d0e!important}.cs-cap:focus-visible{outline:none;box-shadow:0 0 0 2px #f4f8f4,0 0 0 4px #a8ff45}
 .cs-logo{background:#e8f0e6;height:112px;display:flex;align-items:center;justify-content:center;padding:0 18px;transition:background 150ms ease}.cs-logo:hover{background:#e1f1d9}.cs-logo img{height:40px;width:auto;max-width:100%;object-fit:contain}

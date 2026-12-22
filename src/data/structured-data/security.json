@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/security/#webpage",
+      "url": "https://credshields.com/security/",
+      "name": "Security and trust: how client data is handled",
+      "description": "How CredShields handles client data: no model training on client data, per client isolation, access controls, retention, deletion, and what is shared under NDA.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-security.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/security/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/security/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Security and trust",
+          "item": "https://credshields.com/security/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/security/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/security/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "External LLM providers and what is shared",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The engine is agentic and uses external LLM providers to power its reasoning. The provider is configurable and can be selected or swapped to meet a client’s requirements. Only the data required to perform the requested security testing is sent to the model provider, for example the specific request, response, or code segment under analysis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Data storage and retention",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Findings, requests, and related scan artefacts are retained on CredShields servers only for as long as the client needs access to the results. Retention is controlled by the user: deleting a scan permanently removes the scan and all associated data (findings, requests and responses, screenshots, configuration data, and generated reports). A formal confirmation or certificate of deletion is available at the close of an engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Prompt injection and untrusted input handling",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the agents analyse untrusted target content, all scanned content is treated as untrusted input. The architecture separates control instructions from analysed data, so content encountered during a scan cannot redirect an agent’s behaviour or exfiltrate data. Findings are validated before reporting, which adds a second layer against spurious or manipulated output."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Logging and auditability",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Actions taken within the platform (scans launched, targets configured, data deleted, reports exported) are logged and attributable to the user who performed them, supporting a client’s own audit and access review requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Governance framework alignment",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CredShields security practices for agentic testing are designed to align with recognised frameworks, including the OWASP Top 10 for LLM Applications and the NIST AI Risk Management Framework. Specific control mappings can be walked through on request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are models trained on client data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Never, on any model, CredShields’ own or a third party’s. Model development relies entirely on internal CredShields test cases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is client data stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On CredShields infrastructure, logically isolated per client, for as long as the client needs access to the results. Deleting a scan removes it permanently, and the deletion is confirmed in writing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a client’s own vendor questionnaire be completed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CredShields completes CAIQ, SIG, and custom questionnaires. It is SOC 2 Type II and ISO 27001 certified, and the SOC 2 Type II report is available under NDA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a vulnerability is found in the CredShields platform?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It goes through the same standard clients are held to: reproduced, fixed, verified, and disclosed to affected clients if their data was reachable."
+          }
+        }
+      ]
+    }
+  ]
+}

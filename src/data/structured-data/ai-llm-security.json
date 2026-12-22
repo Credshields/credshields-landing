@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/ai-llm-security/#webpage",
+      "url": "https://credshields.com/ai-llm-security/",
+      "name": "AI and LLM application security testing",
+      "description": "Security testing for AI and LLM features: prompt injection, agent and tool abuse, RAG leakage, and authorisation flaws, mapped to the OWASP LLM Top 10.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-ai-llm-security.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/ai-llm-security/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/ai-llm-security/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI and LLM AppSec",
+          "item": "https://credshields.com/ai-llm-security/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/ai-llm-security/#service",
+      "name": "AI and LLM application security testing",
+      "serviceType": "AI and LLM application security testing",
+      "description": "Security testing for AI and LLM features: prompt injection, agent and tool abuse, RAG leakage, and authorisation flaws, mapped to the OWASP LLM Top 10.",
+      "url": "https://credshields.com/ai-llm-security/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-ai-llm-security.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/ai-llm-security/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/ai-llm-security/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the model tested, or the application?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The application. Base model behaviour matters, but almost every exploitable finding lives in how the system wires prompts, retrieval, and tools together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hosted model in scope?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The provider secures the model; the team secures everything around it. That boundary is exactly where the testing happens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will testing run up the inference bill?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A token budget is agreed during scoping and testing stays inside it. Cost exhaustion testing is deliberately bounded and always approved in advance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this ready for an enterprise AI security review?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The report maps to the OWASP LLM Top 10 and the NIST AI RMF, which is what most enterprise AI questionnaires reference."
+          }
+        }
+      ]
+    }
+  ]
+}

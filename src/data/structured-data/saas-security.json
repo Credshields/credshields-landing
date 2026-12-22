@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/saas-security/#webpage",
+      "url": "https://credshields.com/saas-security/",
+      "name": "Penetration testing for SaaS and enterprise",
+      "description": "Penetration testing for B2B SaaS: tenant isolation, enterprise auth, and integrations, with current evidence for enterprise security reviews.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-saas-security.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/saas-security/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/saas-security/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SaaS and enterprise",
+          "item": "https://credshields.com/saas-security/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/saas-security/#service",
+      "name": "Penetration testing for SaaS and enterprise",
+      "serviceType": "Penetration testing for SaaS and enterprise",
+      "description": "Penetration testing for B2B SaaS: tenant isolation, enterprise auth, and integrations, with current evidence for enterprise security reviews.",
+      "url": "https://credshields.com/saas-security/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-saas-security.jpg",
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "SaaS and enterprise"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/saas-security/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/saas-security/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can the report be shared with customers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. An attestation letter written for external distribution comes alongside the full technical report, which most teams keep internal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is multi tenancy tested?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Accounts are provisioned in at least 2 tenants and every operation attempted across the boundary. Single tenant testing cannot find these bugs by construction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are marketplace integrations tested?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Third party OAuth apps and webhook consumers are in scope and are a frequent source of over scoped access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a point in time pentest help a team that ships daily?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It helps for audits and for a scoped first assessment. For cadence, the platform is the answer. Most CredShields SaaS clients run both for that reason."
+          }
+        }
+      ]
+    }
+  ]
+}

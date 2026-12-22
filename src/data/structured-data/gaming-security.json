@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/gaming-security/#webpage",
+      "url": "https://credshields.com/gaming-security/",
+      "name": "Gaming and digital asset security testing",
+      "description": "Application testing and smart contract auditing for games with real money economies, digital asset platforms, and on chain systems.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-gaming-security.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/gaming-security/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/gaming-security/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Gaming and digital assets",
+          "item": "https://credshields.com/gaming-security/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/gaming-security/#service",
+      "name": "Gaming and digital asset security testing",
+      "serviceType": "Gaming and digital asset security testing",
+      "description": "Application testing and smart contract auditing for games with real money economies, digital asset platforms, and on chain systems.",
+      "url": "https://credshields.com/gaming-security/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-gaming-security.jpg",
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Gaming and digital assets"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/gaming-security/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/gaming-security/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does CredShields audit smart contracts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Audits by CredShields, run with SolidityScan, its own Solidity and EVM scanner. Contracts and the application around them are usually assessed together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which chains are covered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EVM chains primarily: Ethereum, Base, Arbitrum, Optimism, Polygon, and BNB Chain. For chains outside the EVM, CredShields is straight about its depth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can anti cheat be tested?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Server side authority is tested, which is the part that matters. Client side anti cheat evasion is a specialist field CredShields does not claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are audit reports published?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if the client wants them published. Many clients publish the contract audit for community trust and keep the application report private."
+          }
+        }
+      ]
+    }
+  ]
+}

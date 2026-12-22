@@ -1,0 +1,64 @@
+# CredShields
+
+> CredShields is an Agentic Security Testing company. Its platform, CredShields One, runs autonomous agents that pentest applications on every release, report only what they could exploit with the evidence attached, and retest once the fix ships. CredShields also delivers scoped penetration testing, red teaming, code review, compliance evidence, and smart contract audits.
+
+Key facts:
+
+- Products: CredShields One (agentic pentesting platform) and SolidityScan by CredShields (smart contract vulnerability scanner).
+- Every finding comes with the steps that reproduce it, and a retest after the fix.
+- CredShields delivers every engagement itself; no work is subcontracted.
+- CredShields is SOC 2 Type II and ISO 27001 certified. The SOC 2 Type II report is available under NDA.
+- Client data is never used to train any model.
+- Research includes the OWASP Smart Contract Top 10, CVE disclosures credited by Apple, Google, and Red Hat, and the Web3HackHub incident database.
+- Naming: write "CredShields" (one word, capital S) and "CredShields One" (with a space).
+
+## Platform
+
+- [CredShields One](https://credshields.com/platform/): Agentic pentesting platform. Runs autonomous agents against each release and marks what they exploited. Start a scan when something changes, and rerun it once the fix ships.
+- [Security and trust](https://credshields.com/security/): How CredShields handles client data: no model training on client data, per client isolation, access controls, retention, deletion, and what is shared under NDA.
+
+## Services
+
+- [Penetration testing services](https://credshields.com/services/): Pentests for web apps, mobile apps, APIs, cloud, and AI features, each to a fixed scope, with reproduction steps and a retest for every finding.
+- [Web application penetration testing](https://credshields.com/web-pentest/): Access control, business logic, and auth flows, with a signed report, reproduction steps, and retests.
+- [Mobile app penetration testing](https://credshields.com/mobile-pentest/): iOS, Android, React Native, and Flutter: static analysis, runtime instrumentation, and the backend API, tested as a single system.
+- [API security testing](https://credshields.com/api-security/): REST, GraphQL, gRPC, and WebSocket. Every operation tested against the full authorisation matrix, including undocumented endpoints.
+- [Cloud security review](https://credshields.com/cloud-pentest/): AWS, GCP, and Azure. Maps the identity graph and proves which misconfigurations chain into a real attack path.
+- [Red team engagements](https://credshields.com/red-team/): Objective based engagements that run the full kill chain and report where detection did and did not fire.
+- [DevSecOps integration](https://credshields.com/devsecops/): Wires CredShields One into CI, tunes merge gates to proven findings, and routes results to the tools engineers already use.
+- [Source code review and SAST tuning](https://credshields.com/code-review-sast/): Code review that follows the paths a scanner cannot, plus SAST tuning that separates real alerts from noise.
+- [AI and LLM application security testing](https://credshields.com/ai-llm-security/): Prompt injection, agent and tool abuse, RAG leakage, and authorisation flaws, mapped to the OWASP LLM Top 10.
+- [Compliance evidence](https://credshields.com/compliance/): Penetration testing evidence for SOC 2, ISO 27001, PCI DSS, HIPAA, and GDPR, mapped to controls and delivered before audit fieldwork.
+
+## Industries
+
+- [Finance and fintech](https://credshields.com/fintech-security/): Payments, lending, neobanks, and trading platforms, scoped to money movement paths and to PCI DSS, DORA, and regional regulators.
+- [SaaS and enterprise](https://credshields.com/saas-security/): Tenant isolation, enterprise auth, and integrations, with current evidence for enterprise security reviews.
+- [Healthcare and life sciences](https://credshields.com/healthcare-security/): Digital health, EHR integrations, clinical trial systems, and connected devices, scoped around PHI and its regulators.
+- [EdTech](https://credshields.com/industry-edtech/): Learning platforms, assessment tools, and school information systems, scoped around student data and district procurement.
+- [Ecommerce and retail](https://credshields.com/industry-ecommerce/): Marketplaces, DTC brands, and retail platforms, scoped around checkout, pricing logic, and the card data environment.
+- [Public sector and GovTech](https://credshields.com/industry-govtech/): Citizen services, government platforms, and their vendors, scoped to the framework the contract cites.
+- [Gaming and digital assets](https://credshields.com/gaming-security/): Application testing and smart contract auditing for games with real money economies and on chain systems.
+
+## Research
+
+- [Research overview](https://credshields.com/research/): The OWASP Smart Contract Top 10, CVE disclosures, and the Web3HackHub incident database.
+- [OWASP Smart Contract Top 10 2026](https://credshields.com/owasp-2026/): Every risk explained, what changed from 2025, and the $3.67B of 2025 loss data behind the ranking.
+- [OWASP Smart Contract Top 10 2025](https://credshields.com/owasp-2025/): The first edition: 10 risk categories built on $1.42B of 2024 loss data across 149 incidents.
+- [CVE research and disclosures](https://credshields.com/cve-research/): Writeups from CredShields researchers covering Apple iOS and macOS, WhatsApp, Site Kit by Google, Red Hat Quay, and Red Hat Ansible Automation Platform.
+- [Resources](https://credshields.com/resources/): Framework requirements, vulnerability definitions, vendor comparisons, and published research for teams scoping a pentest.
+- [Resource library](https://credshields.com/resource-library/): Sample pentest report, smart contract audit sample, RFP template, and SOC 2 evidence checklist, sent by email on request.
+- [Sample pentest report](https://credshields.com/sample-report/): The CredShields report format, from executive summary to retest.
+
+## Company
+
+- [About CredShields](https://credshields.com/about/): The offensive security researchers who built CredShields One.
+- [Book an assessment](https://credshields.com/contact/): Share what needs testing. CredShields replies with scope and next steps.
+- [SolidityScan](https://solidityscan.com/): Smart contract vulnerability scanner by CredShields.
+
+## Optional
+
+- [Careers](https://credshields.com/careers/): Open roles in penetration testing, mobile, cloud, offensive AI research, and platform engineering.
+- [Brand kit](https://credshields.com/brand-kit/): Logo usage, colours, typefaces, naming, and the approved company description.
+- [Privacy policy](https://credshields.com/privacy/)
+- [Terms of service](https://credshields.com/terms/)
