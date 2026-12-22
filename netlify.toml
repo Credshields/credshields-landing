@@ -12,7 +12,7 @@
 
 [[redirects]]
   from = "/realwordassets"
-  to = "/realworldassets"
+  to = "/smart-contract-audits"
   status = 301
 
 [[redirects]]
@@ -47,37 +47,37 @@
 
 [[redirects]]
   from = "/realwordassets.html"
-  to = "/realworldassets"
+  to = "/smart-contract-audits"
   status = 301
 
 [[redirects]]
   from = "/stablecoin.html"
-  to = "/stablecoins"
+  to = "/smart-contract-audits"
   status = 301
 
 [[redirects]]
   from = "/stablecoin"
-  to = "/stablecoins"
+  to = "/smart-contract-audits"
   status = 301
 
 [[redirects]]
   from = "/web3-cross-chain-bridge-audit.html"
-  to = "/crosschainbridge"
+  to = "/smart-contract-audits"
   status = 301
 
 [[redirects]]
   from = "/web3-cross-chain-bridge-audit"
-  to = "/crosschainbridge"
+  to = "/smart-contract-audits"
   status = 301
 
 [[redirects]]
   from = "/web3-defi-protocol-audit.html"
-  to = "/dapp-protocol-security"
+  to = "/smart-contract-audits"
   status = 301
 
 [[redirects]]
   from = "/web3-defi-protocol-audit"
-  to = "/dapp-protocol-security"
+  to = "/smart-contract-audits"
   status = 301
 
 [[headers]]

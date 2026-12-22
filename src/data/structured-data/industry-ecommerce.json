@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/industry-ecommerce/#webpage",
+      "url": "https://credshields.com/industry-ecommerce/",
+      "name": "Ecommerce and retail penetration testing",
+      "description": "Penetration testing for marketplaces, DTC brands, and retail platforms, scoped around checkout, pricing logic, and the card data environment.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-industry-ecommerce.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/industry-ecommerce/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/industry-ecommerce/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ecommerce and retail",
+          "item": "https://credshields.com/industry-ecommerce/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/industry-ecommerce/#service",
+      "name": "Ecommerce and retail penetration testing",
+      "serviceType": "Ecommerce and retail penetration testing",
+      "description": "Penetration testing for marketplaces, DTC brands, and retail platforms, scoped around checkout, pricing logic, and the card data environment.",
+      "url": "https://credshields.com/industry-ecommerce/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-industry-ecommerce.jpg",
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Ecommerce and retail"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/industry-ecommerce/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/industry-ecommerce/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will testing affect live orders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Testing runs in a staging environment with production like configuration, and any production confirmation pass uses agreed test accounts and payment sandboxes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the payment provider tested?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The integration with the provider is tested. Most checkout findings live in how that integration is wired."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can CredShields help scope the card data environment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Scope reduction usually pays back more than any other PCI work, and it is part of the compliance readiness engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What about third party scripts on the payment page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In scope, and increasingly required by PCI DSS 4.0 Requirement 6.4.3. Skimming through injected scripts remains one of the most common real world retail breaches."
+          }
+        }
+      ]
+    }
+  ]
+}

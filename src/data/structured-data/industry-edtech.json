@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/industry-edtech/#webpage",
+      "url": "https://credshields.com/industry-edtech/",
+      "name": "EdTech penetration testing for student data",
+      "description": "Security testing for learning platforms, assessment tools, and school information systems, scoped around student data and district procurement.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-industry-edtech.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/industry-edtech/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/industry-edtech/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EdTech",
+          "item": "https://credshields.com/industry-edtech/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/industry-edtech/#service",
+      "name": "EdTech penetration testing",
+      "serviceType": "EdTech penetration testing",
+      "description": "Security testing for learning platforms, assessment tools, and school information systems, scoped around student data and district procurement.",
+      "url": "https://credshields.com/industry-edtech/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-industry-edtech.jpg",
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "EdTech"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/industry-edtech/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/industry-edtech/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is real student data used in testing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Testing uses synthetic accounts and records. There is no testing benefit to real student data and considerable legal risk in touching it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the LTI integration be tested?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. LTI launches and OneRoster syncs are in scope and are a common source of role assertion flaws between systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the role matrix handled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An account is provisioned for every distinct role and every operation attempted as each one, including unauthenticated. Education platforms usually have more roles than teams expect."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the report satisfy a district security review?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It provides the penetration testing evidence districts ask for, plus an attestation letter that can be shared directly with procurement."
+          }
+        }
+      ]
+    }
+  ]
+}

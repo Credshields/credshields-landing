@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/owasp-2026/#webpage",
+      "url": "https://credshields.com/owasp-2026/",
+      "name": "OWASP Smart Contract Top 10 2026: all 10 risks",
+      "description": "The OWASP Smart Contract Top 10 for 2026: every risk explained, what changed from 2025, and the $3.67B of 2025 loss data behind the ranking.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-owasp-2026.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/owasp-2026/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/owasp-2026/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Research",
+          "item": "https://credshields.com/research/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "OWASP Smart Contract Top 10 2026",
+          "item": "https://credshields.com/owasp-2026/"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://credshields.com/owasp-2026/#article",
+      "headline": "OWASP Smart Contract Top 10 2026",
+      "description": "The OWASP Smart Contract Top 10 for 2026: every risk explained, what changed from 2025, and the $3.67B of 2025 loss data behind the ranking.",
+      "image": "https://credshields.com/images/og/og-owasp-2026.jpg",
+      "url": "https://credshields.com/owasp-2026/",
+      "mainEntityOfPage": {
+        "@id": "https://credshields.com/owasp-2026/#webpage"
+      },
+      "author": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "about": {
+        "@type": "Thing",
+        "name": "OWASP Smart Contract Top 10"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/owasp-2026/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/owasp-2026/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is new in the OWASP Smart Contract Top 10 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two categories are new: Arithmetic Errors at SC07 and Proxy and Upgradeability Vulnerabilities at SC10. Logic Errors was renamed Business Logic Vulnerabilities and moved up to SC02, and Flash Loan Facilitated Attacks rose from SC07 to SC04."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the 2026 edition differ from 2025?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Insecure Randomness and Denial of Service dropped out of the top 10. Price Oracle Manipulation moved from SC02 to SC03, and Reentrancy Attacks fell from SC05 to SC08."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How was the list developed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "From incident data. Web3HackHub catalogued 134 documented 2025 incidents with root cause classification and $3.67B in attributed losses, and the SolidityScan corpus supplied the frequency baseline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a CredShields audit cover all 10 categories?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every audit maps findings to the OWASP Smart Contract Top 10 categories, and the report states coverage explicitly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do regulators and institutions use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Institutional auditors and exchange listing reviews increasingly reference the OWASP Smart Contract Top 10 in due diligence checklists. It is not itself a regulation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should development teams use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As a design time checklist and a review gate. It does not replace an audit. Map each category to a control in the codebase and test for it before shipping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can tools map findings to the 2026 Top 10?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SolidityScan maps every finding to its OWASP Smart Contract Top 10 category automatically, which is how the frequency data behind the ranking was produced."
+          }
+        }
+      ]
+    }
+  ]
+}

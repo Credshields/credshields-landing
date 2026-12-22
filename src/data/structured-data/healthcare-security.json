@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/healthcare-security/#webpage",
+      "url": "https://credshields.com/healthcare-security/",
+      "name": "Healthcare pentesting and HIPAA evidence",
+      "description": "Penetration testing for digital health, EHR integrations, clinical trial systems, and connected devices, scoped around PHI and its regulators.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-healthcare-security.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/healthcare-security/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/healthcare-security/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Healthcare and life sciences",
+          "item": "https://credshields.com/healthcare-security/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/healthcare-security/#service",
+      "name": "Healthcare penetration testing",
+      "serviceType": "Healthcare penetration testing",
+      "description": "Penetration testing for digital health, EHR integrations, clinical trial systems, and connected devices, scoped around PHI and its regulators.",
+      "url": "https://credshields.com/healthcare-security/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-healthcare-security.jpg",
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Healthcare and life sciences"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/healthcare-security/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/healthcare-security/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will CredShields sign a business associate agreement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A BAA is executed before any engagement that could expose PHI, and synthetic or deidentified data is preferred in test environments regardless."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can testing run against real patient data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CredShields asks that it does not. Everything can be tested with synthetic records, which removes the risk entirely and simplifies the client’s own compliance position."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are medical devices tested?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The software, APIs, and mobile companions are tested. Firmware and hardware testing is outside CredShields scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the report satisfy HITRUST?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It provides the penetration testing evidence HITRUST requires, mapped to the relevant control references. The client’s assessor performs the certification itself."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://credshields.com/#organization",
+      "name": "CredShields",
+      "url": "https://credshields.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/credshields_black_logo.svg",
+        "width": 464,
+        "height": 332
+      },
+      "image": "https://credshields.com/images/og/og-home.jpg",
+      "description": "CredShields is an Agentic Security Testing company. CredShields One brings agentic pentesting in house, and CredShields services deliver scoped penetration testing, red teaming, and smart contract audits.",
+      "slogan": "We go all the way to the fix",
+      "brand": [
+        {
+          "@type": "Brand",
+          "name": "CredShields One",
+          "url": "https://credshields.com/platform/"
+        },
+        {
+          "@type": "Brand",
+          "name": "SolidityScan by CredShields",
+          "url": "https://solidityscan.com/"
+        }
+      ],
+      "hasCertification": [
+        {
+          "@type": "Certification",
+          "name": "SOC 2 Type II",
+          "issuedBy": {
+            "@type": "Organization",
+            "name": "AICPA"
+          }
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO/IEC 27001",
+          "issuedBy": {
+            "@type": "Organization",
+            "name": "ISO"
+          }
+        }
+      ],
+      "sameAs": [
+        "https://www.trustpilot.com/review/credshields.com"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://credshields.com/#website",
+      "url": "https://credshields.com/",
+      "name": "CredShields",
+      "publisher": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/#webpage",
+      "url": "https://credshields.com/",
+      "name": "CredShields | AI-led Security Audits & Pentesting",
+      "description": "CredShields secures apps, smart contracts, and Web3 protocols with AI-powered audits, pentesting, and continuous security for 200+ institutions.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-home.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is agentic pentesting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A pentest run by autonomous agents. They map the application, try to exploit it, rerun whatever worked, and report it with the evidence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is CredShields One different from a vulnerability scanner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A scanner matches known patterns and lists what might be wrong. CredShields One tries the exploit and marks the weaknesses it could reproduce."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CredShields One replace a scoped pentest?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It gives a team a pentest whenever one is needed. A scoped engagement is still the right call when an audit asks for independent testing, or for a signed report on a fixed scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can teams control what gets tested?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The team sets the scope and the agents stay inside it. What happens to the results is the team’s decision too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can teams retest after fixing a vulnerability?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Once a fix ships, a retest runs the same exploit again. If it no longer works, the finding closes."
+          }
+        }
+      ]
+    }
+  ]
+}

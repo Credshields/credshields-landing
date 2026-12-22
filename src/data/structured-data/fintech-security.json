@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/fintech-security/#webpage",
+      "url": "https://credshields.com/fintech-security/",
+      "name": "Penetration testing for fintech and finance",
+      "description": "Security testing for payments, lending, neobanks, and trading platforms, scoped to money movement paths and to PCI DSS, DORA, and regional regulators.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-fintech-security.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/fintech-security/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/fintech-security/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Finance and fintech",
+          "item": "https://credshields.com/fintech-security/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/fintech-security/#service",
+      "name": "Penetration testing for fintech and finance",
+      "serviceType": "Penetration testing for fintech and finance",
+      "description": "Security testing for payments, lending, neobanks, and trading platforms, scoped to money movement paths and to PCI DSS, DORA, and regional regulators.",
+      "url": "https://credshields.com/fintech-security/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-fintech-security.jpg",
+      "audience": {
+        "@type": "BusinessAudience",
+        "name": "Finance and fintech"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/fintech-security/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/fintech-security/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can testing run in production?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For financial systems, testing usually runs in a production like staging environment, followed by a limited confirmation pass in production under agreed constraints. Nothing destructive, ever."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CredShields have experience with sponsor bank integrations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. BaaS and sponsor relationships are one of the most common sources of authorisation gaps, because 2 organisations each assume the other enforces the check."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will CredShields sign a vendor security questionnaire?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, and CredShields completes CAIQ and SIG documents. Its own SOC 2 Type II report is available under NDA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are smart contracts tested too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, through the CredShields blockchain practice. Digital asset custody and tokenised settlement are covered by the same team."
+          }
+        }
+      ]
+    }
+  ]
+}
