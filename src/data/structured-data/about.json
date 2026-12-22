@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://credshields.com/about/#webpage",
+      "url": "https://credshields.com/about/",
+      "name": "About CredShields | Web3 & Enterprise Security Experts",
+      "description": "Learn how CredShields delivers advanced smart contract audits, Web3 security research, and enterprise-grade application testing across global organizations.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-about.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/about/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/about/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://credshields.com/about/"
+        }
+      ]
+    }
+  ]
+}

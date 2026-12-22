@@ -1,0 +1,118 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "@fontsource-variable/bricolage-grotesque/index.css";
+import "@fontsource-variable/figtree/index.css";
+import "@fontsource-variable/jetbrains-mono/index.css";
+import "../styles/handoff-home.css";
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+---
+
+<BaseLayout
+  title="Page not found | CredShields"
+  description="The requested page could not be found. Return to the homepage or explore CredShields."
+  noindex
+>
+  <main class="cs-root not-found">
+    <section class="not-found__hero" aria-labelledby="page-title">
+      <div>
+        <p class="cs-eyebrow not-found__status">Error 404</p>
+        <h1 id="page-title">Page <span>not found.</span></h1>
+        <p class="not-found__message">
+          The page you’re looking for may have moved, or the address may be incorrect.
+        </p>
+        <div class="not-found__actions">
+          <a class="cs-btn cs-btn--primary" href={base}>Back to homepage <span aria-hidden="true">→</span></a>
+          <a class="cs-link" href={`${base}resources`}>Explore resources <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <img
+        class="not-found__shield"
+        src={`${base}assets/5276224f3857328e78d076258bfd4f9b.webp`}
+        width="2329"
+        height="1703"
+        alt=""
+      />
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .not-found__hero {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(24px, 5vw, 72px);
+    max-width: 1248px;
+    margin-inline: auto;
+    padding: clamp(64px, 10vh, 120px) clamp(20px, 4vw, 32px);
+  }
+
+  .not-found__status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 24px;
+  }
+
+  .not-found__status::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--forest);
+  }
+
+  h1 {
+    margin: 0;
+    font: 700 clamp(48px, 6vw, 88px)/0.98 var(--font-display);
+    letter-spacing: -0.045em;
+  }
+
+  h1 span {
+    display: block;
+    color: var(--forest);
+  }
+
+  .not-found__message {
+    max-width: 38ch;
+    margin: 24px 0 0;
+    color: var(--dim);
+    font-size: clamp(18px, 2vw, 21px);
+    line-height: 1.55;
+  }
+
+  .not-found__actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    margin-top: 32px;
+  }
+
+  .not-found__actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+  }
+
+  .not-found__shield {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: radial-gradient(ellipse, var(--forest-100), transparent 68%);
+  }
+
+  @media (max-width: 740px) {
+    .not-found__hero {
+      grid-template-columns: minmax(0, 1fr);
+      padding-block: 56px 32px;
+    }
+
+    .not-found__shield {
+      max-width: 480px;
+      margin-inline: auto;
+    }
+  }
+</style>

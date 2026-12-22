@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/compliance/#webpage",
+      "url": "https://credshields.com/compliance/",
+      "name": "Pentest evidence for SOC 2, ISO 27001, and PCI",
+      "description": "Penetration testing evidence for SOC 2, ISO 27001, PCI DSS, HIPAA, and GDPR, mapped to controls and delivered before audit fieldwork.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-compliance.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/compliance/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/compliance/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Compliance readiness",
+          "item": "https://credshields.com/compliance/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/compliance/#service",
+      "name": "Penetration testing evidence for compliance",
+      "serviceType": "Penetration testing evidence for compliance",
+      "description": "Penetration testing evidence for SOC 2, ISO 27001, PCI DSS, HIPAA, and GDPR, mapped to controls and delivered before audit fieldwork.",
+      "url": "https://credshields.com/compliance/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-compliance.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/compliance/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/compliance/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will CredShields talk to the auditor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. CredShields joins the call and answers methodology and scope questions directly. Auditors generally prefer this to a report passed through a third party."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is an existing pentest report enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CredShields reviews it against the framework requirements and says plainly whether it will hold up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How late can an engagement start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Earlier is better, because remediation is what takes time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does CredShields perform the audit itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. CredShields is not an audit firm, which is exactly why its evidence is independent. The work runs alongside whichever assessor the client appoints."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/owasp-2025/#webpage",
+      "url": "https://credshields.com/owasp-2025/",
+      "name": "OWASP Smart Contract Top 10 2025: first edition",
+      "description": "The 2025 OWASP Smart Contract Top 10: 10 risk categories from access control to denial of service, built on $1.42B of 2024 loss data across 149 incidents.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-owasp-2025.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/owasp-2025/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/owasp-2025/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Research",
+          "item": "https://credshields.com/research/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "OWASP Smart Contract Top 10 2025",
+          "item": "https://credshields.com/owasp-2025/"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://credshields.com/owasp-2025/#article",
+      "headline": "OWASP Smart Contract Top 10 2025",
+      "description": "The 2025 OWASP Smart Contract Top 10: 10 risk categories from access control to denial of service, built on $1.42B of 2024 loss data across 149 incidents.",
+      "image": "https://credshields.com/images/og/og-owasp-2025.jpg",
+      "url": "https://credshields.com/owasp-2025/",
+      "mainEntityOfPage": {
+        "@id": "https://credshields.com/owasp-2025/#webpage"
+      },
+      "author": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "about": {
+        "@type": "Thing",
+        "name": "OWASP Smart Contract Top 10"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/owasp-2025/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/owasp-2025/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the OWASP Smart Contract Top 10?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A ranked list of the most critical security risks facing smart contracts, published by the OWASP Foundation and built from incident data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is it different from the traditional OWASP Top 10?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The web Top 10 covers server side application risk. This list covers on chain code, where exploits are atomic, irreversible, and public, and where an attacker can borrow unlimited capital within a single transaction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Protocol developers as a design time checklist, auditors as a coverage baseline, and institutional reviewers as a due diligence reference."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it based on theory or real incidents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Real incidents. 1,200+ documented hacks with root cause classification, plus a 50,000 contract scan corpus for frequency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it replace a full audit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is a baseline for coverage. An audit tests the economics of a specific protocol, which no generic list can anticipate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this only for DeFi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. NFT platforms, bridges, DAOs, gaming economies, and tokenised asset platforms all face these categories. DeFi produces the largest individual losses."
+          }
+        }
+      ]
+    }
+  ]
+}

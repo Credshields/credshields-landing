@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://credshields.com/resources/#webpage",
+      "url": "https://credshields.com/resources/",
+      "name": "Pentesting guides, comparisons, and tools",
+      "description": "Reference material for teams scoping a pentest: framework requirements, vulnerability definitions, vendor comparisons, and published CredShields research.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-resources.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/resources/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/resources/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Resources",
+          "item": "https://credshields.com/resources/"
+        }
+      ]
+    }
+  ]
+}

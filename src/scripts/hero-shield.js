@@ -364,25 +364,23 @@ export function buildShield(canvas, opts) {
   };
 }
 
-const PIN_SIDE = [1, 0, 0, 1];
-
 const PINS = [
   {
     k: "01 · Map",
     t: "The agent maps the application the way a user sees it",
     d: "It signs in with the test accounts the team provides, walks every flow, and enumerates the endpoints, parameters, and permissions behind the login.",
-    l1: "GET /api/v2 · 42 endpoints enumerated",
+    l1: "Crawled 11 flows · 42 endpoints enumerated",
     l2: "Scope: 4 roles, 11 authenticated flows",
   },
   {
     k: "02 · Probe",
     t: "The agent forms a hypothesis and attempts exploitation",
     d: "It replays account reads with a second user’s session, swaps identifiers and tokens, and chains low severity weaknesses into something that matters.",
-    l1: "GET /api/v2/accounts/8841 · session: user B",
-    l2: "200 OK · owner: customer A",
+    l1: "GET /api/v2/accounts/8841 · as user B",
+    l2: "200 OK · owner: user A",
   },
   {
-    k: "03 · Result",
+    k: "03 · Validate",
     t: "Only what reproduces is reported",
     d: "The request sequence is repeated from a clean session. If it does not reproduce, it is dropped. If it does, it ships with the evidence that proves it.",
     l1: "Repeated 3 times from a clean session",
@@ -391,8 +389,8 @@ const PINS = [
   {
     k: "04 · Retest",
     t: "The job ends when the fix is proven to work",
-    d: "The fix is retested against the same request sequence. A finding closes when it stops reproducing, not when a ticket does.",
-    l1: "Fix: scope the lookup to the session’s account",
+    d: "The fix is retested against the same request sequence. A finding closes when it stops reproducing.",
+    l1: "Fix: scope lookup to the session's account",
     l2: "Retest: request now returns 403",
   },
 ];
@@ -456,11 +454,9 @@ export function mountHeroShield(stage) {
     onAnchors(points) {
       points.forEach((p, i) => {
         const pin = pins[i];
-        if (!pin || !p) return;
+        if (!pin || !p || pin.matches(":hover, :focus-visible")) return;
         pin.style.left = `${p.x}px`;
         pin.style.top = `${p.y}px`;
-        const selected = pin.getAttribute("aria-pressed") === "true";
-        pin.style.transform = `translate(${PIN_SIDE[i] ? "-100%" : "0"}, -50%)${selected ? " scale(1.06)" : ""}`;
       });
     },
   });
@@ -475,7 +471,7 @@ export function mountHeroShield(stage) {
     const x = (event.clientX - rect.left) / rect.width - 0.5;
     const y = (event.clientY - rect.top) / rect.height - 0.5;
     if (dragging) api.dragMove(event.clientX - dragging.x, event.clientY - dragging.y);
-    else api.setHover(x, y);
+    else if (!event.target.closest("button, .cs-detail")) api.setHover(x, y);
   };
   const onLeave = () => {
     api.setHover(0, 0);

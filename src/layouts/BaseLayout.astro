@@ -9,13 +9,20 @@ interface Props {
   mode?: "apps" | "chain";
   title?: string;
   description?: string;
+  noindex?: boolean;
   frontmatter?: {
     title?: string;
     description?: string;
   };
 }
 
-const { frontmatter = {} } = Astro.props;
+interface StructuredData {
+  "@graph": {
+    primaryImageOfPage?: { url: string; width: number; height: number };
+  }[];
+}
+
+const { frontmatter = {}, noindex = false } = Astro.props;
 const mode = Astro.props.mode ?? "apps";
 const title = Astro.props.title ?? frontmatter.title ?? "CredShields | AI-led Security Audits & Pentesting";
 const description = Astro.props.description ?? frontmatter.description ?? "CredShields secures apps, smart contracts, and Web3 protocols with AI-powered audits, pentesting, and continuous security for 200+ institutions.";
@@ -23,7 +30,15 @@ const canonical = new URL(Astro.url.pathname, "https://credshields.com").href;
 const base = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
-const socialImage = new URL(`${base}images/og-image.webp`, Astro.site ?? Astro.url.origin).href;
+const schemaByFile = import.meta.glob<StructuredData>("../data/structured-data/*.json", {
+  eager: true,
+  import: "default",
+});
+const schemaRoute = Astro.routePattern.replace(/\/$/, "") || "/index";
+const schema = schemaByFile[`../data/structured-data${schemaRoute}.json`];
+const pageImage = schema?.["@graph"].find((entity) => entity.primaryImageOfPage)?.primaryImageOfPage;
+const socialImagePath = pageImage ? new URL(pageImage.url).pathname.slice(1) : "images/og-image.webp";
+const socialImage = new URL(`${base}${socialImagePath}`, Astro.site ?? Astro.url.origin).href;
 ---
 
 <!doctype html>
@@ -38,7 +53,7 @@ const socialImage = new URL(`${base}images/og-image.webp`, Astro.site ?? Astro.u
       name="description"
       content={description}
     />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={noindex ? "noindex" : "index, follow"} />
     <meta property="og:title" content={title} />
     <meta
       property="og:description"
@@ -47,22 +62,24 @@ const socialImage = new URL(`${base}images/og-image.webp`, Astro.site ?? Astro.u
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={socialImage} />
-    <meta property="og:image:type" content="image/webp" />
-    <meta property="og:image:width" content="1440" />
-    <meta property="og:image:height" content="812" />
+    <meta property="og:image:type" content={pageImage ? "image/jpeg" : "image/webp"} />
+    <meta property="og:image:width" content={pageImage?.width ?? 1440} />
+    <meta property="og:image:height" content={pageImage?.height ?? 812} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={socialImage} />
     <link rel="canonical" href={canonical} />
+    {schema && (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, "\\u003c")} />
+    )}
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" href={`${base}favicon.ico`} />
+    <link rel="icon" type="image/svg+xml" sizes="any" href={`${base}favicon.svg`} />
+    <link rel="apple-touch-icon" sizes="180x180" href={`${base}apple-touch-icon.png`} />
 
     <!-- Fonts preconnect -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <script is:inline src="js/three.min.js"></script>
-    <script is:inline type="module" src="js/hero-globe.js"></script>
 
     <!-- Calendly -->
     <link

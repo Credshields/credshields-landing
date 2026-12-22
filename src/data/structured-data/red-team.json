@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/red-team/#webpage",
+      "url": "https://credshields.com/red-team/",
+      "name": "Red team engagements with detection analysis",
+      "description": "Objective based red team engagements that run the full kill chain and report exactly where detection did and did not fire.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-red-team.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/red-team/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/red-team/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Red team engagement",
+          "item": "https://credshields.com/red-team/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/red-team/#service",
+      "name": "Red team engagements",
+      "serviceType": "Red team engagements",
+      "description": "Objective based red team engagements that run the full kill chain and report exactly where detection did and did not fire.",
+      "url": "https://credshields.com/red-team/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-red-team.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/red-team/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/red-team/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is this different from a pentest?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A pentest finds vulnerabilities across a defined surface. A red team pursues a single objective by any authorised route and measures whether anyone notices. Different question, different answer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are employees phished?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only with authorisation, and always within rules agreed in writing. Some clients exclude it entirely and the engagement works around it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who on the client side should know?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A small trusted group, usually the CISO and 1 or 2 others. If the whole security team knows, the test measures a drill."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if testing causes an outage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Destructive and customer affecting actions are contractually out of scope. A live abort channel with the client’s named contact stays open throughout."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/sample-report/#webpage",
+      "url": "https://credshields.com/sample-report/",
+      "name": "Sample pentest report",
+      "description": "Request a full CredShields sample pentest report by email. The same format for every surface, from executive summary to retest.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-sample-report.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/sample-report/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/sample-report/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sample report",
+          "item": "https://credshields.com/sample-report/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/sample-report/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/sample-report/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the report cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It shows how a CredShields pentest report reads for any surface: web app, mobile app, API, cloud, or AI feature. Findings run from critical to informational, each with its retest result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the report sent by email?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A person at CredShields reviews each request before a report goes out, so it arrives by email and is not a public download."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to the details in the form?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They are used to send the report. One email, and nothing else follows unless it is asked for."
+          }
+        }
+      ]
+    }
+  ]
+}

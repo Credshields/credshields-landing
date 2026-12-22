@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://credshields.com/code-review-sast/#webpage",
+      "url": "https://credshields.com/code-review-sast/",
+      "name": "Source code review and SAST tuning services",
+      "description": "Source code review that follows the paths a scanner cannot, plus SAST tuning that separates real alerts from unreachable ones and noise.",
+      "isPartOf": {
+        "@id": "https://credshields.com/#website"
+      },
+      "about": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://credshields.com/images/og/og-code-review-sast.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://credshields.com/code-review-sast/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://credshields.com/code-review-sast/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://credshields.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://credshields.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Source code review and SAST",
+          "item": "https://credshields.com/code-review-sast/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://credshields.com/code-review-sast/#service",
+      "name": "Source code review and SAST tuning",
+      "serviceType": "Source code review and SAST tuning",
+      "description": "Source code review that follows the paths a scanner cannot, plus SAST tuning that separates real alerts from unreachable ones and noise.",
+      "url": "https://credshields.com/code-review-sast/",
+      "provider": {
+        "@id": "https://credshields.com/#organization"
+      },
+      "image": "https://credshields.com/images/og/og-code-review-sast.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://credshields.com/code-review-sast/#faq",
+      "isPartOf": {
+        "@id": "https://credshields.com/code-review-sast/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the full repository needed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes for code review, under NDA and usually through a read only account on the client’s own SCM. Code is not copied to CredShields infrastructure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages are covered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Go, Python, Java and Kotlin, TypeScript and JavaScript, C#, Ruby, Rust, and Solidity. For anything else, CredShields says plainly whether it is outside its depth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can existing SAST be tuned instead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, that is a standalone engagement. Most teams find the triage alone changes whether engineers read the output at all."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does this compare to a pentest?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Code review finds causes across all paths including unreachable ones. A pentest finds effects on reachable paths. Run both where possible; run the pentest first where not."
+          }
+        }
+      ]
+    }
+  ]
+}

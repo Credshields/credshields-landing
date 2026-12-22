@@ -5,18 +5,18 @@ const base = import.meta.env.BASE_URL.endsWith("/")
 const page = (slug: string) => `${base}${slug}`;
 ---
 
-<header style="max-width: 1248px; margin: 0px auto; padding: 0px 32px; box-sizing: border-box; height: 104px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid rgba(10, 26, 12, 0.12); position: relative; z-index: 5;">
+<header style="max-width: 1248px; margin: 0px auto; padding-inline: 32px; box-sizing: border-box; min-height: 104px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 20px; border-bottom: 1px solid rgba(10, 26, 12, 0.12); position: relative; z-index: 5;">
   <a href={base} aria-label="CredShields home" style="display: flex; align-items: center;"><img src="assets/491a351038058178c7720de1087a1af4.svg" alt="CredShields" style="height: 52px; width: auto; display: block;"></a>
   <nav aria-label="Primary" class="cs-nav">
     <div class="cs-nav__item"><a href={page("platform")} class="cs-nav__top">Platform<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu"><div class="cs-nav__panel"><a href={page("platform")}><b>CredShields One</b></a><a href={page("platform#cases")}><b>Case studies</b></a><a href={page("platform#guides")}><b>Guides</b></a><a href={page("security")}><b>Security and trust</b></a></div></div></div>
     <div class="cs-nav__item"><a href={page("services")} class="cs-nav__top">Services<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu cs-nav__menu--wide"><div class="cs-nav__panel cs-nav__panel--cols"><div class="cs-nav__col"><span class="cs-nav__h">Pentesting</span><a href={page("web-pentest")}>Web app pentesting</a><a href={page("mobile-pentest")}>Mobile app pentesting</a><a href={page("api-security")}>API security testing</a><a href={page("cloud-pentest")}>Cloud security review</a><a href={page("red-team")}>Red team engagement</a></div><div class="cs-nav__col"><span class="cs-nav__h">Pipeline and code</span><a href={page("devsecops")}>DevSecOps integration</a><a href={page("code-review-sast")}>Source code review and SAST</a><span class="cs-nav__h" style="margin-top: 10px;">Specialised</span><a href={page("ai-llm-security")}>AI and LLM AppSec</a><a href={page("compliance")}>Compliance readiness</a></div><div class="cs-nav__col"><span class="cs-nav__h">Industries</span><a href={page("fintech-security")}>Finance and fintech</a><a href={page("saas-security")}>SaaS and enterprise</a><a href={page("healthcare-security")}>Healthcare and life sciences</a><a href={page("industry-edtech")}>EdTech</a><a href={page("industry-ecommerce")}>Ecommerce and retail</a><a href={page("industry-govtech")}>Public sector and GovTech</a><a href={page("gaming-security")}>Gaming and digital assets</a></div><div class="cs-nav__foot"><a href={page("services")}>All services →</a><a href={page("services")}>All industries →</a><a href="https://solidityscan.com/" target="_blank" rel="noopener">Smart contract audits ↗</a></div></div></div></div>
     <div class="cs-nav__item"><a href="#workflow" class="cs-nav__top">Process</a></div>
     <div class="cs-nav__item"><a href={page("research")} class="cs-nav__top">Research<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu"><div class="cs-nav__panel"><a href={page("research")}><b>Hub</b></a><a href={page("owasp-2026")}><b>OWASP Smart Contract Top 10 2026</b></a><a href={page("owasp-2025")}><b>OWASP Smart Contract Top 10 2025</b></a><a href={page("cve-research")}><b>CVE research</b></a><a href={page("resources")}><b>Resources</b></a><a href={page("resource-library")}><b>Resource library</b></a><a href="https://solidityscan.com/web3hackhub" target="_blank" rel="noopener"><b>Web3HackHub ↗</b></a></div></div></div>
-    <div class="cs-nav__item"><a href="#company" class="cs-nav__top">Company<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu"><div class="cs-nav__panel"><a href={page("about")}><b>About CredShields</b></a><a href={page("careers")}><b>Careers</b></a><a href={page("brand-kit")}><b>Brand kit</b></a><a href={page("security")}><b>Security and trust</b></a><a href="contact.html"><b>Contact</b></a></div></div></div>
+    <div class="cs-nav__item"><a href="#company" class="cs-nav__top">Company<svg class="cs-nav__caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"></path></svg></a><div class="cs-nav__menu"><div class="cs-nav__panel"><a href={page("about")}><b>About CredShields</b></a><a href={page("careers")}><b>Careers</b></a><a href={page("brand-kit")}><b>Brand kit</b></a><a href={page("security")}><b>Security and trust</b></a><a href={page("contact")}><b>Contact</b></a></div></div></div>
   </nav>
   <div style="display: flex; gap: 16px; align-items: center;">
     <a href="https://one.credshields.com/login" target="_blank" rel="noopener" class="cs-link" style="font-size: 15px;">Sign in ↗</a>
-    <a href="contact.html" class="cs-btn cs-btn--primary" style="min-height: 44px; padding: 0px 22px; font-size: 15px;">Book an assessment</a>
+    <a href={page("contact")} class="cs-btn cs-btn--primary" style="min-height: 44px; padding: 0px 22px; font-size: 15px;">Book an assessment</a>
   </div>
 </header>
 
@@ -53,6 +53,7 @@ const page = (slug: string) => `${base}${slug}`;
   .cs-btn--primary { background: #2e7d0e; color: #f4f8f4; }
   .cs-btn--primary:hover, .cs-btn--primary:active { background: #256a0b; }
   @media (max-width: 1000px) {
+    header { padding-block: 12px; row-gap: 8px; }
     .cs-nav__menu { display: none; }
     .cs-nav__caret { display: none; }
   }

@@ -51,18 +51,21 @@ const team = [
     name: "Shashank",
     role: "Co-founder & CEO",
     portrait: shashank,
+    portraitAlt: "Shashank, Co-founder and CEO of CredShields",
     bio: "12 years of pentesting and 5 years running bug bounty programs. Listed in the halls of fame of Google, Facebook, Apple, and 30+ others. Credited on CVE-2017-7063, CVE-2017-7062, and CVE-2017-2458.",
   },
   {
     name: "Indranil Roy",
     role: "Co-founder & CBO",
     portrait: indranil,
+    portraitAlt: "Indranil Roy, Co-founder and CBO of CredShields",
     bio: "Ex-Deloitte Cyber Risk. Open-source contributor to Nmap and Metasploit, with hall-of-fame recognitions from Tesla, Samsung, Cisco, Nokia, and 20+ others.",
   },
   {
     name: "Aditya",
     role: "Audit & Research Lead",
     portrait: aditya,
+    portraitAlt: "Aditya, Audit and Research Lead at CredShields",
     bio: "10+ years and 500+ pentests across banking, fintech, healthcare, and telecom. Led pentest teams at Cobalt and HackerOne. OSCP, CREST CPSA, AWS Security.",
   },
 ];
@@ -148,9 +151,9 @@ const assessmentLink = `${base}contact`;
         <p class="about-kicker">Leadership</p>
         <h2 id="about-team-title">The people behind CredShields</h2>
         <ul class="about-team-grid">
-          {team.map(({ name, role, portrait, bio }) => (
+          {team.map(({ name, role, portrait, portraitAlt, bio }) => (
             <li class="about-team-card">
-              <Image src={portrait} alt="" class="about-portrait" width={400} height={400} fit="cover" format="webp" loading="lazy" />
+              <Image src={portrait} alt={portraitAlt} class="about-portrait" width={400} height={400} fit="cover" format="webp" loading="lazy" />
               <div class="about-team-bio">
                 <h3>{name}</h3>
                 <p class="about-team-role">{role}</p>
