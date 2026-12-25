@@ -4,204 +4,247 @@ import "@fontsource-variable/figtree/index.css";
 import "@fontsource-variable/bricolage-grotesque/index.css";
 import "@fontsource-variable/jetbrains-mono/index.css";
 import "../styles/contact-page.css";
+import { companySizes, countries, demoFocus, partnerTypes, reasons, sources } from "../data/contact-form";
 
-const title = "Book a pentest assessment | CredShields";
-const description = "Share what needs securing. CredShields replies with scope and next steps.";
+const title = "Book a demo | CredShields";
+const description = "Book a 30 minute walkthrough of CredShields One on a live application, and see an agentic pentest prove what is exploitable.";
 const base = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
+const initial = reasons[0];
+const covers = [
+  ["The agents at work", "Mapping, probing, and validating a live application"],
+  ["Proven findings", "Each with the request, the response, and the steps to reproduce"],
+  ["Fix and retest", "How a finding closes once the exploit stops working"],
+];
 ---
 
 <BaseLayout title={title} description={description}>
   <section class="contact-page">
-    <div class="rs-wrap" style="display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start; padding-top: 72px; padding-bottom: 96px;">
-      <div style="flex: 1 1 400px; min-width: 0px; max-width: 540px;">
-        <span class="cs-eyebrow" style="color: rgb(37, 106, 11);">Book an assessment</span>
-        <h1 class="rs-h1" style="font-size: 56px;">Start with a scoped assessment</h1>
-        <p class="rs-lead">Share what needs securing. CredShields replies with scope and next steps.</p>
-        <ul style="list-style: none; margin: 32px 0px 0px; padding: 0px; display: flex; flex-direction: column; gap: 14px; font-size: 16px; line-height: 1.5;">
-          <li style="display: flex; gap: 12px;"><svg viewBox="0 0 16 16" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; margin-top: 4px;"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="#2e7d0e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Critical findings reported as soon as they are confirmed</span></li>
-          <li style="display: flex; gap: 12px;"><svg viewBox="0 0 16 16" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; margin-top: 4px;"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="#2e7d0e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>A fixed quote before work starts</span></li>
-          <li style="display: flex; gap: 12px;"><svg viewBox="0 0 16 16" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; margin-top: 4px;"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="#2e7d0e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Scope and pricing before any commitment</span></li>
-        </ul>
-        <div style="margin-top: 36px; padding-top: 24px; border-top: 1px solid rgba(10, 26, 12, 0.12); display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: rgb(74, 102, 80);">
-          <span>Prefer to see the platform first? <a href="https://calendly.com/shashank-credshields/credshields" target="_blank" rel="noopener" class="cs-link">Book a demo ↗</a></span>
+    <div class="bd-wrap">
+      <div class="bd-intro">
+        <div class="bd-heading">
+          <span class="cs-eyebrow">Book a demo</span>
+          <h1>See an agentic pentest <span>prove what is exploitable</span></h1>
+          <p>A 30 minute walkthrough of our product CredShields One on a live application. The agents map it, attempt exploits, and report only what reproduces, with the evidence attached.</p>
+        </div>
+        <div class="bd-covers">
+          <h2 class="cs-eyebrow">What the demo covers</h2>
+          <ol>
+            {covers.map(([name, detail], index) => (
+              <li>
+                <span class="bd-num" aria-hidden="true">{`0${index + 1}`}</span>
+                <div><strong>{name}</strong><span>{detail}</span></div>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div class="bd-links">
+          <span>Need a scoped pentest for an audit? <a href={`${base}services`} class="cs-link">See pentesting services →</a></span>
           <span>Already a CredShields One customer? <a href="https://one.credshields.com/login" target="_blank" rel="noopener" class="cs-link">Sign in ↗</a></span>
-          <span>Want to look around first? <a href={`${base}platform#tour`} class="cs-link">Take the product tour →</a></span>
         </div>
       </div>
-      <div id="form" style="flex: 1 1 440px; min-width: 0px; max-width: 638px;">
-        <div class="rs-card" style="padding: 25px; gap: 16px;">
-          <form class="cs-contact-form" data-hubspot-contact-form novalidate>
-            <div class="cs-contact-status" role="status" aria-live="polite"></div>
-            <label class="cs-contact-field"><div>Email <strong>*</strong></div><input type="email" name="email" autocomplete="email" required></label>
-            <fieldset class="cs-contact-fieldset">
-              <legend>What are you looking for from the CredShields team?</legend>
-              <div class="cs-contact-checkgrid">
-                <label class="cs-contact-check"><input type="checkbox" name="need" value="Smart Contract Audit"><span>Smart Contract Audit</span></label>
-                <label class="cs-contact-check"><input type="checkbox" name="need" value="Web Application Audit"><span>Web Application Audit</span></label>
-                <label class="cs-contact-check"><input type="checkbox" name="need" value="Cloud Infrastructure Audit"><span>Cloud Infrastructure Audit</span></label>
-                <label class="cs-contact-check"><input type="checkbox" name="need" value="Others"><span>Others</span></label>
+
+      <div id="form" class="bd-card">
+        <form class="bd-form" method="post" data-demo-form>
+          <div class="bd-form-head">
+            <h2>Book a demo</h2>
+            <span>Takes about a minute. Fields marked * are required.</span>
+          </div>
+
+          <fieldset class="bd-reasons">
+            <legend>What brings you here? *</legend>
+            {reasons.map((reason) => (
+              <label class="bd-option">
+                <input type="radio" name="reason" value={reason.id} checked={reason === initial} required />
+                <span>{reason.label}</span>
+              </label>
+            ))}
+          </fieldset>
+
+          <div class="bd-grid">
+            <label class="bd-field"><span>First name *</span><input class="bd-input" name="firstname" autocomplete="given-name" required /></label>
+            <label class="bd-field"><span>Last name *</span><input class="bd-input" name="lastname" autocomplete="family-name" required /></label>
+            <label class="bd-field"><span>Work email *</span><input class="bd-input" type="email" name="email" autocomplete="email" placeholder="name@company.com" required /></label>
+            <label class="bd-field"><span><span data-copy="orgLabel">{initial.orgLabel}</span> *</span><input class="bd-input" name="company" autocomplete="organization" required /></label>
+            <label class="bd-field"><span>Job title *</span><input class="bd-input" name="jobtitle" autocomplete="organization-title" placeholder={initial.titleHint} required /></label>
+            <label class="bd-field"><span>Country *</span>
+              <select class="bd-input" name="country" autocomplete="country-name" required>
+                <option value="">Select country</option>
+                {countries.map((country) => <option>{country}</option>)}
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="bd-group" data-only="eval">
+            <fieldset>
+              <legend>What should the demo focus on? <span class="bd-hint">Pick all that apply</span></legend>
+              <div class="bd-chips">
+                {demoFocus.map((item) => (
+                  <label class="bd-chip"><input type="checkbox" name="focus" value={item.value} /><span>{item.label}</span></label>
+                ))}
               </div>
             </fieldset>
-            <div class="cs-contact-grid">
-              <label class="cs-contact-field"><div>Company Name</div><input type="text" name="company" autocomplete="organization"></label>
-              <label class="cs-contact-field"><div>Project Website</div><input type="url" name="website" inputmode="url" placeholder="https://"></label>
-            </div>
-            <fieldset class="cs-contact-fieldset">
-              <legend>Platform for the project</legend>
-              <div class="cs-contact-checkgrid cs-contact-checkgrid--platform">
-                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Arbitrum"><span>Arbitrum</span></label>
-                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Base"><span>Base</span></label>
-                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Binance"><span>Binance</span></label>
-                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Ethereum"><span>Ethereum</span></label>
-                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Polygon"><span>Polygon</span></label>
-                <label class="cs-contact-check"><input type="checkbox" name="platform" value="Others"><span>Others</span></label>
-              </div>
-            </fieldset>
-            <div class="cs-contact-grid cs-contact-grid--calendar">
-              <label class="cs-contact-field"><div>Telegram ID <strong>*</strong></div><input type="text" name="telegram" autocomplete="off" required></label>
-              <label class="cs-contact-field"><div>Link to the calendar <span>(Schedule Meeting)</span></div><input type="url" name="calendar" inputmode="url" placeholder="https://"></label>
-            </div>
-            <div class="cs-contact-actions">
-              <button class="cs-btn cs-btn--primary cs-contact-submit" type="submit">Submit request</button>
-              <a class="cs-contact-calendar" href="https://calendly.com/koda-credshields/30min" target="_blank" rel="noopener noreferrer">Schedule instead ↗</a>
-            </div>
-          </form>
+            <label class="bd-field"><span>Company size</span>
+              <select class="bd-input" name="company_size">
+                <option value="">Select size</option>
+                {companySizes.map((size) => <option>{size}</option>)}
+              </select>
+            </label>
+          </fieldset>
+
+          <fieldset class="bd-grid" data-only="partner" disabled hidden>
+            <label class="bd-field"><span>Partnership type *</span>
+              <select class="bd-input" name="partnerType" required>
+                <option value="">Select type</option>
+                {partnerTypes.map((type) => <option>{type}</option>)}
+              </select>
+            </label>
+            <label class="bd-field"><span>Regions covered</span><input class="bd-input" name="regions" placeholder="India, Middle East, Southeast Asia" /></label>
+          </fieldset>
+
+          <label class="bd-field">
+            <span data-copy="messageLabel">{initial.messageLabel}</span>
+            <span class="bd-hint" data-copy="messageHint">{initial.messageHint}</span>
+            <textarea class="bd-input" name="message" rows="3"></textarea>
+          </label>
+
+          <div class="bd-grid">
+            <label class="bd-field"><span>Phone</span><input class="bd-input" type="tel" name="phone" autocomplete="tel" placeholder="Optional" /></label>
+            <label class="bd-field"><span>How did you hear about CredShields?</span>
+              <select class="bd-input" name="source">
+                <option value="">Select one (optional)</option>
+                {sources.map((source) => <option value={source.value}>{source.label}</option>)}
+              </select>
+            </label>
+          </div>
+
+          <p class="bd-privacy">CredShields uses these details to reply to this request. See the <a href={`${base}privacy`}>Privacy policy</a>.</p>
+          <p class="bd-error" role="alert" data-demo-error></p>
+          <button class="cs-btn cs-btn--primary bd-submit" type="submit" data-copy="submitLabel">{initial.submitLabel}</button>
+        </form>
+
+        <div class="bd-done" data-demo-done hidden>
+          <span class="bd-badge"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M2 6.5l2.5 2.5L10 3.5" fill="none" stroke="currentColor" stroke-width="1.8"></path></svg>Received</span>
+          <h2 tabindex="-1" data-copy="doneTitle">{initial.doneTitle}</h2>
+          <p data-copy="doneText">{initial.doneText}</p>
+          <div class="bd-done-actions">
+            <a href="https://calendly.com/shashank-credshields/credshields" target="_blank" rel="noopener" class="cs-btn cs-btn--primary" data-only="eval">Pick a demo time</a>
+            <button type="button" class="cs-link" data-demo-reset>Back to the form</button>
+          </div>
         </div>
       </div>
     </div>
   </section>
-  <script is:inline>
-    (function () {
-      var hubspotSubmitUrl = "https://api.hsforms.com/submissions/v3/integration/submit/24889894/cc23008b-c474-483e-ab9b-031cffe53005";
-      var fieldMap = {
-        email: "email",
-        need: "what_are_you_looking_for_from_the_credshields_team_",
-        company: "company",
-        website: "website",
-        platform: "platform_for_the_project",
-        telegram: "telegram_id",
-        calendar: "link_to_the_calendar_schedule_meeting"
-      };
-      var fallbackFieldMap = {
-        email: "email",
-        company: "company",
-        website: "website",
-        telegram: "telegram_handle",
-        expectation: "briefly_describe_your_expectation_"
-      };
-      var form = document.querySelector("[data-hubspot-contact-form]");
-      if (!form) return;
-
-      function checkedValues(name) {
-        return Array.prototype.slice.call(form.querySelectorAll('input[name="' + name + '"]:checked')).map(function (input) {
-          return input.value;
-        });
-      }
-
-      function normalizeUrl(value) {
-        var trimmed = (value || "").trim();
-        if (!trimmed) return "";
-        if (/^https?:\/\//i.test(trimmed)) return trimmed;
-        return "https://" + trimmed;
-      }
-
-      function setStatus(message, state) {
-        var status = form.querySelector(".cs-contact-status");
-        if (!status) return;
-        status.textContent = message || "";
-        status.dataset.state = state || "";
-      }
-
-      function hubspotCookie() {
-        var match = document.cookie.match(/(?:^|;\s*)hubspotutk=([^;]+)/);
-        return match ? decodeURIComponent(match[1]) : "";
-      }
-
-      function payload(fields) {
-        var body = {
-          submittedAt: Date.now(),
-          fields: fields,
-          context: {
-            pageUri: window.location.href,
-            pageName: document.title
-          }
-        };
-        var hutk = hubspotCookie();
-        if (hutk) body.context.hutk = hutk;
-        return body;
-      }
-
-      function postFields(fields) {
-        return fetch(hubspotSubmitUrl, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload(fields))
-        }).then(function (response) {
-          if (!response.ok) throw new Error("HubSpot returned " + response.status);
-          return response.json().catch(function () { return {}; });
-        });
-      }
-
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        var submit = form.querySelector(".cs-contact-submit");
-        var email = form.elements.email.value.trim();
-        var telegram = form.elements.telegram.value.trim();
-        var need = checkedValues("need");
-        var platform = checkedValues("platform");
-
-        if (!email || !telegram) {
-          setStatus("Please add your email and Telegram ID before submitting.", "error");
-          form.reportValidity();
-          return;
-        }
-
-        var fields = [
-          { name: fieldMap.email, value: email },
-          { name: fieldMap.telegram, value: telegram }
-        ];
-        var fallbackFields = [
-          { name: fallbackFieldMap.email, value: email },
-          { name: fallbackFieldMap.telegram, value: telegram }
-        ];
-        var company = form.elements.company.value.trim();
-        var website = normalizeUrl(form.elements.website.value);
-        var calendar = normalizeUrl(form.elements.calendar.value);
-        var expectation = [
-          need.length ? "Looking for: " + need.join(", ") : "",
-          platform.length ? "Platform: " + platform.join(", ") : "",
-          calendar ? "Schedule meeting link: " + calendar : ""
-        ].filter(Boolean).join("\n");
-
-        if (need.length) fields.push({ name: fieldMap.need, value: need.join(";") });
-        if (company) {
-          fields.push({ name: fieldMap.company, value: company });
-          fallbackFields.push({ name: fallbackFieldMap.company, value: company });
-        }
-        if (website) {
-          fields.push({ name: fieldMap.website, value: website });
-          fallbackFields.push({ name: fallbackFieldMap.website, value: website });
-        }
-        if (platform.length) fields.push({ name: fieldMap.platform, value: platform.join(";") });
-        if (calendar) fields.push({ name: fieldMap.calendar, value: calendar });
-        if (expectation) fallbackFields.push({ name: fallbackFieldMap.expectation, value: expectation });
-
-        setStatus("Submitting your request...", "pending");
-        if (submit) submit.disabled = true;
-
-        postFields(fields).catch(function () {
-          return postFields(fallbackFields);
-        }).then(function () {
-          form.reset();
-          setStatus("Thanks. Your request has been submitted and our team will get back to you soon.", "success");
-        }).catch(function () {
-          setStatus("We could not submit the form just now. Please try again, or schedule a meeting instead.", "error");
-        }).finally(function () {
-          if (submit) submit.disabled = false;
-        });
-      });
-    })();
-  </script>
 </BaseLayout>
+
+<script>
+  import { hubspotSubmitUrl, reasons } from "../data/contact-form";
+
+  const card = document.querySelector<HTMLElement>("#form")!;
+  const form = card.querySelector<HTMLFormElement>("[data-demo-form]")!;
+  const done = card.querySelector<HTMLElement>("[data-demo-done]")!;
+  const error = card.querySelector<HTMLElement>("[data-demo-error]")!;
+  const submit = form.querySelector<HTMLButtonElement>("[type=submit]")!;
+
+  const currentReason = () =>
+    reasons.find((reason) => reason.id === new FormData(form).get("reason")) ?? reasons[0];
+
+  function applyReason() {
+    const reason = currentReason();
+    card.querySelectorAll<HTMLElement>("[data-copy]").forEach((element) => {
+      element.textContent = reason[element.dataset.copy as keyof typeof reason];
+    });
+    form.querySelector<HTMLInputElement>("[name=jobtitle]")!.placeholder = reason.titleHint;
+    card.querySelectorAll<HTMLElement>("[data-only]").forEach((element) => {
+      const active = element.dataset.only === reason.id;
+      element.hidden = !active;
+      // Disabled groups are skipped by both validation and FormData.
+      if (element instanceof HTMLFieldSetElement) element.disabled = !active;
+    });
+  }
+
+  function hubspotFields() {
+    const data = new FormData(form);
+    const text = (name: string) => String(data.get(name) ?? "").trim();
+    // HubSpot has no partner fields, so those answers travel with the message.
+    const message = [
+      text("partnerType") && `Partnership type: ${text("partnerType")}`,
+      text("regions") && `Regions covered: ${text("regions")}`,
+      text("message"),
+    ].filter(Boolean).join(" | ");
+
+    return Object.entries({
+      what_brings_you_here_: currentReason().value,
+      firstname: text("firstname"),
+      lastname: text("lastname"),
+      email: text("email"),
+      company: text("company"),
+      jobtitle: text("jobtitle"),
+      country: text("country"),
+      what_should_the_demo_focus_on__pick_all_that_apply: data.getAll("focus").join(";"),
+      company_size: text("company_size"),
+      anything_the_demo_should_cover_: message,
+      phone: text("phone"),
+      how_did_you_hear_about_credshields_: text("source"),
+    })
+      .filter(([, value]) => value)
+      .map(([name, value]) => ({ objectTypeId: "0-1", name, value }));
+  }
+
+  function hubspotCookie() {
+    const match = document.cookie.match(/(?:^|;\s*)hubspotutk=([^;]+)/);
+    return match ? decodeURIComponent(match[1]) : undefined;
+  }
+
+  form.addEventListener("change", (event) => {
+    if ((event.target as HTMLInputElement).name === "reason") applyReason();
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (submit.disabled) return;
+    error.textContent = "";
+    submit.disabled = true;
+    submit.textContent = "Sending…";
+
+    try {
+      const response = await fetch(hubspotSubmitUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          submittedAt: Date.now(),
+          fields: hubspotFields(),
+          context: { hutk: hubspotCookie(), pageUri: window.location.href, pageName: document.title },
+        }),
+      });
+      if (!response.ok) {
+        const detail = await response.text();
+        console.error("HubSpot rejected the contact form", response.status, detail);
+        throw new Error(/INVALID_EMAIL|BLOCKED_EMAIL/.test(detail) ? "email" : "rejected");
+      }
+      form.hidden = true;
+      done.hidden = false;
+      done.querySelector<HTMLElement>("h2")!.focus();
+    } catch (cause) {
+      error.textContent =
+        cause instanceof Error && cause.message === "email"
+          ? "That email address was not accepted. Please check it, or use a work email."
+          : "The form could not be sent just now. Please try again in a moment.";
+    } finally {
+      submit.disabled = false;
+      submit.textContent = currentReason().submitLabel;
+    }
+  });
+
+  card.querySelector("[data-demo-reset]")!.addEventListener("click", () => {
+    form.reset();
+    applyReason();
+    done.hidden = true;
+    form.hidden = false;
+    form.querySelector<HTMLInputElement>("[name=reason]")!.focus();
+  });
+
+  // Browsers can restore a previous selection on reload.
+  applyReason();
+</script>
