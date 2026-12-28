@@ -5,8 +5,8 @@
       "@type": "ContactPage",
       "@id": "https://credshields.com/contact/#webpage",
       "url": "https://credshields.com/contact/",
-      "name": "Book a pentest assessment",
-      "description": "Share what needs securing. CredShields replies with scope and next steps.",
+      "name": "Book a demo",
+      "description": "Book a 30 minute walkthrough of CredShields One on a live application, and see an agentic pentest prove what is exploitable.",
       "isPartOf": {
         "@id": "https://credshields.com/#website"
       },
